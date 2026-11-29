@@ -419,7 +419,7 @@ window.CURRICULUM={
       {
         "id": "finance",
         "title": "Finance and own the car",
-        "intro": "<p>The <strong>out-the-door price</strong> includes the vehicle, tax, title/registration at purchase and mandatory fees. The asking price alone is not enough. If exact fees are unknown, use an explicitly labeled planning estimate: asking price × 1.08 + $500 (illustrative only; actual local taxes/fees vary). Don't include optional add-ons unless you choose them.</p><p>Choose a down payment you could realistically save; this is a one-time cash cost. The amount borrowed = out-the-door price − down payment. Compare four illustrative APR scenarios at 60 months and three loan lengths at your selected APR. Lower payment is not necessarily cheaper overall. No rates are promised.</p><p>Gas example: 1,000 miles ÷ 28 MPG × $3.00 = $107.14 a month. Use <a href=\"https://www.fueleconomy.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FuelEconomy.gov</a> for the model and <a href=\"https://gasprices.aaa.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AAA gas prices</a> or a local public price source. Use a realistic commute and travel estimate, not an address.</p><p><strong>Insurance benchmark:</strong> $405/month for Colorado drivers in their 20s, $265/month general Colorado full coverage, from <a href=\"https://www.carinsurance.com/state/how-much-is-car-insurance-in-colorado/\" target=\"_blank\" rel=\"noopener noreferrer\">CarInsurance.com 2026 data</a>, checked Nov. 29, 2026. Use $405 for the young-adult scenario; actual rates vary by driver, car, coverage and state. If your state differs use a labeled estimate. No quotes with personal data. Classroom planning estimates: $75/month routine maintenance, $75/month separate unexpected repair reserve; research registration for your state or use a labeled $200/year placeholder. Avoid counting the initial registration fee again for the same period.</p>",
+        "intro": "<p>The <strong>out-the-door price</strong> includes the vehicle, tax, title/registration at purchase and mandatory fees. The asking price alone is not enough. If exact fees are unknown, use an explicitly labeled planning estimate: asking price × 1.08 + $500 (illustrative only; actual local taxes/fees vary). Don't include optional add-ons unless you choose them.</p><p>Choose a down payment you could realistically save; this is a one-time cash cost. The amount borrowed = out-the-door price − down payment. Compare four illustrative APR scenarios at 60 months and three loan lengths at your selected APR. Lower payment is not necessarily cheaper overall. No rates are promised.</p><p>Gas example: 1,000 miles ÷ 28 MPG × $3.00 = $107.14 a month. Use <a href=\"https://www.fueleconomy.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FuelEconomy.gov</a> for the model and <a href=\"https://gasprices.aaa.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AAA gas prices</a> or a local public price source. Use a realistic commute and travel estimate, not an address.</p><p><strong>Choose one simulated Colorado young-adult auto insurance quote.</strong> These are fictional classroom prices, not actual offers. All three have liability limits of 100/300/100 ($100,000 bodily injury per person, $300,000 per accident, $100,000 property damage per accident). Liability pays for covered harm you cause to others; it does not repair your own car.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Coverage / event</th><th>A: Liability only<br>$165/mo ($1,980/yr)</th><th>B: Liability + collision<br>$315/mo ($3,780/yr)</th><th>C: Liability + collision + comprehensive<br>$405/mo ($4,860/yr)</th></tr></thead><tbody><tr><th>Damage you cause to others</th><td>Covered*</td><td>Covered*</td><td>Covered*</td></tr><tr><th>Damage to your car in an at-fault crash or hitting a tree</th><td>Not covered</td><td>$1,000 deductible</td><td>$1,000 deductible</td></tr><tr><th>Hail, theft, vandalism, fire, or hitting an animal</th><td>Not covered</td><td>Not covered</td><td>$500 deductible</td></tr><tr><th>Mechanical wear (e.g. worn-out transmission)</th><td>Not covered</td><td>Not covered</td><td>Not covered</td></tr></tbody></table></div><p>*Assumes covered claims within policy limits, subject to deductibles, exclusions and actual policy terms. Other coverages (e.g. uninsured motorist or medical payments) are not modeled. A financed vehicle typically requires both collision and comprehensive; choose C for this exercise if you finance the car. A cash buyer can compare all three.</p><p><strong>Colorado example:</strong> A hailstorm causes $3,000 of covered damage to your own car. With A or B, you would pay the entire $3,000 yourself. With C, you would generally pay the $500 comprehensive deductible, assuming the repair is covered and within the vehicle's insured value. If you cause a crash with $4,000 damage to your car, A leaves you paying $4,000; B or C generally leaves you paying the $1,000 collision deductible. Premiums are separate. Comprehensive is not a mechanical warranty, and “full coverage” does not cover every loss.</p><p>Option C costs $90/month ($1,080/year) more than B. Is saving that money worth accepting hail and theft risk? Enter your selected monthly premium below; it carries forward to the budget. Classroom planning estimates: $75/month routine maintenance, $75/month separate unexpected repair reserve; research registration for your state or use a labeled $200/year placeholder. Avoid counting the initial registration fee again for the same period.</p>",
         "fields": [
           {
             "id": "outTheDoorEstimate",
@@ -502,9 +502,9 @@ window.CURRICULUM={
           },
           {
             "id": "insuranceEstimate",
-            "label": "Monthly auto insurance estimate ($)",
+            "label": "Choose simulated monthly auto insurance premium ($)",
             "type": "number",
-            "hint": "Young-adult planning benchmark $405; other justified estimates permitted.",
+            "hint": "Enter 165 for A, 315 for B, or 405 for C. Choose C if financing; actual lender terms may vary. Your selection carries forward to the budget.",
             "optional": false
           },
           {
@@ -557,10 +557,10 @@ window.CURRICULUM={
             "id": "carReflection",
             "label": "What do the loan comparisons and ownership costs tell you?",
             "type": "textarea",
-            "hint": "Use two numbers. Explain a decision or trade-off and what you'd verify before signing.",
+            "hint": "Use two numbers from your financing/ownership calculations. Also explain which insurance option you chose, what damage to your own vehicle is not covered (if any in these examples), and why accepting or paying to transfer that risk makes sense. Consider hail, theft and lender requirements.",
             "frames": [
-              "My monthly payment is… but owning the car costs…",
-              "Compared with… the selected scenario changes total interest by… so I would…"
+              "My monthly payment is… but owning the car costs…; I chose policy… because…",
+              "Compared with… my financing choice changes…; my insurance choice leaves me responsible for… and makes sense because…"
             ],
             "optional": false
           }
@@ -1766,6 +1766,12 @@ window.CURRICULUM={
     "N/A": "Not applicable to your situation.",
     "fees": "Extra charges for a product or service.",
     "price claim": "A statement about the cost of an offer.",
-    "FICA": "Payroll taxes supporting Social Security and Medicare."
+    "FICA": "Payroll taxes supporting Social Security and Medicare.",
+    "liability coverage": "Pays covered claims for harm you cause to others, up to the policy limits.",
+    "collision coverage": "Pays for covered collision damage to your own car, generally after a deductible.",
+    "comprehensive coverage": "Pays for covered non-collision losses such as hail, theft, vandalism or hitting an animal, generally after a deductible.",
+    "deductible": "Amount you generally pay toward a covered loss before insurance pays its share.",
+    "policy limits": "Maximum amounts the insurer will pay for covered claims under the policy.",
+    "exclusions": "Losses or circumstances that the insurance policy does not cover."
   }
 };
