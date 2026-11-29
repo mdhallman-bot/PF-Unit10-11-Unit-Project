@@ -1,0 +1,1771 @@
+/* Instructional content and stable backend field contract. */
+window.CURRICULUM={
+  "titles": [
+    "Research My Future Life",
+    "Build My Monthly Budget",
+    "Make My Budget Work",
+    "Become a Smarter Consumer",
+    "Stress-Test My Financial Life"
+  ],
+  "days": [
+    [
+      {
+        "id": "home",
+        "title": "Start here",
+        "intro": "<p><strong>Each day is a different graded assignment.</strong> Today: research an actual home, grocery shop for two weeks, and investigate a used car. Choose a city where you might live after school; you can change your mind as you learn. Don't sign in, contact sellers, apply, buy anything, or enter real personal details.</p><p><strong>Units 8/9 Insurance &amp; Taxes test:</strong> next class. Use the separate review posted by your teacher after completing today's research.</p><div class=\"flow\"><span>🏠 Find a home</span><span>🛒 Shop for food</span><span>🚗 Investigate a car</span><span>📝 Review &amp; PDF</span></div><p>Work at your own pace. Aim for about 20 minutes housing, 35 minutes groceries, 35 minutes car research, and time to submit. If you cannot finish, submit your current work and follow your teacher's instructions for finishing next class. Later days open only when your teacher releases them.</p><p><strong>Remember in five years:</strong> compare total cost, use take-home pay, protect yourself with independent research, prepare for irregular expenses, and leave room for saving.</p>",
+        "fields": []
+      },
+      {
+        "id": "housing",
+        "title": "Find my home",
+        "intro": "<p>Pick a city and find a real rental listing: <a href=\"https://www.apartments.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Apartments.com</a> · <a href=\"https://www.zillow.com/rent/\" target=\"_blank\" rel=\"noopener noreferrer\">Zillow Rentals</a> · <a href=\"https://www.realtor.com/rentals\" target=\"_blank\" rel=\"noopener noreferrer\">Realtor.com Rentals</a>. Use a plausible home for yourself and any roommates. Copy the listing link, not a search page. Note prices and the date; if a site is blocked, use another site or ask your teacher for a sample.</p><p><strong>Example:</strong> a $1,800 two-bedroom rental shared equally by two people costs $900 each, before utilities. A roommate could save you money, but a joint lease may make you responsible for more than your share if the roommate stops paying.</p><p><strong>Colorado pet rules:</strong> for ordinary pets, the monthly pet-rent cap is the greater of $35 or 1.5% of the full monthly rent; the extra refundable pet deposit is capped at $300. Example: $3,000 rent × 1.5% = $45. Other states have different rules. <a href=\"https://lawhelpcolorado.org/articles/pets-rental-homes\" target=\"_blank\" rel=\"noopener noreferrer\">Colorado Legal Services guidance</a> · <a href=\"https://law.justia.com/codes/colorado/title-38/tenants-and-landlords/article-12/part-1/section-38-12-106/\" target=\"_blank\" rel=\"noopener noreferrer\">C.R.S. § 38-12-106 (2025)</a>. Assistance animals have separate legal protections.</p>",
+        "fields": [
+          {
+            "id": "city",
+            "label": "City and state",
+            "type": "text",
+            "hint": "Example: Aurora, Colorado; use your selected city for all research.",
+            "optional": false
+          },
+          {
+            "id": "housingType",
+            "label": "Housing type",
+            "type": "select",
+            "options": [
+              "Apartment",
+              "Duplex",
+              "Townhouse",
+              "House",
+              "Room rental",
+              "Other"
+            ],
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "listingUrl",
+            "label": "Direct rental listing URL",
+            "type": "text",
+            "hint": "Copy the complete link to a real listing.",
+            "optional": false
+          },
+          {
+            "id": "rent",
+            "label": "Full advertised monthly rent ($)",
+            "type": "number",
+            "hint": "Not your share.",
+            "optional": false
+          },
+          {
+            "id": "bedrooms",
+            "label": "Bedrooms",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "bathrooms",
+            "label": "Bathrooms",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "size",
+            "label": "Size (square feet)",
+            "type": "text",
+            "hint": "If not listed, enter unknown.",
+            "optional": false
+          },
+          {
+            "id": "amenities",
+            "label": "What does this home provide?",
+            "type": "textarea",
+            "hint": "Describe appliances, laundry, parking, storage, location, features and pet policy. Note what is missing or unclear.",
+            "frames": [
+              "The listing provides…",
+              "A feature that affects my costs or daily life is… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "roommates",
+            "label": "Number of roommates (not counting you)",
+            "type": "number",
+            "hint": "0 means living alone. Use a whole number.",
+            "optional": false
+          },
+          {
+            "id": "rentShare",
+            "label": "Your monthly rent share ($)",
+            "type": "computed",
+            "hint": "Record the equal-split calculation, or enter your justified actual share."
+          },
+          {
+            "id": "includedUtilities",
+            "label": "Utilities or services included in rent",
+            "type": "text",
+            "hint": "List what the landlord includes; write none or unknown if appropriate.",
+            "optional": false
+          },
+          {
+            "id": "housingCosts",
+            "label": "Monthly housing expenses",
+            "type": "table",
+            "hint": "Research the bill or use a labeled planning estimate. If included in rent, record $0 additional. Your share cannot exceed the whole bill. If unknown, note the uncertainty in the source notes; use a reasonable provisional estimate rather than pretending it is zero."
+          },
+          {
+            "id": "housingSources",
+            "label": "Utility estimates and sources (optional)",
+            "type": "textarea",
+            "hint": "List URLs/date, what was included, and assumptions. No account setup.",
+            "frames": [
+              "My estimate for… comes from…",
+              "Because the listing does not specify…, I used…"
+            ],
+            "optional": true
+          },
+          {
+            "id": "moveInCosts",
+            "label": "One-time move-in cash",
+            "type": "table",
+            "hint": "Record your share of first rent, deposit, application and pet fees, setup, moving and other startup items. Use $0 only if not applicable; estimates should be noted. First rent is a cash timing cost, not an extra recurring rent."
+          },
+          {
+            "id": "petPlan",
+            "label": "Will you have a pet?",
+            "type": "select",
+            "options": [
+              "Yes",
+              "No",
+              "Possibly"
+            ],
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "petCosts",
+            "label": "Monthly pet costs",
+            "type": "table",
+            "hint": "If no pet, explicitly enter 0 for these rows. For Colorado, compare the property's full pet rent with the legal limit before splitting it. Budget for food and vet expenses too."
+          },
+          {
+            "id": "housingReason",
+            "label": "Why do you like this particular property?",
+            "type": "textarea",
+            "hint": "Use two specific features or aspects of location.",
+            "frames": [
+              "I like this property because…",
+              "The feature… is worth… to me because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "roommateReason",
+            "label": "Why live alone or with roommates?",
+            "type": "textarea",
+            "hint": "Explain the financial and nonfinancial reasons for your choice.",
+            "frames": [
+              "I chose… because…",
+              "Compared with the alternative, this decision changes my costs and…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "housingTradeoff",
+            "label": "What is one disadvantage or risk, and how could you manage it?",
+            "type": "textarea",
+            "hint": "Consider commute, privacy, lease obligations, upfront cash or utility uncertainty.",
+            "frames": [
+              "One downside is…",
+              "I could reduce the risk of… by…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "food",
+        "title": "Feed myself for two weeks",
+        "intro": "<p>Think about what you typically eat, not an idealized diet. Plan seven days, repeat or adapt them in week two. Count portions and leftovers so your groceries cover both weeks, including weekends. No need to buy or sign in.</p><p>Use <a href=\"https://www.walmart.com/cp/food/976759\" target=\"_blank\" rel=\"noopener noreferrer\">Walmart Grocery</a> · <a href=\"https://www.kingsoopers.com/\" target=\"_blank\" rel=\"noopener noreferrer\">King Soopers</a> · <a href=\"https://www.target.com/c/grocery/-/N-5xt1a\" target=\"_blank\" rel=\"noopener noreferrer\">Target Grocery</a> or another grocery site in your chosen city. Select a store or ZIP for the city, not your home address. Record real package sizes and prices. Don't assume coupons or membership prices unless you explain eligibility.</p><p><strong>Worked example:</strong> two 16-ounce bags of rice at $2.40 each cost $4.80. A recurring two-week bill of $150 averages $150 × 26 ÷ 12 = $325 a month (not $300). Pantry/cleaning supplies may last much longer: a $12 detergent lasting 3 months costs $4 per month on average.</p><p>Eating well is not a moral judgment. Consider taste, cost, time, variety and convenience. Compare fresh, frozen, canned and prepared food. Can you make a change you would actually keep?</p>",
+        "fields": [
+          {
+            "id": "eatingHabits",
+            "label": "What I usually eat",
+            "type": "table",
+            "hint": "Use short food names or phrases. Include drinks and snacks."
+          },
+          {
+            "id": "mealPlan",
+            "label": "Plan a week; repeat/adapt for two weeks",
+            "type": "table",
+            "hint": "Use short meal names. Note leftovers and meals out. Meals out go in restaurant costs, not the grocery cart."
+          },
+          {
+            "id": "storeLocation",
+            "label": "Store and city/ZIP used for prices",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "storeUrl",
+            "label": "Store website or cart/list link",
+            "type": "text",
+            "hint": "Use a public link only. Don't sign in or share account details.",
+            "optional": false
+          },
+          {
+            "id": "groceryRows",
+            "label": "Two-week grocery cart",
+            "type": "table",
+            "hint": "At least 12 researched line items; add more as needed. Quantity means number of packages, not portions. Include all items for your meals, snacks and drinks, and realistic quantities. Do not include household supplies here. Add applicable grocery taxes to an extra row if relevant."
+          },
+          {
+            "id": "householdRows",
+            "label": "Often-forgotten household supplies",
+            "type": "table",
+            "hint": "Research actual package prices, then estimate how many months each will last (0.5 = two weeks). Enter 0 and 1 month for items you don't use. These are ongoing costs, not two-week food purchases."
+          },
+          {
+            "id": "mealSource",
+            "label": "Meal and restaurant sources (optional)",
+            "type": "textarea",
+            "hint": "Record restaurant / menu link and meal, date, and how you estimated cooking cost or delivery fees.",
+            "frames": [
+              "I compared… using…",
+              "My delivery estimate includes… but may vary because…"
+            ],
+            "optional": true
+          },
+          {
+            "id": "restaurantComparison",
+            "label": "Compare the same type of meal at home, pickup and delivery",
+            "type": "table",
+            "hint": "Choose a real meal you enjoy. Use menu and available delivery estimates without checkout. Include food cost, applicable tax, fees and a realistic tip if applicable. Enter 0 when a charge doesn't apply. For home cooking use cost of portions, not the entire package."
+          },
+          {
+            "id": "diningFrequency",
+            "label": "Restaurant/pickup meals per month",
+            "type": "number",
+            "hint": "Exclude delivery; 0 if none. Account for these meals in your plan.",
+            "optional": false
+          },
+          {
+            "id": "deliveryFrequency",
+            "label": "Delivery meals per month",
+            "type": "number",
+            "hint": "Include fees and tips; 0 if none.",
+            "optional": false
+          },
+          {
+            "id": "foodReflection",
+            "label": "How well does your plan balance cost, nutrition, convenience and foods you enjoy?",
+            "type": "textarea",
+            "hint": "Use your own list. Identify one change you would actually consider.",
+            "frames": [
+              "My food plan balances… by…",
+              "One realistic change is… because it would affect…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "car",
+        "title": "Research a used car",
+        "intro": "<p>Even if you plan to use transit, learn how to buy a used car. Find a real listing using <a href=\"https://www.cars.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Cars.com</a> · <a href=\"https://www.autotrader.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AutoTrader</a> · <a href=\"https://www.cargurus.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CarGurus</a>. Choose a car you might plausibly buy, not a dream car you cannot afford. You will test affordability next class.</p><div class=\"flow\"><span>1. Compare model</span><span>2. Value the car</span><span>3. Check this vehicle</span><span>4. Inspect &amp; negotiate</span></div><p>Use <a href=\"https://www.edmunds.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds</a> or <a href=\"https://repairpal.com/reliability\" target=\"_blank\" rel=\"noopener noreferrer\">RepairPal</a> for model reliability and <a href=\"https://www.kbb.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Kelley Blue Book</a> or <a href=\"https://www.edmunds.com/appraisal/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds value</a> for fair purchase price. Compare similar year, trim, mileage, condition and location; trade-in value is not dealer retail value. Owner reviews are useful evidence, not guarantees.</p><p>Check <a href=\"https://www.carfax.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CARFAX</a> or the listing's free history report for accidents, title status, ownership and service history. If no free report, say unavailable and explain what you would request. Use <a href=\"https://www.nhtsa.gov/recalls\" target=\"_blank\" rel=\"noopener noreferrer\">NHTSA recall lookup</a> by VIN if listed or year/make/model otherwise; model-level results do not prove the specific vehicle has an open recall. Never buy a report for this activity.</p><p><strong>Before buying:</strong> review maintenance records; confirm title and odometer; test-drive with a responsible adult; have an independent mechanic inspect the car (a report doesn't show its current condition). Ask for the written out-the-door price with taxes and mandatory fees. Check the dealer's Buyers Guide for warranty or as-is status; decline optional add-ons you don't want. Get loan preapproval from a bank or credit union and compare APR, term and total cost. Never send money or sign under pressure. See <a href=\"https://consumer.ftc.gov/articles/buying-used-car-dealer\" target=\"_blank\" rel=\"noopener noreferrer\">FTC used-car guide</a>.</p>",
+        "fields": [
+          {
+            "id": "carUrl",
+            "label": "Direct vehicle listing URL",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "carYearMakeModelTrim",
+            "label": "Year, make, model and trim",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "mileage",
+            "label": "Odometer mileage",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "askingPrice",
+            "label": "Advertised price ($)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "sellerType",
+            "label": "Seller type",
+            "type": "select",
+            "options": [
+              "Dealer",
+              "Private seller",
+              "Other / unclear"
+            ],
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "carFeatures",
+            "label": "What features and condition details matter?",
+            "type": "textarea",
+            "hint": "Consider safety, cargo, fuel economy, age and visible condition.",
+            "frames": [
+              "This vehicle has…",
+              "The feature or condition detail… matters because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "carReason",
+            "label": "Why did you select it?",
+            "type": "textarea",
+            "hint": "Use the listing, not only the brand.",
+            "frames": [
+              "I chose this vehicle because…",
+              "Compared with another option, this car offers…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "reliabilitySource",
+            "label": "Reliability source URL (Edmunds, RepairPal, etc.)",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "reliabilityFinding",
+            "label": "What did you learn about this model's reliability?",
+            "type": "textarea",
+            "hint": "Name a concrete finding, possible concern or repair issue. If unavailable, state what you checked.",
+            "frames": [
+              "The research suggests…",
+              "A potential cost or reliability concern is… based on…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "valueSource",
+            "label": "KBB/Edmunds or comparable valuation link",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "marketValue",
+            "label": "Estimated comparable fair purchase value ($)",
+            "type": "number",
+            "hint": "Use midpoint if a range; note range and assumptions below.",
+            "optional": false
+          },
+          {
+            "id": "valueComparison",
+            "label": "Compare asking price to fair purchase value.",
+            "type": "textarea",
+            "hint": "Give dollar difference and explain whether it seems reasonable, considering condition/mileage.",
+            "frames": [
+              "The asking price is… compared with…",
+              "The difference of $… suggests… although…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "historyFinding",
+            "label": "Vehicle-history finding and source",
+            "type": "textarea",
+            "hint": "Report what the listing/CARFAX actually shows, or unavailable and what you would ask for. Do not infer a clean history from no data.",
+            "frames": [
+              "The history report shows… / was unavailable…",
+              "Before agreeing to buy I would verify… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "recallFinding",
+            "label": "Recall research and source",
+            "type": "textarea",
+            "hint": "State whether you used VIN or model, what was found, and what remains unknown.",
+            "frames": [
+              "I searched… and found…",
+              "This evidence does / does not establish… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "inspectionPlan",
+            "label": "What would you do before purchasing this specific car?",
+            "type": "textarea",
+            "hint": "Explain independent inspection, test drive and what you would do if seller refuses.",
+            "frames": [
+              "Before buying, I would…",
+              "If the inspection revealed… or the seller refused, I would…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "finance",
+        "title": "Finance and own the car",
+        "intro": "<p>The <strong>out-the-door price</strong> includes the vehicle, tax, title/registration at purchase and mandatory fees. The asking price alone is not enough. If exact fees are unknown, use an explicitly labeled planning estimate: asking price × 1.08 + $500 (illustrative only; actual local taxes/fees vary). Don't include optional add-ons unless you choose them.</p><p>Choose a down payment you could realistically save; this is a one-time cash cost. The amount borrowed = out-the-door price − down payment. Compare four illustrative APR scenarios at 60 months and three loan lengths at your selected APR. Lower payment is not necessarily cheaper overall. No rates are promised.</p><p>Gas example: 1,000 miles ÷ 28 MPG × $3.00 = $107.14 a month. Use <a href=\"https://www.fueleconomy.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FuelEconomy.gov</a> for the model and <a href=\"https://gasprices.aaa.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AAA gas prices</a> or a local public price source. Use a realistic commute and travel estimate, not an address.</p><p><strong>Insurance benchmark:</strong> $405/month for Colorado drivers in their 20s, $265/month general Colorado full coverage, from <a href=\"https://www.carinsurance.com/state/how-much-is-car-insurance-in-colorado/\" target=\"_blank\" rel=\"noopener noreferrer\">CarInsurance.com 2026 data</a>, checked Nov. 29, 2026. Use $405 for the young-adult scenario; actual rates vary by driver, car, coverage and state. If your state differs use a labeled estimate. No quotes with personal data. Classroom planning estimates: $75/month routine maintenance, $75/month separate unexpected repair reserve; research registration for your state or use a labeled $200/year placeholder. Avoid counting the initial registration fee again for the same period.</p>",
+        "fields": [
+          {
+            "id": "outTheDoorEstimate",
+            "label": "Estimated out-the-door price ($)",
+            "type": "number",
+            "hint": "Research or use the illustrated estimate; state assumptions below.",
+            "optional": false
+          },
+          {
+            "id": "feeNotes",
+            "label": "Price estimate assumptions (optional)",
+            "type": "textarea",
+            "hint": "What taxes, fees or add-ons are included? Is the price confirmed or estimated?",
+            "frames": [
+              "My out-the-door estimate includes…",
+              "This is provisional because…"
+            ],
+            "optional": true
+          },
+          {
+            "id": "downPayment",
+            "label": "Down payment ($)",
+            "type": "number",
+            "hint": "0 to out-the-door price; no invented money without a plan.",
+            "optional": false
+          },
+          {
+            "id": "loanComparison",
+            "label": "Compare APRs (60 months)",
+            "type": "table",
+            "hint": "Record scenarios using the calculator. Compare monthly payment, total interest and total paid including down payment. No actual loan offer."
+          },
+          {
+            "id": "financeChoice",
+            "label": "Financing scenario for your budget",
+            "type": "select",
+            "options": [
+              "4% / 36 months",
+              "4% / 60 months",
+              "4% / 72 months",
+              "7% / 36 months",
+              "7% / 60 months",
+              "7% / 72 months",
+              "12% / 36 months",
+              "12% / 60 months",
+              "12% / 72 months",
+              "18% / 36 months",
+              "18% / 60 months",
+              "18% / 72 months"
+            ],
+            "hint": "Choose an illustrative rate and term; if cash purchase, use full down payment.",
+            "optional": false
+          },
+          {
+            "id": "termComparison",
+            "label": "Compare terms at your selected APR",
+            "type": "table",
+            "hint": "Record 36, 60 and 72-month loan results. Look for the trade-off between monthly payment and interest."
+          },
+          {
+            "id": "mpg",
+            "label": "Estimated combined miles per gallon (MPG)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "monthlyMiles",
+            "label": "Expected miles driven per month",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "gasPrice",
+            "label": "Gas price per gallon ($)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "insuranceEstimate",
+            "label": "Monthly auto insurance estimate ($)",
+            "type": "number",
+            "hint": "Young-adult planning benchmark $405; other justified estimates permitted.",
+            "optional": false
+          },
+          {
+            "id": "maintenanceEstimate",
+            "label": "Monthly routine maintenance ($)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "repairReserve",
+            "label": "Monthly repair reserve ($)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "registrationEstimate",
+            "label": "Annual registration / renewal ($)",
+            "type": "number",
+            "hint": "The budget converts this to a monthly amount.",
+            "optional": false
+          },
+          {
+            "id": "parkingEstimate",
+            "label": "Monthly work parking / tolls ($)",
+            "type": "number",
+            "hint": "Do not count home parking twice; enter 0 if none.",
+            "optional": false
+          },
+          {
+            "id": "carCost",
+            "label": "Total estimated monthly car ownership cost ($)",
+            "type": "computed",
+            "hint": "Record loan payment + insurance + gas + maintenance + repair reserve + annual registration ÷ 12 + work parking."
+          },
+          {
+            "id": "transportChoice",
+            "label": "Transportation choice for my final budget",
+            "type": "select",
+            "options": [
+              "This car",
+              "Public transit / other non-car option",
+              "Undecided — use car for now"
+            ],
+            "hint": "Everyone completes the car investigation. Non-car option can use transit cost instead in Day 2.",
+            "optional": false
+          },
+          {
+            "id": "carReflection",
+            "label": "What do the loan comparisons and ownership costs tell you?",
+            "type": "textarea",
+            "hint": "Use two numbers. Explain a decision or trade-off and what you'd verify before signing.",
+            "frames": [
+              "My monthly payment is… but owning the car costs…",
+              "Compared with… the selected scenario changes total interest by… so I would…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "quiz",
+        "title": "Check my understanding",
+        "intro": "<p>Answer all five before clicking <strong>Check quiz</strong>. You'll see feedback after your attempt. Completion counts answered questions; accuracy is reported separately. If you revise, the saved score reflects your current answers. This is a formative check, not the unit test.</p>",
+        "fields": [
+          {
+            "id": "q1",
+            "label": "Which income amount should you use to plan monthly cash expenses?",
+            "type": "quiz",
+            "options": [
+              "Annual salary before deductions",
+              "Monthly take-home pay",
+              "Employer's total benefit cost",
+              "The maximum credit limit"
+            ],
+            "key": "B",
+            "feedback": "Take-home pay is what remains after payroll deductions."
+          },
+          {
+            "id": "q2",
+            "label": "A rental advertises $1,200/month, but utilities and required fees are separate. What belongs in your housing budget?",
+            "type": "quiz",
+            "options": [
+              "Only the $1,200 rent",
+              "Rent and the refundable deposit every month",
+              "Rent plus only optional furniture purchases",
+              "Rent plus tenant-paid utilities, required fees and renters insurance"
+            ],
+            "key": "D",
+            "feedback": "Monthly housing includes rent and the recurring costs you pay."
+          },
+          {
+            "id": "q3",
+            "label": "A repeating two-week grocery plan costs $150. Which calculation gives its average monthly cost?",
+            "type": "quiz",
+            "options": [
+              "$150 × 26 ÷ 12",
+              "$150 × 12 ÷ 26",
+              "$150 ÷ 2",
+              "$150 × 52"
+            ],
+            "key": "A",
+            "feedback": "There are about 26 two-week shopping periods per year."
+          },
+          {
+            "id": "q4",
+            "label": "A dealer shows you a vehicle-history report with no reported accidents. What is a sensible next step?",
+            "type": "quiz",
+            "options": [
+              "Assume the car has no mechanical problems",
+              "Skip the inspection if the model has good reviews",
+              "Arrange an independent mechanical inspection",
+              "Offer the dealer the listed price immediately"
+            ],
+            "key": "C",
+            "feedback": "History reports can miss damage or mechanical problems. Inspect the specific car."
+          },
+          {
+            "id": "q5",
+            "label": "A dealership asks only what monthly payment you can afford. What should you compare first?",
+            "type": "quiz",
+            "options": [
+              "The largest loan the dealer offers",
+              "Written out-the-door price and total loan cost",
+              "The number of months with no down payment",
+              "The dealership's advertised payment alone"
+            ],
+            "key": "B",
+            "feedback": "Compare the price, financing terms and total cost instead of focusing only on payment."
+          }
+        ]
+      },
+      {
+        "id": "extension",
+        "title": "Optional extensions",
+        "intro": "<p>Finished? Choose a meaningful extension: compare a second property, price the same grocery products at another store, or compare another used car. Alternatively, work on the separate Units 8/9 review. Extensions do not count toward your completion grade.</p>",
+        "fields": [
+          {
+            "id": "extensionWork",
+            "label": "Optional comparison findings",
+            "type": "textarea",
+            "hint": "Include source links and numbers.",
+            "frames": [
+              "I compared… and found…",
+              "The alternative changes… because…"
+            ],
+            "optional": true
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "income",
+        "title": "What comes into my account?",
+        "intro": "<p>Start with a plausible entry-level career and the city you chose. Revisit your Units 6/7 career research. Use <a href=\"https://www.bls.gov/ooh/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS Occupational Outlook Handbook</a> or a local entry-level job posting; national median pay is not necessarily starting pay. Use a fictional monthly paycheck or an estimate with documented assumptions from <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener noreferrer\">IRS withholding resources</a> and relevant state resources; never enter personal details. If the teacher provides an example paycheck, use it.</p><p>Example (fictional): $4,000 gross monthly pay − $750 taxes − $250 benefits = $3,000 take-home pay. Gross is before deductions; take-home is available cash. Don't count payroll-deducted benefits or retirement a second time.</p>",
+        "fields": [
+          {
+            "id": "career",
+            "label": "Career and city / entry-level job",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "incomeSource",
+            "label": "Source URL / teacher-provided paycheck and date",
+            "type": "text",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "grossIncome",
+            "label": "Monthly gross pay ($)",
+            "type": "number",
+            "hint": "",
+            "optional": false
+          },
+          {
+            "id": "payrollDeductions",
+            "label": "Monthly total payroll deductions ($)",
+            "type": "number",
+            "hint": "Federal/state income tax, FICA, benefits, retirement if deducted. Use a documented estimate.",
+            "optional": false
+          },
+          {
+            "id": "takeHomeIncome",
+            "label": "Monthly take-home pay ($)",
+            "type": "computed",
+            "hint": "Record gross minus deductions; explain any other income separately if needed."
+          },
+          {
+            "id": "incomeNotes",
+            "label": "Income assumptions (optional)",
+            "type": "textarea",
+            "hint": "State hourly/annual conversion, source and what deductions include.",
+            "frames": [
+              "I estimated gross pay by…",
+              "My take-home figure depends on…"
+            ],
+            "optional": true
+          }
+        ]
+      },
+      {
+        "id": "budget",
+        "title": "Build a complete monthly budget",
+        "intro": "<p>Click <strong>Import Day 1 research</strong> to fill applicable amounts from your research. It won't overwrite filled rows unless you explicitly approve replacing them. Review every row and choose its source/basis. Fill missing expenses with a researched amount, clearly labeled estimate, or explicit $0/N/A when it truly does not apply.</p><p>Research cell phone and internet plans without account creation; use the local electric/water/gas utility pages or a documented classroom estimate. If a bill is included in rent, use $0 in its separate row. Use your personal share, not the whole household's bill. For transit, research a pass or actual expected rides. Only count medical/retirement cash costs not already deducted. Household supplies include hygiene products; personal care is for services such as haircuts. Restaurants and delivery are separate. Budget for gifts, travel, annual renewals and replacement purchases, even if they aren't billed monthly.</p><p>Example: annual registration of $240 is $20/month. A $500 monthly expense can reduce annual savings by $6,000. A surplus is money left after allocations; a deficit means the plan exceeds income. Saving is part of your plan, not just whatever is left over.</p>",
+        "fields": [
+          {
+            "id": "budgetRows",
+            "label": "Monthly budget — all expenses",
+            "type": "table",
+            "hint": "All 41 categories need a monthly amount and basis. You may enter 0 if not applicable; estimate where uncertain and label the estimate. Do not double count. Imported amounts are starting points for review."
+          },
+          {
+            "id": "housingCheck",
+            "label": "Check housing, utilities and pet costs.",
+            "type": "textarea",
+            "hint": "Explain how your rent share and included expenses are reflected; identify an unknown or one-time cost.",
+            "frames": [
+              "My housing total includes…",
+              "I avoided double counting… and still need to verify…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "foodCheck",
+            "label": "Check food and household spending.",
+            "type": "textarea",
+            "hint": "Explain how two-week groceries, supplies and eating out become monthly expenses.",
+            "frames": [
+              "My monthly food plan includes…",
+              "I converted… using… and accounted for…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "transportCheck",
+            "label": "Check transportation costs.",
+            "type": "textarea",
+            "hint": "Explain your chosen transportation, which costs appear and why any are zero.",
+            "frames": [
+              "My transportation choice is… so I budgeted…",
+              "I included… because the full cost is…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "savingsPlan",
+            "label": "How will you save for emergencies and long-term goals?",
+            "type": "textarea",
+            "hint": "Use amounts in your budget and identify any payroll contributions already counted.",
+            "frames": [
+              "I plan to save… each month for…",
+              "My allocations protect… while leaving room for…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "balanceReflection",
+            "label": "Does your plan balance? What surprised you?",
+            "type": "textarea",
+            "hint": "Use take-home income, total allocated and surplus/deficit.",
+            "frames": [
+              "My income is… and my monthly allocations are…",
+              "The difference of… means I need to…"
+            ],
+            "optional": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "adjust",
+        "title": "Make the budget work",
+        "intro": "<p>Budgeting is a plan, not a punishment. Identify fixed expenses (generally stable each month) and variable expenses (change with use). A need/want distinction depends on circumstances: transportation may be essential, but a luxury vehicle is a choice. Even fixed costs can change at renewal.</p><p>Try two meaningful changes. Don't assume you can just cancel a lease or car loan; discuss contract limits. Try a less expensive rental, different transportation, lower delivery spending, a different phone plan or a new savings goal. Be careful about cutting emergency savings just to make the budget look balanced. If your budget is already balanced, aim to improve resilience.</p><p>Example: reducing delivery by $80 and choosing a phone plan $25 cheaper frees $105/month or $1,260/year. Consider what you give up in return.</p>",
+        "fields": [
+          {
+            "id": "originalBalance",
+            "label": "Day 2 original surplus or deficit ($)",
+            "type": "computed",
+            "hint": "Record your take-home minus the Day 2 budget; negative is a deficit."
+          },
+          {
+            "id": "adjustedBudgetRows",
+            "label": "Revised monthly budget",
+            "type": "table",
+            "hint": "Copy Day 2 amounts, then edit at least two meaningful categories. Do not alter the original Day 2 table. If a change affects multiple lines, update all affected costs."
+          },
+          {
+            "id": "changeOne",
+            "label": "First change",
+            "type": "textarea",
+            "hint": "State old and new amounts and what you changed.",
+            "frames": [
+              "I changed… from $… to $…",
+              "This frees/costs… per month because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "changeTwo",
+            "label": "Second change",
+            "type": "textarea",
+            "hint": "Use another realistic budget category.",
+            "frames": [
+              "My second change was…",
+              "The trade-off of changing… is…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "tradeoffReason",
+            "label": "Which change is easier to sustain and why?",
+            "type": "textarea",
+            "hint": "Consider needs/wants, contract limits, time and quality of life.",
+            "frames": [
+              "I could maintain… because…",
+              "Although… saves more, I would choose… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "savingsGoal",
+            "label": "Choose a specific savings goal.",
+            "type": "textarea",
+            "hint": "State target amount, monthly contribution and expected time. Divide target by contribution to estimate months (no interest assumed).",
+            "frames": [
+              "My goal is $… and I can save $… per month.",
+              "At this rate, I expect… months; the main obstacle is…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "irregularExpensePlan",
+            "label": "Plan for a predictable nonmonthly expense.",
+            "type": "textarea",
+            "hint": "Choose an actual expense (e.g., tires, gifts or annual fee). Estimate annual cost and monthly reserve; place it in the revised budget without double counting.",
+            "frames": [
+              "I expect… to cost $… per year.",
+              "A monthly reserve of $… helps because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "budgetReflection",
+            "label": "How does your revised budget compare with the original?",
+            "type": "textarea",
+            "hint": "Use both balances and explain whether it is more sustainable.",
+            "frames": [
+              "My revised balance is… compared with…",
+              "The change improves or reduces my financial flexibility because…"
+            ],
+            "optional": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "consumer",
+        "title": "Become a smarter consumer",
+        "intro": "<p>Businesses try to influence how we spend. A sale price, influencer recommendation, subscription, installment payment or countdown timer can make a purchase feel urgent. A consumer compares the full cost and checks independent evidence.</p><div class=\"flow\"><span>Compare</span><span>Verify</span><span>Read terms</span><span>Decide</span></div><p><strong>Unit price:</strong> $4.80 for 16 oz = $0.30/oz; $7.20 for 32 oz = $0.225/oz. The larger package has lower unit cost but isn't necessarily a better choice if it spoils or you cannot afford it. Compare the same unit.</p><p><strong>Subscription:</strong> a $9.99 monthly plan costs $119.88/year before tax. A $90 annual plan may save $29.88 if you use it all year, but has upfront cost and may have cancellation limits. A free trial can renew automatically.</p><p><strong>Purchase financing:</strong> $180 cash vs. 12 payments of $19 costs $228, a $48 difference. A no-interest offer may have late fees or deferred-interest conditions. Read terms and compare totals.</p><p><strong>Scam signs:</strong> urgency, a demand for gift cards/crypto, requests for codes or passwords, unusually cheap offers, and messages asking you to click an unfamiliar link. Verify independently by finding the company's official website or known phone number. For help: <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FTC ReportFraud</a> · <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener noreferrer\">CFPB consumer complaints</a> · <a href=\"https://coag.gov/consumer-protection/\" target=\"_blank\" rel=\"noopener noreferrer\">Colorado Attorney General consumer protection</a>. For disputes, keep receipts and written terms, contact the seller and your payment provider promptly, and seek appropriate consumer assistance. Protections depend on transaction and facts; refunds are not guaranteed.</p>",
+        "fields": [
+          {
+            "id": "unitPriceComparison",
+            "label": "Compare two real package sizes from a store.",
+            "type": "textarea",
+            "hint": "Record item, each package size and price, calculate cost per identical unit, include link/date, and choose considering waste and cash.",
+            "frames": [
+              "Option A costs… per… and option B costs… per…",
+              "Even though… has a lower unit price, I would choose… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "subscriptionComparison",
+            "label": "Compare two ways to buy a subscription or service.",
+            "type": "textarea",
+            "hint": "Research a real plan or use the example. Record monthly and annual total, renewal/cancellation terms, source and choice. No account needed.",
+            "frames": [
+              "The monthly option costs… per year versus…",
+              "The cheaper total is… but I also consider…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "purchaseComparison",
+            "label": "Compare cash and financing or two actual purchase offers.",
+            "type": "textarea",
+            "hint": "Choose a product; record total cash price, installment total, fees/terms, and source or use the example. Connect to your budget.",
+            "frames": [
+              "The cash option costs… and the installment option costs…",
+              "The extra… affects my budget or future savings by…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "adAnalysis",
+            "label": "Analyze a real advertisement or product listing.",
+            "type": "textarea",
+            "hint": "Describe a persuasion technique, price claim, what information is missing, and how you'd check it. Provide URL or describe ad.",
+            "frames": [
+              "The ad encourages spending by…",
+              "The claim… could be misleading if…; I would verify…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "scamResponse",
+            "label": "A 'landlord' says you must send a gift-card deposit today before seeing the unit. What would you do?",
+            "type": "textarea",
+            "hint": "Identify red flags, protect your money and verify through independent channels.",
+            "frames": [
+              "I would not… because…",
+              "To verify the listing independently, I would… and if… I would…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "consumerProtection",
+            "label": "A dealer refuses an independent inspection but says the car history is clean. What protects you?",
+            "type": "textarea",
+            "hint": "Use the FTC guide and the difference between history and inspection; include another protection.",
+            "frames": [
+              "I would… before buying because…",
+              "The history report cannot prove…; I would also request…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "consumerReflection",
+            "label": "What consumer habit will save you the most money over time?",
+            "type": "textarea",
+            "hint": "Connect one specific choice to your own budget and long-term goals.",
+            "frames": [
+              "I will… before buying…",
+              "Doing this could protect… because…"
+            ],
+            "optional": false
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "id": "stress",
+        "title": "Life happens",
+        "intro": "<p>Use your Day 3 revised budget and choose one event from the list. Your job is to distinguish a one-time cost from a recurring change. Emergency savings cover an unexpected necessary expense; a reserve for annual costs is different. If you have little saved, identify a realistic temporary plan and the trade-offs of debt, extra income or spending cuts. Do not assume you can spend savings you have not yet accumulated.</p><p>Example: a $600 car repair is one-time. If you have $250 available, the remaining gap is $350. If work hours decrease by $300/month, income is lower every month until hours return. Adjust the budget to reflect the correct time period.</p>",
+        "fields": [
+          {
+            "id": "emergencyScenario",
+            "label": "Choose an event",
+            "type": "select",
+            "options": [
+              "$600 one-time car repair",
+              "$250 one-time dental bill",
+              "$125/month rent increase",
+              "$400/month take-home pay reduction",
+              "$120 one-time forgotten annual renewal",
+              "$700 one-time emergency vet bill"
+            ],
+            "hint": "Pick an event relevant to your plan (or use the dental scenario).",
+            "optional": false
+          },
+          {
+            "id": "emergencyImpact",
+            "label": "What changes financially?",
+            "type": "textarea",
+            "hint": "Separate one-time amount and recurring change; calculate this month's available money or gap. State assumptions about savings already available.",
+            "frames": [
+              "The event costs… and is one-time / recurring…",
+              "Compared with my normal budget, I now have… because…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "emergencyResponse",
+            "label": "How would you respond without creating unnecessary long-term harm?",
+            "type": "textarea",
+            "hint": "Consider savings, payment options, cutting expenses and verified help. Explain cost and trade-offs.",
+            "frames": [
+              "My first step would be…",
+              "Using… instead of… reduces the risk of…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "revisedBudgetRows",
+            "label": "Budget after the event",
+            "type": "table",
+            "hint": "Copy Day 3 amounts. Adjust affected recurring rows; if handling a one-time cost, put the net cash paid this month in Other and label it in your response. For reduced income, the display applies a $400 income reduction. Do not count a one-time cost as a permanent monthly expense."
+          },
+          {
+            "id": "emergencyFundPlan",
+            "label": "How will you build or rebuild your emergency fund?",
+            "type": "textarea",
+            "hint": "Choose a practical contribution, target and timeline. Calculate months if possible.",
+            "frames": [
+              "My emergency fund goal is… and I will contribute…",
+              "If I use… for this event, I can rebuild it by…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "longTermPlan",
+            "label": "How will you protect your long-term goals while addressing the event?",
+            "type": "textarea",
+            "hint": "Reference savings, insurance, debt or career decisions and a practical next step.",
+            "frames": [
+              "I can protect my goal by…",
+              "The trade-off between… and… is… so I will…"
+            ],
+            "optional": false
+          },
+          {
+            "id": "finalReflection",
+            "label": "What three financial habits would you want your future self to remember?",
+            "type": "textarea",
+            "hint": "Reference at least two specific numbers or findings from your project; explain the choices, not just the terms.",
+            "frames": [
+              "The most useful habits I learned are…",
+              "My research showed… and…; this matters because…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "quiz",
+        "title": "Final formative check",
+        "intro": "<p>Answer all five, then check for feedback. The quiz measures accuracy separately from completion; the finals test is separate.</p>",
+        "fields": [
+          {
+            "id": "q1",
+            "label": "What should a realistic monthly budget begin with?",
+            "type": "quiz",
+            "options": [
+              "The largest advertised salary",
+              "Only fixed expenses",
+              "Take-home pay and all expected expenses",
+              "The maximum amount a lender offers"
+            ],
+            "key": "C",
+            "feedback": "Budget with cash available and include recurring and irregular expenses."
+          },
+          {
+            "id": "q2",
+            "label": "Annual registration is $240. How much should you set aside each month?",
+            "type": "quiz",
+            "options": [
+              "$20",
+              "$12",
+              "$24",
+              "$240"
+            ],
+            "key": "A",
+            "feedback": "Divide the annual cost by 12."
+          },
+          {
+            "id": "q3",
+            "label": "An online seller pressures you to buy today. What is your best first response?",
+            "type": "quiz",
+            "options": [
+              "Pay quickly to reserve the advertised discount",
+              "Ask the seller to confirm their own claim",
+              "Rely on the ad's positive reviews alone",
+              "Check independent sources and written purchase terms"
+            ],
+            "key": "D",
+            "feedback": "Verify independently and avoid pressure."
+          },
+          {
+            "id": "q4",
+            "label": "You have an emergency fund and face an unexpected necessary repair. What is a reasonable plan?",
+            "type": "quiz",
+            "options": [
+              "Avoid the repair indefinitely to preserve savings",
+              "Use needed savings, adjust spending and rebuild the fund",
+              "Finance it immediately without comparing options",
+              "Cancel retirement contributions permanently"
+            ],
+            "key": "B",
+            "feedback": "Emergency savings exist for this purpose; replenish them when possible."
+          },
+          {
+            "id": "q5",
+            "label": "Two car loans have different terms and payments. How should you decide?",
+            "type": "quiz",
+            "options": [
+              "Choose the longest term automatically",
+              "Choose the lowest monthly payment regardless of total",
+              "Compare total cost and effects on your budget and future savings",
+              "Pick whichever the dealer mentions first"
+            ],
+            "key": "C",
+            "feedback": "Consider the full financial trade-off, including opportunity cost."
+          }
+        ]
+      }
+    ]
+  ],
+  "tables": {
+    "housingCosts": {
+      "id": "expense",
+      "rows": [
+        "electricity",
+        "heatingGas",
+        "waterSewer",
+        "trash",
+        "internet",
+        "parking",
+        "rentersInsurance",
+        "otherFees"
+      ],
+      "columns": [
+        {
+          "key": "included",
+          "label": "Included in rent?",
+          "type": "select",
+          "options": [
+            "Yes",
+            "No",
+            "Unknown",
+            "N/A"
+          ]
+        },
+        {
+          "key": "monthly",
+          "label": "Full tenant bill / month ($)",
+          "type": "number"
+        },
+        {
+          "key": "share",
+          "label": "Your monthly share ($)",
+          "type": "number"
+        }
+      ]
+    },
+    "moveInCosts": {
+      "id": "expense",
+      "rows": [
+        "firstRent",
+        "securityDeposit",
+        "applicationFees",
+        "petDeposit",
+        "utilitySetup",
+        "moving",
+        "other"
+      ],
+      "columns": [
+        {
+          "key": "amount",
+          "label": "Your one-time cash needed ($)",
+          "type": "number"
+        }
+      ]
+    },
+    "petCosts": {
+      "id": "expense",
+      "rows": [
+        "petRent",
+        "foodSupplies",
+        "routineVet",
+        "emergencyVet",
+        "groomingOther"
+      ],
+      "columns": [
+        {
+          "key": "amount",
+          "label": "Your monthly cost ($)",
+          "type": "number"
+        }
+      ]
+    },
+    "groceryRows": {
+      "min": 12,
+      "columns": [
+        {
+          "key": "item",
+          "label": "Product / food",
+          "type": "text"
+        },
+        {
+          "key": "package",
+          "label": "Package size",
+          "type": "text"
+        },
+        {
+          "key": "quantity",
+          "label": "Number of packages",
+          "type": "number"
+        },
+        {
+          "key": "price",
+          "label": "Price per package ($)",
+          "type": "number"
+        }
+      ],
+      "total": "grocery"
+    },
+    "householdRows": {
+      "id": "item",
+      "rows": [
+        "toiletPaper",
+        "paperTowels",
+        "wrapFoil",
+        "foodStorage",
+        "dishSoap",
+        "laundry",
+        "trashBags",
+        "cleaning",
+        "oralCare",
+        "hairCare",
+        "bodyCare",
+        "deodorant",
+        "otherHygiene",
+        "pantry"
+      ],
+      "columns": [
+        {
+          "key": "price",
+          "label": "Price of package ($)",
+          "type": "number"
+        },
+        {
+          "key": "months",
+          "label": "Months it lasts",
+          "type": "number"
+        }
+      ]
+    },
+    "mealPlan": {
+      "id": "day",
+      "rows": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ],
+      "columns": [
+        {
+          "key": "breakfast",
+          "label": "Breakfast",
+          "type": "text"
+        },
+        {
+          "key": "lunch",
+          "label": "Lunch",
+          "type": "text"
+        },
+        {
+          "key": "dinner",
+          "label": "Dinner",
+          "type": "text"
+        },
+        {
+          "key": "snacksDrinks",
+          "label": "Snacks / drinks",
+          "type": "text"
+        }
+      ]
+    },
+    "eatingHabits": {
+      "id": "meal",
+      "rows": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snacks",
+        "drinks"
+      ],
+      "columns": [
+        {
+          "key": "foods",
+          "label": "Typical foods / drinks",
+          "type": "text"
+        }
+      ]
+    },
+    "restaurantComparison": {
+      "id": "method",
+      "rows": [
+        "home",
+        "pickup",
+        "delivery"
+      ],
+      "columns": [
+        {
+          "key": "food",
+          "label": "Meal ($)",
+          "type": "number"
+        },
+        {
+          "key": "tax",
+          "label": "Tax ($)",
+          "type": "number"
+        },
+        {
+          "key": "deliveryFee",
+          "label": "Delivery fee ($)",
+          "type": "number"
+        },
+        {
+          "key": "serviceFee",
+          "label": "Service fee ($)",
+          "type": "number"
+        },
+        {
+          "key": "tip",
+          "label": "Tip ($)",
+          "type": "number"
+        }
+      ]
+    },
+    "loanComparison": {
+      "id": "apr",
+      "rows": [
+        "4",
+        "7",
+        "12",
+        "18"
+      ],
+      "columns": [
+        {
+          "key": "monthly",
+          "label": "Monthly payment ($)",
+          "type": "number"
+        },
+        {
+          "key": "interest",
+          "label": "Total interest ($)",
+          "type": "number"
+        },
+        {
+          "key": "totalPaid",
+          "label": "Total paid incl. down payment ($)",
+          "type": "number"
+        }
+      ],
+      "computed": true
+    },
+    "termComparison": {
+      "id": "term",
+      "rows": [
+        "36",
+        "60",
+        "72"
+      ],
+      "columns": [
+        {
+          "key": "monthly",
+          "label": "Monthly payment ($)",
+          "type": "number"
+        },
+        {
+          "key": "interest",
+          "label": "Total interest ($)",
+          "type": "number"
+        },
+        {
+          "key": "totalPaid",
+          "label": "Total paid incl. down payment ($)",
+          "type": "number"
+        }
+      ],
+      "computed": true
+    },
+    "budgetRows": {
+      "id": "expense",
+      "rows": [
+        "rent",
+        "electricity",
+        "heatingGas",
+        "waterSewer",
+        "trash",
+        "internet",
+        "parkingHousing",
+        "rentersInsurance",
+        "housingFees",
+        "petRent",
+        "petCare",
+        "groceries",
+        "restaurants",
+        "delivery",
+        "household",
+        "carPayment",
+        "carInsurance",
+        "fuel",
+        "maintenance",
+        "repairReserve",
+        "registration",
+        "parkingTransport",
+        "transit",
+        "cellPhone",
+        "healthInsurance",
+        "medical",
+        "studentLoan",
+        "creditCard",
+        "otherDebt",
+        "clothing",
+        "personalCare",
+        "hobbies",
+        "subscriptions",
+        "entertainment",
+        "childcareFamily",
+        "giftsTravel",
+        "otherIrregular",
+        "emergencySavings",
+        "retirement",
+        "otherSavings",
+        "other"
+      ],
+      "columns": [
+        {
+          "key": "amount",
+          "label": "Monthly amount ($)",
+          "type": "number"
+        },
+        {
+          "key": "basis",
+          "label": "Source / basis",
+          "type": "select",
+          "options": [
+            "Research",
+            "Day 1 research",
+            "Estimate",
+            "Payroll deduction — excluded",
+            "N/A — zero"
+          ]
+        }
+      ]
+    },
+    "adjustedBudgetRows": {
+      "id": "expense",
+      "rows": [
+        "rent",
+        "electricity",
+        "heatingGas",
+        "waterSewer",
+        "trash",
+        "internet",
+        "parkingHousing",
+        "rentersInsurance",
+        "housingFees",
+        "petRent",
+        "petCare",
+        "groceries",
+        "restaurants",
+        "delivery",
+        "household",
+        "carPayment",
+        "carInsurance",
+        "fuel",
+        "maintenance",
+        "repairReserve",
+        "registration",
+        "parkingTransport",
+        "transit",
+        "cellPhone",
+        "healthInsurance",
+        "medical",
+        "studentLoan",
+        "creditCard",
+        "otherDebt",
+        "clothing",
+        "personalCare",
+        "hobbies",
+        "subscriptions",
+        "entertainment",
+        "childcareFamily",
+        "giftsTravel",
+        "otherIrregular",
+        "emergencySavings",
+        "retirement",
+        "otherSavings",
+        "other"
+      ],
+      "columns": [
+        {
+          "key": "amount",
+          "label": "Revised monthly amount ($)",
+          "type": "number"
+        }
+      ]
+    },
+    "revisedBudgetRows": {
+      "id": "expense",
+      "rows": [
+        "rent",
+        "electricity",
+        "heatingGas",
+        "waterSewer",
+        "trash",
+        "internet",
+        "parkingHousing",
+        "rentersInsurance",
+        "housingFees",
+        "petRent",
+        "petCare",
+        "groceries",
+        "restaurants",
+        "delivery",
+        "household",
+        "carPayment",
+        "carInsurance",
+        "fuel",
+        "maintenance",
+        "repairReserve",
+        "registration",
+        "parkingTransport",
+        "transit",
+        "cellPhone",
+        "healthInsurance",
+        "medical",
+        "studentLoan",
+        "creditCard",
+        "otherDebt",
+        "clothing",
+        "personalCare",
+        "hobbies",
+        "subscriptions",
+        "entertainment",
+        "childcareFamily",
+        "giftsTravel",
+        "otherIrregular",
+        "emergencySavings",
+        "retirement",
+        "otherSavings",
+        "other"
+      ],
+      "columns": [
+        {
+          "key": "amount",
+          "label": "After-event monthly amount ($)",
+          "type": "number"
+        }
+      ]
+    }
+  },
+  "labels": {
+    "rent": "Rent (your share)",
+    "electricity": "Electricity",
+    "heatingGas": "Natural gas / heating",
+    "waterSewer": "Water / sewer",
+    "trash": "Trash",
+    "internet": "Internet",
+    "parkingHousing": "Home parking",
+    "rentersInsurance": "Renters insurance",
+    "housingFees": "Other housing fees",
+    "petRent": "Pet rent",
+    "petCare": "Pet care (food, vet, etc.)",
+    "groceries": "Groceries",
+    "restaurants": "Restaurant / pickup meals",
+    "delivery": "Delivery (per meal)",
+    "household": "Household supplies / toiletries",
+    "carPayment": "Car loan payment",
+    "carInsurance": "Auto insurance",
+    "fuel": "Gas / fuel",
+    "maintenance": "Routine maintenance",
+    "repairReserve": "Car repair reserve",
+    "registration": "Registration (annual ÷ 12)",
+    "parkingTransport": "Work parking / tolls",
+    "transit": "Transit / rideshare",
+    "cellPhone": "Cell phone and device",
+    "healthInsurance": "Health insurance (not payroll deducted)",
+    "medical": "Medical, dental, vision, prescriptions",
+    "studentLoan": "Student loan payment",
+    "creditCard": "Credit card payment",
+    "otherDebt": "Other debt",
+    "clothing": "Clothing / shoes",
+    "personalCare": "Haircuts / personal services",
+    "hobbies": "Hobbies / gym",
+    "subscriptions": "Streaming / app subscriptions",
+    "entertainment": "Entertainment / social spending",
+    "childcareFamily": "Childcare / family support",
+    "giftsTravel": "Gifts / travel",
+    "otherIrregular": "Other irregular expenses",
+    "emergencySavings": "Emergency savings",
+    "retirement": "Retirement investing (not payroll deducted)",
+    "otherSavings": "Other savings goals",
+    "other": "Other expenses",
+    "firstRent": "First month's rent (your share)",
+    "securityDeposit": "Refundable security deposit (your share)",
+    "applicationFees": "Application / admin fees",
+    "petDeposit": "Pet deposit (your share)",
+    "utilitySetup": "Utility setup / deposits",
+    "moving": "Moving expenses",
+    "otherFees": "Other required housing fees",
+    "foodSupplies": "Pet food / supplies",
+    "routineVet": "Routine veterinary care reserve",
+    "emergencyVet": "Emergency veterinary reserve",
+    "groomingOther": "Grooming / other pet costs",
+    "toiletPaper": "Toilet paper",
+    "paperTowels": "Paper towels",
+    "wrapFoil": "Plastic wrap / foil",
+    "foodStorage": "Food storage bags / containers",
+    "dishSoap": "Dish soap / dishwasher detergent",
+    "laundry": "Laundry detergent",
+    "trashBags": "Trash bags",
+    "cleaning": "Cleaning supplies",
+    "oralCare": "Toothpaste / toothbrush",
+    "hairCare": "Shampoo / conditioner",
+    "bodyCare": "Soap / body wash",
+    "deodorant": "Deodorant",
+    "otherHygiene": "Other hygiene supplies",
+    "pantry": "Pantry basics (oil, spices, etc.)",
+    "home": "Cook at home (per meal)",
+    "pickup": "Pickup (per meal)",
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snacks": "Snacks",
+    "drinks": "Drinks",
+    "Mon": "Monday",
+    "Tue": "Tuesday",
+    "Wed": "Wednesday",
+    "Thu": "Thursday",
+    "Fri": "Friday",
+    "Sat": "Saturday",
+    "Sun": "Sunday"
+  },
+  "budgetIds": [
+    "rent",
+    "electricity",
+    "heatingGas",
+    "waterSewer",
+    "trash",
+    "internet",
+    "parkingHousing",
+    "rentersInsurance",
+    "housingFees",
+    "petRent",
+    "petCare",
+    "groceries",
+    "restaurants",
+    "delivery",
+    "household",
+    "carPayment",
+    "carInsurance",
+    "fuel",
+    "maintenance",
+    "repairReserve",
+    "registration",
+    "parkingTransport",
+    "transit",
+    "cellPhone",
+    "healthInsurance",
+    "medical",
+    "studentLoan",
+    "creditCard",
+    "otherDebt",
+    "clothing",
+    "personalCare",
+    "hobbies",
+    "subscriptions",
+    "entertainment",
+    "childcareFamily",
+    "giftsTravel",
+    "otherIrregular",
+    "emergencySavings",
+    "retirement",
+    "otherSavings",
+    "other"
+  ],
+  "vocab": {
+    "take-home pay": "Income remaining after payroll deductions.",
+    "gross pay": "Pay before deductions.",
+    "gross income": "Income before taxes and other deductions.",
+    "payroll deductions": "Money withheld from a paycheck for taxes, benefits or other purposes.",
+    "rent": "Payment to use a home or other property.",
+    "utilities": "Services such as electricity, water and gas.",
+    "lease": "A contract for renting property for a period of time.",
+    "joint lease": "Rental agreement signed by multiple tenants, with obligations defined by its terms.",
+    "tenant": "Person who rents property.",
+    "landlord": "Person or business that rents property to a tenant.",
+    "amenities": "Features or services included with a property.",
+    "security deposit": "Money held to cover allowed damage or unpaid obligations, often refundable.",
+    "refundable": "Able to be returned under stated conditions.",
+    "pet rent": "Extra recurring rent for keeping an ordinary pet.",
+    "cap": "An upper limit.",
+    "recurring": "Happening repeatedly.",
+    "irregular expenses": "Costs that do not occur every month.",
+    "estimate": "Reasonable approximate amount, not a confirmed price.",
+    "provisional": "Temporary until more information is available.",
+    "benchmark": "Reference amount used for comparison or planning.",
+    "plausible": "Reasonable and believable.",
+    "assumptions": "Conditions or estimates used when exact facts are not known.",
+    "trade-off": "Giving up one benefit to gain another.",
+    "compare": "Examine similarities and differences.",
+    "verify": "Check using reliable evidence.",
+    "independent": "Not controlled by the seller or other interested party.",
+    "source": "Where information comes from.",
+    "rationale": "Reason for a decision.",
+    "unit price": "Cost for one standard unit, such as per ounce.",
+    "portion": "Amount of food used for one serving.",
+    "convenience": "Ease or time saved.",
+    "nutrition": "Nutrients and nourishment from food.",
+    "eligibility": "Meeting requirements for an offer.",
+    "subscription": "A recurring payment for a service or product.",
+    "renewal": "Starting a new period of an agreement.",
+    "delivery fee": "Charge to bring an order to you.",
+    "service fee": "Additional charge for using a service.",
+    "trim": "Specific equipment or version of a car model.",
+    "odometer": "Instrument measuring total distance driven.",
+    "reliability": "How dependably a product works over time.",
+    "fair purchase value": "Estimated reasonable price for a comparable purchase.",
+    "trade-in value": "Estimated amount a dealer might credit for your old vehicle.",
+    "title": "Legal record of vehicle ownership.",
+    "VIN": "Vehicle identification number, unique to a vehicle.",
+    "recall": "Manufacturer or safety notice to correct a defect.",
+    "vehicle-history report": "Recorded past events such as accidents or title changes; may be incomplete.",
+    "mechanical inspection": "Physical examination of a specific car by a mechanic.",
+    "warranty": "Promise to cover certain problems under stated conditions.",
+    "as-is": "Generally sold in current condition without a seller warranty; legal exceptions may apply.",
+    "preapproval": "Conditional financing decision made before purchase.",
+    "out-the-door price": "Total purchase price including mandatory charges and tax.",
+    "down payment": "Upfront amount paid toward a purchase.",
+    "amount borrowed": "Principal financed after upfront payment.",
+    "APR": "Annual percentage rate; annualized cost of borrowing including certain fees.",
+    "loan term": "Length of time scheduled for repayment.",
+    "interest": "Cost of borrowing money.",
+    "MPG": "Miles traveled per gallon of fuel.",
+    "maintenance": "Routine work to keep a car functioning.",
+    "reserve": "Money set aside for a future cost.",
+    "registration": "Required vehicle licensing/renewal.",
+    "premium": "Price paid for insurance coverage.",
+    "full coverage": "Common term for liability plus collision and comprehensive coverage; limits vary.",
+    "fixed expenses": "Costs generally stable during a period.",
+    "variable expenses": "Costs that change with use or choices.",
+    "discretionary": "Optional spending rather than necessary obligations.",
+    "surplus": "Money remaining after planned allocations.",
+    "deficit": "Amount by which expenses exceed available income.",
+    "allocations": "Amounts assigned to categories or purposes.",
+    "resilience": "Ability to handle a setback.",
+    "sustainable": "Able to continue over time.",
+    "opportunity cost": "Value of the next-best alternative given up.",
+    "persuasion": "Attempts to influence a decision.",
+    "deferred interest": "Interest may be charged retroactively if promotional terms aren't met.",
+    "scam": "Dishonest attempt to obtain money or information.",
+    "consumer protection": "Rules and resources that help protect buyers.",
+    "emergency fund": "Savings reserved for unexpected necessary costs.",
+    "formative": "Practice used to identify learning needs.",
+    "completion": "How much required work is answered, not how accurate it is.",
+    "accuracy": "How correct an answer is.",
+    "synthesis": "Combining evidence and ideas into a conclusion.",
+    "evidence": "Information that supports a conclusion.",
+    "financial flexibility": "Ability to adjust spending or respond to changes.",
+    "long-term": "Over a relatively long period.",
+    "annual": "Once a year or measured over a year.",
+    "monthly": "Once a month or measured over a month.",
+    "applicable": "Relevant in a particular situation.",
+    "N/A": "Not applicable to your situation.",
+    "fees": "Extra charges for a product or service.",
+    "price claim": "A statement about the cost of an offer.",
+    "FICA": "Payroll taxes supporting Social Security and Medicare."
+  }
+};
