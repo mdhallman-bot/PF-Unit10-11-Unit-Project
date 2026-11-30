@@ -242,20 +242,21 @@ window.CURRICULUM={
             "id": "restaurantComparison",
             "label": "Compare the same type of meal at home, pickup and delivery",
             "type": "table",
-            "hint": "Choose a real meal you enjoy. Use menu and available delivery estimates without checkout. Include food cost, applicable tax, fees and a realistic tip if applicable. Enter 0 when a charge doesn't apply. For home cooking use cost of portions, not the entire package."
+            "hint": "Choose a real meal you enjoy (for example, a chicken burrito). Compare the same type of meal three ways. Use menu prices and delivery estimates without checkout. Enter 0 for fees that do not apply. For home cooking, price only the portions used.",
+            "before": "<div class=\"notice\"><strong>Worked example — one chicken burrito (illustrative prices, not live quotes)</strong><div class=\"scroll\"><table><thead><tr><th>Method</th><th>Meal</th><th>Tax</th><th>Delivery fee</th><th>Service fee</th><th>Tip</th><th>Total</th></tr></thead><tbody><tr><th>Cook at home</th><td>$3.50</td><td>$0.20</td><td>$0</td><td>$0</td><td>$0</td><td>$3.70</td></tr><tr><th>Pickup</th><td>$10.00</td><td>$0.80</td><td>$0</td><td>$0</td><td>$0</td><td>$10.80</td></tr><tr><th>Delivery</th><td>$11.00</td><td>$0.88</td><td>$2.99</td><td>$1.50</td><td>$3.00</td><td>$19.37</td></tr></tbody></table></div><p>Home cost: tortilla $0.30 + chicken $1.70 + rice/beans $0.75 + cheese/salsa $0.75 = $3.50 before illustrative tax. Delivery costs $8.57 more than pickup in this example. Actual taxes and fees vary. Now research your own meal, using <a href=\"https://www.doordash.com/\" target=\"_blank\" rel=\"noopener noreferrer\">DoorDash</a> or <a href=\"https://www.ubereats.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Uber Eats</a> for publicly visible prices if available; estimate unavailable fees and label them.</p></div>"
           },
           {
             "id": "diningFrequency",
-            "label": "Restaurant/pickup meals per month",
+            "label": "How many out-to-eat or delivery meals do you plan on per month? — Out to eat / pickup",
             "type": "number",
-            "hint": "Exclude delivery; 0 if none. Account for these meals in your plan.",
+            "hint": "Include dine-in and pickup; do not include delivered meals here. Enter 0 if none. The calculator uses your pickup meal total as a planning estimate.",
             "optional": false
           },
           {
             "id": "deliveryFrequency",
-            "label": "Delivery meals per month",
+            "label": "How many of your meals will be delivered each month?",
             "type": "number",
-            "hint": "Include fees and tips; 0 if none.",
+            "hint": "Enter delivery meals separately (0 if none). Example: 4 restaurant/pickup meals and 2 deliveries = 6 meals out per month. Your estimated monthly restaurant and delivery budget will appear below.",
             "optional": false
           },
           {
@@ -274,7 +275,7 @@ window.CURRICULUM={
       {
         "id": "car",
         "title": "Research a used car",
-        "intro": "<p>Even if you plan to use transit, learn how to buy a used car. Find a real listing using <a href=\"https://www.cars.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Cars.com</a> · <a href=\"https://www.autotrader.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AutoTrader</a> · <a href=\"https://www.cargurus.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CarGurus</a>. Choose a car you might plausibly buy, not a dream car you cannot afford. You will test affordability next class.</p><div class=\"flow\"><span>1. Compare model</span><span>2. Value the car</span><span>3. Check this vehicle</span><span>4. Inspect &amp; negotiate</span></div><p>Use <a href=\"https://www.edmunds.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds</a> or <a href=\"https://repairpal.com/reliability\" target=\"_blank\" rel=\"noopener noreferrer\">RepairPal</a> for model reliability and <a href=\"https://www.kbb.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Kelley Blue Book</a> or <a href=\"https://www.edmunds.com/appraisal/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds value</a> for fair purchase price. Compare similar year, trim, mileage, condition and location; trade-in value is not dealer retail value. Owner reviews are useful evidence, not guarantees.</p><p>Check <a href=\"https://www.carfax.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CARFAX</a> or the listing's free history report for accidents, title status, ownership and service history. If no free report, say unavailable and explain what you would request. Use <a href=\"https://www.nhtsa.gov/recalls\" target=\"_blank\" rel=\"noopener noreferrer\">NHTSA recall lookup</a> by VIN if listed or year/make/model otherwise; model-level results do not prove the specific vehicle has an open recall. Never buy a report for this activity.</p><p><strong>Before buying:</strong> review maintenance records; confirm title and odometer; test-drive with a responsible adult; have an independent mechanic inspect the car (a report doesn't show its current condition). Ask for the written out-the-door price with taxes and mandatory fees. Check the dealer's Buyers Guide for warranty or as-is status; decline optional add-ons you don't want. Get loan preapproval from a bank or credit union and compare APR, term and total cost. Never send money or sign under pressure. See <a href=\"https://consumer.ftc.gov/articles/buying-used-car-dealer\" target=\"_blank\" rel=\"noopener noreferrer\">FTC used-car guide</a>.</p>",
+        "intro": "<p>Even if you plan to use transit, learn how to buy a used car. Find a real listing using <a href=\"https://www.cars.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Cars.com</a> · <a href=\"https://www.autotrader.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AutoTrader</a> · <a href=\"https://www.cargurus.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CarGurus</a>. Choose a car you might plausibly buy, not a dream car you cannot afford. You will test affordability next class.</p><div class=\"flow\"><span>1. Compare model</span><span>2. Value the car</span><span>3. Check this vehicle</span><span>4. Inspect &amp; negotiate</span></div><p>Use <a href=\"https://www.edmunds.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds</a> or <a href=\"https://repairpal.com/reliability\" target=\"_blank\" rel=\"noopener noreferrer\">RepairPal</a> for model reliability and <a href=\"https://www.kbb.com/used-cars/\" target=\"_blank\" rel=\"noopener noreferrer\">Kelley Blue Book used-car values</a> or <a href=\"https://www.edmunds.com/appraisal/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds appraisal</a> for an appraised value (an estimate of what the car is worth). Compare similar year, trim, mileage, condition and location; trade-in value is not dealer retail value. Owner reviews are useful evidence, not guarantees.</p><p>Check <a href=\"https://www.carfax.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CARFAX</a> or the listing's free history report for accidents, title status, ownership and service history. If no free report, say unavailable and explain what you would request. Use <a href=\"https://www.nhtsa.gov/recalls\" target=\"_blank\" rel=\"noopener noreferrer\">NHTSA recall lookup</a> by VIN if listed or year/make/model otherwise; model-level results do not prove the specific vehicle has an open recall. Never buy a report for this activity.</p><p><strong>Before buying:</strong> review maintenance records; confirm title and odometer; test-drive with a responsible adult; have an independent mechanic inspect the car (a report doesn't show its current condition). Ask for the written out-the-door price with taxes and mandatory fees. Check the dealer's Buyers Guide for warranty or as-is status; decline optional add-ons you don't want. Get loan preapproval from a bank or credit union and compare APR, term and total cost. Never send money or sign under pressure. See <a href=\"https://consumer.ftc.gov/articles/buying-used-car-dealer\" target=\"_blank\" rel=\"noopener noreferrer\">FTC used-car guide</a>.</p>",
         "fields": [
           {
             "id": "carUrl",
@@ -299,9 +300,9 @@ window.CURRICULUM={
           },
           {
             "id": "askingPrice",
-            "label": "Advertised price ($)",
+            "label": "Asking price ($)",
             "type": "number",
-            "hint": "",
+            "hint": "The price the seller advertises before taxes and required fees.",
             "optional": false
           },
           {
@@ -358,23 +359,24 @@ window.CURRICULUM={
           },
           {
             "id": "valueSource",
-            "label": "KBB/Edmunds or comparable valuation link",
+            "label": "Appraised value source link",
             "type": "text",
             "hint": "",
-            "optional": false
+            "optional": false,
+            "before": "<p>Open <a href=\"https://www.kbb.com/used-cars/\" target=\"_blank\" rel=\"noopener noreferrer\">Kelley Blue Book — used-car prices</a> or <a href=\"https://www.edmunds.com/appraisal/\" target=\"_blank\" rel=\"noopener noreferrer\">Edmunds — appraisal tool</a>. Enter year, make, model, trim, mileage, condition and city/ZIP. Use the dealer retail / fair purchase price for a dealer listing, or private-party value for a private seller. Do not use the trade-in value. If given a range, use its midpoint. Record the result link (or tool link if the result has no shareable URL).</p>"
           },
           {
             "id": "marketValue",
-            "label": "Estimated comparable fair purchase value ($)",
+            "label": "Appraised value ($)",
             "type": "number",
-            "hint": "Use midpoint if a range; note range and assumptions below.",
+            "hint": "The estimated purchase value, not the asking price. Example: $9,000–$11,000 → midpoint $10,000.",
             "optional": false
           },
           {
             "id": "valueComparison",
-            "label": "Compare asking price to fair purchase value.",
+            "label": "Compare the asking price and appraised value.",
             "type": "textarea",
-            "hint": "Give dollar difference and explain whether it seems reasonable, considering condition/mileage.",
+            "hint": "Example: asking price $12,000, appraised value $10,000. The asking price is $2,000 higher. Explain whether the difference is justified by mileage, condition or other evidence.",
             "frames": [
               "The asking price is… compared with…",
               "The difference of $… suggests… although…"
@@ -383,14 +385,15 @@ window.CURRICULUM={
           },
           {
             "id": "historyFinding",
-            "label": "Vehicle-history finding and source",
+            "label": "What does the CARFAX report tell you?",
             "type": "textarea",
             "hint": "Report what the listing/CARFAX actually shows, or unavailable and what you would ask for. Do not infer a clean history from no data.",
             "frames": [
               "The history report shows… / was unavailable…",
               "Before agreeing to buy I would verify… because…"
             ],
-            "optional": false
+            "optional": false,
+            "before": "<div class=\"notice\"><strong>What is a CARFAX report?</strong> A vehicle-history report uses the VIN (vehicle identification number) to summarize reported events in that specific car's past. Look for accidents, title problems (salvage or flood damage), mileage inconsistencies, previous owners and service records. A clean report does not prove the vehicle has never been damaged: not every event is reported. Use a free report linked in the listing or visit <a href=\"https://www.carfax.com/\" target=\"_blank\" rel=\"noopener noreferrer\">CARFAX</a>. If unavailable, do not pay for one; explain what you would request before buying.</div>"
           },
           {
             "id": "recallFinding",
@@ -405,40 +408,42 @@ window.CURRICULUM={
           },
           {
             "id": "inspectionPlan",
-            "label": "What would you do before purchasing this specific car?",
+            "label": "Research a mechanic inspection: what would it cost, and why is it worth considering?",
             "type": "textarea",
-            "hint": "Explain independent inspection, test drive and what you would do if seller refuses.",
+            "hint": "Include the researched inspection cost or range, shop/source URL, one problem it could uncover, and what you would do if the seller refuses an independent inspection. This is a one-time shopping expense, not a recurring loan payment.",
             "frames": [
-              "Before buying, I would…",
-              "If the inspection revealed… or the seller refused, I would…"
+              "An independent inspection would cost about $… according to… and could uncover…",
+              "If the mechanic found… or the seller refused an inspection, I would… because…"
             ],
-            "optional": false
+            "optional": false,
+            "before": "<div class=\"notice\"><strong>A pre-purchase inspection looks at the car today.</strong> A mechanic you choose (not the seller's mechanic) may spot worn brakes or tires, oil leaks, rust or flood damage, suspension problems, engine or transmission issues and diagnostic warning codes. These can mean expensive repairs even if the history report is clean. Ask for a written report and repair estimates. Use them to negotiate, request repairs or walk away. Search online for “pre-purchase used car inspection cost” plus your chosen city. Find a shop's public price or a published estimate, record the amount/range and source link; don't call, book or pay. <a href=\"https://consumer.ftc.gov/articles/buying-used-car-dealer\" target=\"_blank\" rel=\"noopener noreferrer\">FTC guidance on used-car inspections</a>. Example (fictional): a $150 inspection reveals $1,200 in needed repairs. The inspection could help you avoid that cost or negotiate a better price.</div>"
+          },
+          {
+            "id": "outTheDoorEstimate",
+            "label": "Estimated out-the-door price ($)",
+            "type": "number",
+            "hint": "Click Calculate estimate from asking price, or enter a better documented estimate. The result is automatically used on the financing page.",
+            "optional": false,
+            "before": "<div class=\"notice\"><strong>Calculate the out-the-door price BEFORE financing.</strong> The asking price is not the final purchase price. Add applicable sales tax, title/initial registration and required dealer fees. For this classroom estimate, use 8% of the asking price for tax and $500 for combined required fees (fictional planning assumptions, not actual tax or fees). Example: $10,000 asking price + $800 tax + $500 fees = <strong>$11,300 out-the-door price</strong>. If you have a real itemized estimate, use that instead. Optional add-ons only if you choose them. An inspection paid separately is a separate upfront expense. Do not subtract your down payment yet.</div>"
+          },
+          {
+            "id": "feeNotes",
+            "label": "Price estimate assumptions",
+            "type": "textarea",
+            "hint": "The classroom formula fills this explanation automatically. If you use a different amount, explain the tax, required fees and assumptions here.",
+            "frames": [
+              "My out-the-door estimate includes…",
+              "This is provisional because…"
+            ],
+            "optional": true
           }
         ]
       },
       {
         "id": "finance",
         "title": "Finance and own the car",
-        "intro": "<p>The <strong>out-the-door price</strong> includes the vehicle, tax, title/registration at purchase and mandatory fees. The asking price alone is not enough. If exact fees are unknown, use an explicitly labeled planning estimate: asking price × 1.08 + $500 (illustrative only; actual local taxes/fees vary). Don't include optional add-ons unless you choose them.</p><p>Choose a down payment you could realistically save; this is a one-time cash cost. The amount borrowed = out-the-door price − down payment. Compare four illustrative APR scenarios at 60 months and three loan lengths at your selected APR. Lower payment is not necessarily cheaper overall. No rates are promised.</p><p>Gas example: 1,000 miles ÷ 28 MPG × $3.00 = $107.14 a month. Use <a href=\"https://www.fueleconomy.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FuelEconomy.gov</a> for the model and <a href=\"https://gasprices.aaa.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AAA gas prices</a> or a local public price source. Use a realistic commute and travel estimate, not an address.</p><p><strong>Choose one simulated Colorado young-adult auto insurance quote.</strong> These are fictional classroom prices, not actual offers. All three have liability limits of 100/300/100 ($100,000 bodily injury per person, $300,000 per accident, $100,000 property damage per accident). Liability pays for covered harm you cause to others; it does not repair your own car.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Coverage / event</th><th>A: Liability only<br>$165/mo ($1,980/yr)</th><th>B: Liability + collision<br>$315/mo ($3,780/yr)</th><th>C: Liability + collision + comprehensive<br>$405/mo ($4,860/yr)</th></tr></thead><tbody><tr><th>Damage you cause to others</th><td>Covered*</td><td>Covered*</td><td>Covered*</td></tr><tr><th>Damage to your car in an at-fault crash or hitting a tree</th><td>Not covered</td><td>$1,000 deductible</td><td>$1,000 deductible</td></tr><tr><th>Hail, theft, vandalism, fire, or hitting an animal</th><td>Not covered</td><td>Not covered</td><td>$500 deductible</td></tr><tr><th>Mechanical wear (e.g. worn-out transmission)</th><td>Not covered</td><td>Not covered</td><td>Not covered</td></tr></tbody></table></div><p>*Assumes covered claims within policy limits, subject to deductibles, exclusions and actual policy terms. Other coverages (e.g. uninsured motorist or medical payments) are not modeled. A financed vehicle typically requires both collision and comprehensive; choose C for this exercise if you finance the car. A cash buyer can compare all three.</p><p><strong>Colorado example:</strong> A hailstorm causes $3,000 of covered damage to your own car. With A or B, you would pay the entire $3,000 yourself. With C, you would generally pay the $500 comprehensive deductible, assuming the repair is covered and within the vehicle's insured value. If you cause a crash with $4,000 damage to your car, A leaves you paying $4,000; B or C generally leaves you paying the $1,000 collision deductible. Premiums are separate. Comprehensive is not a mechanical warranty, and “full coverage” does not cover every loss.</p><p>Option C costs $90/month ($1,080/year) more than B. Is saving that money worth accepting hail and theft risk? Enter your selected monthly premium below; it carries forward to the budget. Classroom planning estimates: $75/month routine maintenance, $75/month separate unexpected repair reserve; research registration for your state or use a labeled $200/year placeholder. Avoid counting the initial registration fee again for the same period.</p>",
+        "intro": "<p><strong>Your out-the-door price and assumptions carry forward from Research a used car.</strong> Review them below. No need to enter them again. If you want to change the price, return to the car research section.</p><p>Choose a down payment you could realistically save; this is a one-time cash cost. The amount borrowed = out-the-door price − down payment. Compare four illustrative APR scenarios at 60 months and three loan lengths at your selected APR. Lower payment is not necessarily cheaper overall. No rates are promised.</p><p>Gas example: 1,000 miles ÷ 28 MPG × $3.00 = $107.14 a month. Use <a href=\"https://www.fueleconomy.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FuelEconomy.gov</a> for the model and <a href=\"https://gasprices.aaa.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AAA gas prices</a> or a local public price source. Use a realistic commute and travel estimate, not an address.</p><p><strong>Choose one simulated Colorado young-adult auto insurance quote.</strong> These are fictional classroom prices, not actual offers. All three have liability limits of 100/300/100 ($100,000 bodily injury per person, $300,000 per accident, $100,000 property damage per accident). Liability pays for covered harm you cause to others; it does not repair your own car.</p><div style=\"overflow-x:auto\"><table><thead><tr><th>Coverage / event</th><th>A: Liability only<br>$165/mo ($1,980/yr)</th><th>B: Liability + collision<br>$315/mo ($3,780/yr)</th><th>C: Liability + collision + comprehensive<br>$405/mo ($4,860/yr)</th></tr></thead><tbody><tr><th>Damage you cause to others</th><td>Covered*</td><td>Covered*</td><td>Covered*</td></tr><tr><th>Damage to your car in an at-fault crash or hitting a tree</th><td>Not covered</td><td>$1,000 deductible</td><td>$1,000 deductible</td></tr><tr><th>Hail, theft, vandalism, fire, or hitting an animal</th><td>Not covered</td><td>Not covered</td><td>$500 deductible</td></tr><tr><th>Mechanical wear (e.g. worn-out transmission)</th><td>Not covered</td><td>Not covered</td><td>Not covered</td></tr></tbody></table></div><p>*Assumes covered claims within policy limits, subject to deductibles, exclusions and actual policy terms. Other coverages (e.g. uninsured motorist or medical payments) are not modeled. A financed vehicle typically requires both collision and comprehensive; choose C for this exercise if you finance the car. A cash buyer can compare all three.</p><p><strong>Colorado example:</strong> A hailstorm causes $3,000 of covered damage to your own car. With A or B, you would pay the entire $3,000 yourself. With C, you would generally pay the $500 comprehensive deductible, assuming the repair is covered and within the vehicle's insured value. If you cause a crash with $4,000 damage to your car, A leaves you paying $4,000; B or C generally leaves you paying the $1,000 collision deductible. Premiums are separate. Comprehensive is not a mechanical warranty, and “full coverage” does not cover every loss.</p><p>Option C costs $90/month ($1,080/year) more than B. Is saving that money worth accepting hail and theft risk? Enter your selected monthly premium below; it carries forward to the budget. Classroom planning estimates: $75/month routine maintenance, $75/month separate unexpected repair reserve; research registration for your state or use a labeled $200/year placeholder. Avoid counting the initial registration fee again for the same period.</p>",
         "fields": [
-          {
-            "id": "outTheDoorEstimate",
-            "label": "Estimated out-the-door price ($)",
-            "type": "number",
-            "hint": "Research or use the illustrated estimate; state assumptions below.",
-            "optional": false
-          },
-          {
-            "id": "feeNotes",
-            "label": "Price estimate assumptions (optional)",
-            "type": "textarea",
-            "hint": "What taxes, fees or add-ons are included? Is the price confirmed or estimated?",
-            "frames": [
-              "My out-the-door estimate includes…",
-              "This is provisional because…"
-            ],
-            "optional": true
-          },
           {
             "id": "downPayment",
             "label": "Down payment ($)",
@@ -450,7 +455,7 @@ window.CURRICULUM={
             "id": "loanComparison",
             "label": "Compare APRs (60 months)",
             "type": "table",
-            "hint": "Record scenarios using the calculator. Compare monthly payment, total interest and total paid including down payment. No actual loan offer."
+            "hint": "Do not type into the result cells. Click Calculate all APR scenarios below. The calculator fills the table and records the results automatically using your out-the-door price and down payment. Compare the four rates at a fixed 60-month term."
           },
           {
             "id": "financeChoice",
@@ -470,14 +475,14 @@ window.CURRICULUM={
               "18% / 60 months",
               "18% / 72 months"
             ],
-            "hint": "Choose an illustrative rate and term; if cash purchase, use full down payment.",
+            "hint": "Choose an APR and term for your budget. The selected loan summary below shows your payment, amount borrowed, interest and total paid automatically. If buying with cash, enter the full out-the-door price as your down payment.",
             "optional": false
           },
           {
             "id": "termComparison",
             "label": "Compare terms at your selected APR",
             "type": "table",
-            "hint": "Record 36, 60 and 72-month loan results. Look for the trade-off between monthly payment and interest."
+            "hint": "After selecting an APR and term, click Calculate all loan terms. The read-only table fills automatically. Compare 36, 60 and 72 months at the APR you selected. Longer terms typically lower the payment but increase total interest."
           },
           {
             "id": "mpg",
@@ -1772,6 +1777,12 @@ window.CURRICULUM={
     "comprehensive coverage": "Pays for covered non-collision losses such as hail, theft, vandalism or hitting an animal, generally after a deductible.",
     "deductible": "Amount you generally pay toward a covered loss before insurance pays its share.",
     "policy limits": "Maximum amounts the insurer will pay for covered claims under the policy.",
-    "exclusions": "Losses or circumstances that the insurance policy does not cover."
+    "exclusions": "Losses or circumstances that the insurance policy does not cover.",
+    "asking price": "Price the seller advertises or requests before additional charges.",
+    "appraised value": "Estimated worth of a vehicle based on comparable sales, condition and other factors.",
+    "pre-purchase inspection": "An independent mechanic's examination of a used car before the buyer commits.",
+    "salvage title": "A title indicating a vehicle was declared a total loss or meets similar state-defined criteria.",
+    "diagnostic codes": "Codes stored by a vehicle computer that may indicate faults.",
+    "midpoint": "Number halfway between two values."
   }
 };
