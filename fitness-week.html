@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fitness · Weekly Plan</title>
+<style>
+:root { color-scheme: light; --ink:#142921; --muted:#4d635a; --line:#d4dfd5; --paper:#f3f5ed; --green:#214a37; --lime:#d9ef9c; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font: 16px/1.5 system-ui,sans-serif; }
+main { max-width:1120px; margin:auto; padding:32px 24px 56px; }
+header, .week-nav { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+header strong { font-size:1.15rem; }
+a { color:var(--green); text-underline-offset:4px; }
+.hero { margin:22px 0 24px; background:#163b2e; color:white; border-radius:22px; padding:clamp(22px,5vw,52px); }
+h1,h2,h3,p { margin:0; }
+h1 { font-size:clamp(2rem,5.5vw,4.3rem); line-height:1; letter-spacing:-.07em; margin-top:12px; }
+.hero p { color:#e1eee2; }
+.controls { display:flex; gap:7px; flex-wrap:wrap; }
+button { color:var(--ink); background:white; border:1px solid var(--line); border-radius:8px; padding:8px 13px; font:inherit; cursor:pointer; }
+button:hover { background:#eaf2dd; }
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible { outline:3px solid #588043; outline-offset:3px; }
+.primary { background:var(--lime); border-color:var(--lime); font-weight:650; }
+.layout { display:grid; grid-template-columns:minmax(0, 1.55fr) minmax(0, 1fr); gap:24px; align-items:start; }
+.panel { background:#fff; border:1px solid var(--line); border-radius:16px; padding:20px; }
+aside { display:grid; gap:16px; }
+h2 { font-size:1.25rem; margin-bottom:12px; }
+.days { list-style:none; margin:0; padding:0; }
+.days li { display:grid; grid-template-columns:65px 1fr; gap:14px; border-top:1px solid var(--line); padding:13px 0; }
+.days li:last-child { padding-bottom:0; }
+.day { font-weight:700; }
+.day small { display:block; font-weight:500; color:var(--muted); }
+.session { font-weight:650; }
+.detail, .hint { color:var(--muted); font-size:.9rem; }
+.goals { margin:0; padding-left:20px; }
+.goals li+li { margin-top:9px; }
+.long { background:#e8efdd; }
+footer { margin-top:16px; }
+dialog { border:1px solid var(--line); border-radius:16px; width:min(620px,calc(100% - 28px)); max-height:85vh; padding:22px; color:var(--ink); }
+dialog::backdrop { background:#122b21a3; }
+form { display:grid; gap:13px; }
+form label { display:grid; gap:4px; font-weight:650; }
+textarea { width:100%; min-height:95px; resize:vertical; padding:9px; border:1px solid #8d9f92; border-radius:7px; font:inherit; }
+#scheduleInput { min-height:200px; }
+#status { min-height:1.4em; }
+@media(max-width:700px) { .layout { grid-template-columns:1fr; } aside { grid-row:1; } main { padding:20px 14px 35px; } }
+@media print { .controls,footer,header a { display:none; } .hero { background:white;color:var(--ink);padding:0; } .hero p { color:var(--ink); } .panel { break-inside:avoid; } }
+</style>
+</head>
+<body>
+<main>
+<header><strong>Fitness</strong><a href="https://docs.google.com/spreadsheets/d/16aBD-UQLzy07lII_NKGhpUoggGeBDRc2fZB0k_JfX80/edit" target="_blank" rel="noopener">Open Fitness Spreadsheet ↗</a></header>
+<section class="hero" aria-labelledby="weekTitle">
+<div class="week-nav"><p>Weekly plan</p><div class="controls"><button id="prev" aria-label="Previous week">←</button><button id="current">This week</button><button id="next" aria-label="Next week">→</button><button id="edit" class="primary">Edit plan</button></div></div>
+<h1 id="weekTitle"></h1>
+</section>
+<div class="layout">
+<section class="panel" aria-labelledby="scheduleTitle"><h2 id="scheduleTitle">Schedule</h2><ol id="schedule" class="days"></ol></section>
+<aside>
+<section class="panel"><h2>Weekly goals</h2><ul id="weekly" class="goals"></ul></section>
+<section class="panel long"><h2>Long-term goals</h2><ul id="longTerm" class="goals"></ul></section>
+</aside>
+</div>
+<footer class="hint" id="status" role="status">Edits are saved in this browser. The spreadsheet is your activity log.</footer>
+</main>
+<dialog id="editor" aria-labelledby="editTitle">
+<form id="planForm">
+<h2 id="editTitle">Edit plan</h2>
+<label>Schedule <span class="hint">One line per day, Monday through Sunday. Use a vertical bar between a session and its details.</span><textarea id="scheduleInput"></textarea></label>
+<label>Weekly goals <span class="hint">One goal per line.</span><textarea id="weeklyInput"></textarea></label>
+<label>Long-term goals <span class="hint">One goal per line. These appear every week.</span><textarea id="longInput"></textarea></label>
+<div class="controls"><button type="submit" class="primary">Save plan</button><button type="button" id="cancel">Cancel</button></div>
+<p id="error" role="alert"></p>
+</form>
+</dialog>
+<script>
+"use strict";
+const seedWeek = "2026-11-30";
+const initial = {
+  weeks: {
+    [seedWeek]: {
+      schedule: [
+        "Strength Day 1 · 50% | Start with single-leg leg press.",
+        "Outdoor ride · mostly Zone 2 | About 60 minutes at a conversational effort.",
+        "Strength Day 2 · 50% | Start with low step-ups and a controlled step down.",
+        "Trainer ride · Spinervals 7 | Hill session. An easy spin still counts if your legs feel heavy.",
+        "Open | Recovery or a makeup session.",
+        "Outdoor ride · mostly Zone 2 | Aim for about 20 miles if saddle comfort holds.",
+        "Weekly review | Check ride mileage, strength sessions, food logging, and average weight."
+      ],
+      goals: [
+        "Complete 2 strength sessions at 50%.",
+        "Ride 45 miles total across 3 sessions: 2 outdoors and 1 on the trainer. Keep both outdoor rides mostly Zone 2.",
+        "Log all calories in MyFitnessPal for 7 days, including drinks, small snacks, and bites while cooking.",
+        "Weigh in daily and review the weekly average."
+      ]
+    }
+  },
+  longTerm: [
+    "Finish the 2027 Triple Bypass. Build endurance for long, sustained climbs.",
+    "Build strength for comfortable hiking and backpacking.",
+    "Work toward 240–245 lb by summer 2027."
+  ]
+};
+const key = "fitness-week-plan-v1";
+const timezone = "America/Denver";
+const byId = id => document.getElementById(id);
+const dateFrom = iso => new Date(iso + "T12:00:00Z");
+const isoFrom = date => date.toISOString().slice(0, 10);
+function shift(iso, days) {
+  const date = dateFrom(iso);
+  date.setUTCDate(date.getUTCDate() + days);
+  return isoFrom(date);
+}
+function thisMonday() {
+  const parts = new Intl.DateTimeFormat("en-US", { timeZone:timezone, year:"numeric", month:"2-digit", day:"2-digit" }).formatToParts();
+  const part = name => parts.find(item => item.type === name).value;
+  const today = [part("year"), part("month"), part("day")].join("-");
+  return shift(today, -((dateFrom(today).getUTCDay() + 6) % 7));
+}
+function loadPlan() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(key));
+    if (saved?.weeks && Array.isArray(saved.longTerm)) return saved;
+  } catch {}
+  return initial;
+}
+let plan = loadPlan();
+let week = seedWeek;
+const blank = { schedule: Array(7).fill(""), goals: [] };
+const weekdays = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+const shortDate = new Intl.DateTimeFormat("en-US", { timeZone:"UTC", month:"short", day:"numeric" });
+const fullDate = new Intl.DateTimeFormat("en-US", { timeZone:"UTC", month:"short", day:"numeric", year:"numeric" });
+function node(tag, text, css) {
+  const element = document.createElement(tag);
+  element.textContent = text;
+  if (css) element.className = css;
+  return element;
+}
+function render() {
+  const entry = plan.weeks[week] ?? blank;
+  byId("weekTitle").textContent = shortDate.format(dateFrom(week)) + " – " + fullDate.format(dateFrom(shift(week, 6)));
+  byId("schedule").replaceChildren(...weekdays.map((day, index) => {
+    const row = node("li", "");
+    const stamp = node("span", day, "day");
+    stamp.append(node("small", shortDate.format(dateFrom(shift(week, index)))));
+    const session = node("div", "");
+    const [name, ...details] = (entry.schedule[index] ?? "").split("|");
+    session.append(node("p", name.trim() || "Open", "session"));
+    if (details.length) session.append(node("p", details.join("|").trim(), "detail"));
+    row.append(stamp, session);
+    return row;
+  }));
+  const goals = (target, items, fallback) => byId(target).replaceChildren(...(items.length ? items : [fallback]).map(text => node("li", text)));
+  goals("weekly", entry.goals, "No goals entered for this week.");
+  goals("longTerm", plan.longTerm, "No long-term goals entered.");
+}
+byId("prev").onclick = () => { week = shift(week, -7); render(); };
+byId("next").onclick = () => { week = shift(week, 7); render(); };
+byId("current").onclick = () => { week = thisMonday(); render(); };
+byId("edit").onclick = () => {
+  const entry = plan.weeks[week] ?? blank;
+  byId("scheduleInput").value = entry.schedule.join("\n");
+  byId("weeklyInput").value = entry.goals.join("\n");
+  byId("longInput").value = plan.longTerm.join("\n");
+  byId("editTitle").textContent = "Edit week of " + shortDate.format(dateFrom(week));
+  byId("error").textContent = "";
+  byId("editor").showModal();
+};
+byId("cancel").onclick = () => byId("editor").close();
+byId("planForm").addEventListener("submit", event => {
+  event.preventDefault();
+  const lines = id => byId(id).value.split("\n").map(line => line.trim());
+  const schedule = lines("scheduleInput");
+  if (schedule.slice(7).some(Boolean)) {
+    byId("error").textContent = "Use up to seven schedule lines, one per day.";
+    return;
+  }
+  const nextPlan = {
+    weeks: { ...plan.weeks, [week]: { schedule: schedule.slice(0, 7), goals: lines("weeklyInput").filter(Boolean) } },
+    longTerm: lines("longInput").filter(Boolean)
+  };
+  try {
+    localStorage.setItem(key, JSON.stringify(nextPlan));
+    byId("status").textContent = "Plan saved in this browser.";
+  } catch {
+    byId("status").textContent = "Browser storage is unavailable. Your changes last until you close or reload this page.";
+  }
+  plan = nextPlan;
+  byId("editor").close();
+  render();
+});
+render();
+</script>
+</body>
+</html>
