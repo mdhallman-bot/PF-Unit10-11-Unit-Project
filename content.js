@@ -897,20 +897,27 @@ window.CURRICULUM={
     [
       {
         "id": "consumer",
-        "title": "Become a smarter consumer",
-        "intro": "<p>Businesses try to influence how we spend. A sale price, influencer recommendation, subscription, installment payment or countdown timer can make a purchase feel urgent. A consumer compares the full cost and checks independent evidence.</p><div class=\"flow\"><span>Compare</span><span>Verify</span><span>Read terms</span><span>Decide</span></div><p><strong>Unit price:</strong> $4.80 for 16 oz = $0.30/oz; $7.20 for 32 oz = $0.225/oz. The larger package has lower unit cost but isn't necessarily a better choice if it spoils or you cannot afford it. Compare the same unit.</p><p><strong>Subscription:</strong> a $9.99 monthly plan costs $119.88/year before tax. A $90 annual plan may save $29.88 if you use it all year, but has upfront cost and may have cancellation limits. A free trial can renew automatically.</p><p><strong>Purchase financing:</strong> $180 cash vs. 12 payments of $19 costs $228, a $48 difference. A no-interest offer may have late fees or deferred-interest conditions. Read terms and compare totals.</p><p><strong>Scam signs:</strong> urgency, a demand for gift cards/crypto, requests for codes or passwords, unusually cheap offers, and messages asking you to click an unfamiliar link. Verify independently by finding the company's official website or known phone number. For help: <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FTC ReportFraud</a> · <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener noreferrer\">CFPB consumer complaints</a> · <a href=\"https://coag.gov/consumer-protection/\" target=\"_blank\" rel=\"noopener noreferrer\">Colorado Attorney General consumer protection</a>. For disputes, keep receipts and written terms, contact the seller and your payment provider promptly, and seek appropriate consumer assistance. Protections depend on transaction and facts; refunds are not guaranteed.</p>",
+        "title": "1 · Am I actually saving money?",
+        "intro": "<p><strong>Opening: the cream cheese problem.</strong> A shopper found a huge tub of cream cheese at a warehouse club. The unit price was excellent, but the shopper lived alone and had no use for that much. Was it really a bargain?</p><div class=\"scroll\"><table><thead><tr><th>Regular package</th><th>Bulk package</th></tr></thead><tbody><tr><td>8 oz · $2.99<br>37.4¢/oz</td><td>48 oz · $8.99<br>18.7¢/oz</td></tr></tbody></table></div><p>If only 8 oz is eaten, the bulk purchase costs $8.99 for those 8 oz, or $1.12 per ounce actually consumed. The regular package costs $2.99 for the same amount. The $6 extra could have been used elsewhere. All product examples below use fictional prices.</p><h3>Where are groceries cheaper in the Denver area?</h3><p>Consumer Reports compared grocery prices in 2026. The table expresses its Denver-area results as the price of a comparable basket relative to Walmart at $100.</p><div class=\"scroll\"><table><thead><tr><th>Store</th><th>Relative price</th><th>Price index</th><th>Difference</th></tr></thead><tbody><tr><th scope=\"row\">Costco</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:58.692307692307686%;background:#286e60;height:16px;border-radius:4px\"></div></div></td><td>$76.30</td><td>-23.7%</td></tr><tr><th scope=\"row\">Walmart</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:76.92307692307693%;background:#516b80;height:16px;border-radius:4px\"></div></div></td><td>$100.00</td><td>Baseline</td></tr><tr><th scope=\"row\">Target</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:80.46153846153847%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$104.60</td><td>+4.6%</td></tr><tr><th scope=\"row\">King Soopers</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$107.90</td><td>+7.9%</td></tr><tr><th scope=\"row\">Safeway</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$108.80</td><td>+8.8%</td></tr><tr><th scope=\"row\">Save A Lot</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:91.76923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$119.30</td><td>+19.3%</td></tr><tr><th scope=\"row\">Whole Foods</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:99.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$129.60</td><td>+29.6%</td></tr><tr><th scope=\"row\">Trader Joe’s</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:100%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$130.00</td><td>+30.0%</td></tr><tr><th>Sprouts</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr><tr><th>Sam’s Club</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.consumerreports.org/money/prices-price-comparison/most-and-least-expensive-supermarkets-a3157951568/\" target=\"_blank\" rel=\"noopener noreferrer\">Consumer Reports, February 20, 2026</a>; <a href=\"https://www.aol.com/articles/best-cheapest-grocery-stores-colorado-110235000.html\" target=\"_blank\" rel=\"noopener noreferrer\">Coloradoan reporting, July 14, 2026</a>. Baskets differ by available products. These estimates are not identical shopping lists, guaranteed savings or live prices. Membership, travel, waste and promotions are not included. A $350 Walmart-equivalent monthly basket at the study’s Costco index would be about $267.05, or $995.40 less per year before extra costs. Your own results may differ.</p><p>Compare local prices: <a href=\"https://www.denver7.com/smartshopper\" target=\"_blank\" rel=\"noopener noreferrer\">Denver7 price tracker</a> · <a href=\"https://www.costco.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> · <a href=\"https://www.samsclub.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> · <a href=\"https://www.walmart.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Walmart</a> · <a href=\"https://www.kingsoopers.com/\" target=\"_blank\" rel=\"noopener noreferrer\">King Soopers</a> · <a href=\"https://www.safeway.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Safeway</a> · <a href=\"https://www.sprouts.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sprouts</a> · <a href=\"https://www.target.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Target</a>. Online prices can differ from in-store prices; use the same product, size and location when comparing. No sign-in or purchase required.</p><h3>Which package actually fits your life?</h3><p>Unit price = total price ÷ quantity. Compare the same units. Effective cost = total price ÷ quantity actually used. A lower unit price does not guarantee a better decision.</p><div class=\"scroll\"><table><thead><tr><th>Product</th><th>Regular</th><th>Bulk</th><th>Situation</th></tr></thead><tbody><tr><td>Detergent</td><td>50 oz, $8.49</td><td>100 oz, $14.99</td><td>$12 until payday; out of detergent.</td></tr><tr><td>Strawberries</td><td>1 lb, $3.49</td><td>2 lb, $5.49</td><td>Live alone; expect to eat only 1 lb.</td></tr><tr><td>Toilet paper</td><td>6 equal rolls, $6</td><td>24 equal rolls, $18</td><td>Only room for 6 rolls; no extra storage.</td></tr><tr><td>Frozen chicken</td><td>2 lb, $9</td><td>6 lb, $21</td><td>Family of four; enough freezer space; will eat all 6 lb.</td></tr><tr><td>Rice</td><td>2 lb, $3.60</td><td>10 lb, $12</td><td>Cook rice often; enough cash and dry pantry space.</td></tr><tr><td>Cream cheese</td><td>8 oz, $2.99</td><td>48 oz, $8.99</td><td>Single person; will use only 8 oz.</td></tr></tbody></table></div><p>STOP: Think independently, then discuss with a partner. Can the option with the lower unit price be the wrong purchase? Compare cash flow, storage, spoilage and actual consumption.</p><h3>Should I pay for a warehouse membership?</h3><p>Standard annual membership prices checked December 2, 2026: <a href=\"https://www.costco.com/f/-/join-costco\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> Gold Star $65, Executive $130; <a href=\"https://www.samsclub.com/join\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> Club $60, Plus $120. Excludes promotions and applicable taxes. At 10% savings with no waste or extra travel, Costco requires $650 of comparable annual spending ($54.17/month, rounded up); Sam’s Club requires $600 ($50/month). Premium tiers only make sense if additional benefits on purchases you would make anyway exceed the extra fee.</p><p>Shopping strategy: buy only what you need and will use, compare sales and unit prices, consider storage and travel, and choose a combination of stores if the savings justify your time. Use your fictional budget, not your family’s financial information.</p>",
         "fields": [
           {
             "id": "unitPriceComparison",
-            "label": "Compare two real package sizes from a store.",
+            "label": "Grocery investigation — choose the better purchase, not just the lower unit price.",
             "type": "textarea",
-            "hint": "Record item, each package size and price, calculate cost per identical unit, include link/date, and choose considering waste and cash.",
+            "hint": "Use the tools below. Record your annual store comparison and membership estimate, then add concise numbered answers: (1) For each of the six products, calculate both unit prices and choose the purchase that fits the situation. Give a brief reason. (2) Find one comparable item at two familiar stores, including Sprouts or Sam’s Club if possible. Record price, size, unit price, source and date. If sites are blocked, use the fictional examples instead. (3) Recommend Costco, Sam’s Club or neither for your own fictional situation; explain the numbers, waste, storage and cash constraints.",
             "frames": [
-              "Option A costs… per… and option B costs… per…",
-              "Even though… has a lower unit price, I would choose… because…"
+              "The lower unit price is… but I would buy… because my situation…",
+              "After accounting for membership, waste and travel, my annual savings would be…; therefore I would…"
             ],
             "optional": false
-          },
+          }
+        ]
+      },
+      {
+        "id": "purchaseChoices",
+        "title": "2 · Compare offers and advertising",
+        "intro": "<p>Compare the total cost, not just the advertised price or monthly payment. Businesses can use urgency, scarcity, social proof, anchoring (a reference price), automatic renewal, hidden fees and sponsored recommendations to influence decisions.</p><p><strong>Subscription:</strong> a $9.99 monthly plan costs $119.88/year before tax. A $90 annual plan may save $29.88 if you use it all year, but has upfront cost and may have cancellation limits. A free trial can renew automatically.</p><p><strong>Purchase financing:</strong> $180 cash vs. 12 payments of $19 costs $228, a $48 difference. A no-interest offer may have late fees or deferred-interest conditions. Read terms and compare totals.</p><p>Buy now, pay later (BNPL) splits a purchase into payments. A $600 laptop paid in four $150 installments still costs $600 before fees; twelve $65 payments cost $780. Check due dates, fees and affordability, even when interest is zero.</p>",
+        "fields": [
           {
             "id": "subscriptionComparison",
             "label": "Compare two ways to buy a subscription or service.",
@@ -943,7 +950,14 @@ window.CURRICULUM={
               "The claim… could be misleading if…; I would verify…"
             ],
             "optional": false
-          },
+          }
+        ]
+      },
+      {
+        "id": "protectMoney",
+        "title": "3 · Protect your money and identity",
+        "intro": "<p><strong>Scam signs:</strong> urgency, a demand for gift cards/crypto, requests for codes or passwords, unusually cheap offers, and messages asking you to click an unfamiliar link. Verify independently by finding the company's official website or known phone number. For help: <a href=\"https://reportfraud.ftc.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">FTC ReportFraud</a> · <a href=\"https://www.consumerfinance.gov/complaint/\" target=\"_blank\" rel=\"noopener noreferrer\">CFPB consumer complaints</a> · <a href=\"https://coag.gov/consumer-protection/\" target=\"_blank\" rel=\"noopener noreferrer\">Colorado Attorney General consumer protection</a>. For disputes, keep receipts and written terms, contact the seller and your payment provider promptly, and seek appropriate consumer assistance. Protections depend on transaction and facts; refunds are not guaranteed.</p>",
+        "fields": [
           {
             "id": "scamResponse",
             "label": "A 'landlord' says you must send a gift-card deposit today before seeing the unit. What would you do?",
@@ -1734,7 +1748,7 @@ window.CURRICULUM={
     "independent": "Not controlled by the seller or other interested party.",
     "source": "Where information comes from.",
     "rationale": "Reason for a decision.",
-    "unit price": "Cost for one standard unit, such as per ounce.",
+    "unit price": "Price per standard amount, such as an ounce or pound.",
     "portion": "Amount of food used for one serving.",
     "convenience": "Ease or time saved.",
     "nutrition": "Nutrients and nourishment from food.",
@@ -1833,6 +1847,24 @@ window.CURRICULUM={
     "structural": "Related to the larger underlying parts of a situation, rather than small details.",
     "opposite": "A contrasting or contrary choice.",
     "sustain": "Maintain something over time.",
-    "predictable": "Expected to happen based on available information."
+    "predictable": "Expected to happen based on available information.",
+    "bulk purchasing": "Buying a larger quantity at one time.",
+    "spoilage": "Food becoming unusable before it is eaten.",
+    "perishables": "Items that can spoil, such as fresh food.",
+    "effective cost": "Actual price paid per amount used.",
+    "price index": "A comparison number relative to a baseline.",
+    "baseline": "Starting point used for comparison.",
+    "break-even": "Point where savings equal costs.",
+    "membership fee": "Amount paid for access to a service or store.",
+    "comparable": "Similar enough to compare fairly.",
+    "cash constraints": "Limits on money available now.",
+    "consumption": "Amount actually used or eaten.",
+    "warehouse club": "Membership store selling many goods in large packages.",
+    "sponsored": "Paid for by a business or advertiser.",
+    "automatic renewal": "A subscription continuing and charging again unless canceled.",
+    "anchoring": "Using an initial reference price to influence judgment.",
+    "scarcity": "Limited availability of something.",
+    "urgency": "Pressure to act quickly.",
+    "social proof": "Using other people’s choices to influence a decision."
   }
 };
