@@ -898,16 +898,16 @@ window.CURRICULUM={
       {
         "id": "consumer",
         "title": "1 · Am I actually saving money?",
-        "intro": "<p><strong>Opening: the cream cheese problem.</strong> A shopper found a huge tub of cream cheese at a warehouse club. The unit price was excellent, but the shopper lived alone and had no use for that much. Was it really a bargain?</p><div class=\"scroll\"><table><thead><tr><th>Regular package</th><th>Bulk package</th></tr></thead><tbody><tr><td>8 oz · $2.99<br>37.4¢/oz</td><td>48 oz · $8.99<br>18.7¢/oz</td></tr></tbody></table></div><p>If only 8 oz is eaten, the bulk purchase costs $8.99 for those 8 oz, or $1.12 per ounce actually consumed. The regular package costs $2.99 for the same amount. The $6 extra could have been used elsewhere. All product examples below use fictional prices.</p><h3>Where are groceries cheaper in the Denver area?</h3><p>Consumer Reports compared grocery prices in 2026. The table expresses its Denver-area results as the price of a comparable basket relative to Walmart at $100.</p><div class=\"scroll\"><table><thead><tr><th>Store</th><th>Relative price</th><th>Price index</th><th>Difference</th></tr></thead><tbody><tr><th scope=\"row\">Costco</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:58.692307692307686%;background:#286e60;height:16px;border-radius:4px\"></div></div></td><td>$76.30</td><td>-23.7%</td></tr><tr><th scope=\"row\">Walmart</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:76.92307692307693%;background:#516b80;height:16px;border-radius:4px\"></div></div></td><td>$100.00</td><td>Baseline</td></tr><tr><th scope=\"row\">Target</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:80.46153846153847%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$104.60</td><td>+4.6%</td></tr><tr><th scope=\"row\">King Soopers</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$107.90</td><td>+7.9%</td></tr><tr><th scope=\"row\">Safeway</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$108.80</td><td>+8.8%</td></tr><tr><th scope=\"row\">Save A Lot</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:91.76923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$119.30</td><td>+19.3%</td></tr><tr><th scope=\"row\">Whole Foods</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:99.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$129.60</td><td>+29.6%</td></tr><tr><th scope=\"row\">Trader Joe’s</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:100%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$130.00</td><td>+30.0%</td></tr><tr><th>Sprouts</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr><tr><th>Sam’s Club</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.consumerreports.org/money/prices-price-comparison/most-and-least-expensive-supermarkets-a3157951568/\" target=\"_blank\" rel=\"noopener noreferrer\">Consumer Reports, February 20, 2026</a>; <a href=\"https://www.aol.com/articles/best-cheapest-grocery-stores-colorado-110235000.html\" target=\"_blank\" rel=\"noopener noreferrer\">Coloradoan reporting, July 14, 2026</a>. Baskets differ by available products. These estimates are not identical shopping lists, guaranteed savings or live prices. Membership, travel, waste and promotions are not included. A $350 Walmart-equivalent monthly basket at the study’s Costco index would be about $267.05, or $995.40 less per year before extra costs. Your own results may differ.</p><p>Compare local prices: <a href=\"https://www.denver7.com/smartshopper\" target=\"_blank\" rel=\"noopener noreferrer\">Denver7 price tracker</a> · <a href=\"https://www.costco.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> · <a href=\"https://www.samsclub.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> · <a href=\"https://www.walmart.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Walmart</a> · <a href=\"https://www.kingsoopers.com/\" target=\"_blank\" rel=\"noopener noreferrer\">King Soopers</a> · <a href=\"https://www.safeway.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Safeway</a> · <a href=\"https://www.sprouts.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sprouts</a> · <a href=\"https://www.target.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Target</a>. Online prices can differ from in-store prices; use the same product, size and location when comparing. No sign-in or purchase required.</p><h3>Which package actually fits your life?</h3><p>Unit price = total price ÷ quantity. Compare the same units. Effective cost = total price ÷ quantity actually used. A lower unit price does not guarantee a better decision.</p><div class=\"scroll\"><table><thead><tr><th>Product</th><th>Regular</th><th>Bulk</th><th>Situation</th></tr></thead><tbody><tr><td>Detergent</td><td>50 oz, $8.49</td><td>100 oz, $14.99</td><td>$12 until payday; out of detergent.</td></tr><tr><td>Strawberries</td><td>1 lb, $3.49</td><td>2 lb, $5.49</td><td>Live alone; expect to eat only 1 lb.</td></tr><tr><td>Toilet paper</td><td>6 equal rolls, $6</td><td>24 equal rolls, $18</td><td>Only room for 6 rolls; no extra storage.</td></tr><tr><td>Frozen chicken</td><td>2 lb, $9</td><td>6 lb, $21</td><td>Family of four; enough freezer space; will eat all 6 lb.</td></tr><tr><td>Rice</td><td>2 lb, $3.60</td><td>10 lb, $12</td><td>Cook rice often; enough cash and dry pantry space.</td></tr><tr><td>Cream cheese</td><td>8 oz, $2.99</td><td>48 oz, $8.99</td><td>Single person; will use only 8 oz.</td></tr></tbody></table></div><p>STOP: Think independently, then discuss with a partner. Can the option with the lower unit price be the wrong purchase? Compare cash flow, storage, spoilage and actual consumption.</p><h3>Should I pay for a warehouse membership?</h3><p>Standard annual membership prices checked December 2, 2026: <a href=\"https://www.costco.com/f/-/join-costco\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> Gold Star $65, Executive $130; <a href=\"https://www.samsclub.com/join\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> Club $60, Plus $120. Excludes promotions and applicable taxes. At 10% savings with no waste or extra travel, Costco requires $650 of comparable annual spending ($54.17/month, rounded up); Sam’s Club requires $600 ($50/month). Premium tiers only make sense if additional benefits on purchases you would make anyway exceed the extra fee.</p><p>Shopping strategy: buy only what you need and will use, compare sales and unit prices, consider storage and travel, and choose a combination of stores if the savings justify your time. Use your fictional budget, not your family’s financial information.</p>",
+        "intro": "<p><strong>Opening: the cream cheese problem.</strong> A shopper found a huge tub of cream cheese at a warehouse club. The unit price was excellent, but the shopper lived alone and had no use for that much. Was it really a bargain?</p><div class=\"scroll\"><table><thead><tr><th>Regular package</th><th>Bulk package</th></tr></thead><tbody><tr><td>8 oz · $2.99<br>37.4¢/oz</td><td>48 oz · $8.99<br>18.7¢/oz</td></tr></tbody></table></div><p>If only 8 oz is eaten, the bulk purchase costs $8.99 for those 8 oz, or $1.12 per ounce actually consumed. The regular package costs $2.99 for the same amount. The $6 extra could have been used elsewhere. All product examples below use fictional prices.</p><h3>Where are groceries cheaper in the Denver area?</h3><p>Consumer Reports compared grocery prices in 2026. The table expresses its Denver-area results as the price of a comparable basket relative to Walmart at $100.</p><div class=\"scroll\"><table><thead><tr><th>Store</th><th>Relative price</th><th>Price index</th><th>Difference</th></tr></thead><tbody><tr><th scope=\"row\">Costco</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:58.692307692307686%;background:#286e60;height:16px;border-radius:4px\"></div></div></td><td>$76.30</td><td>-23.7%</td></tr><tr><th scope=\"row\">Walmart</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:76.92307692307693%;background:#516b80;height:16px;border-radius:4px\"></div></div></td><td>$100.00</td><td>Baseline</td></tr><tr><th scope=\"row\">Target</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:80.46153846153847%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$104.60</td><td>+4.6%</td></tr><tr><th scope=\"row\">King Soopers</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$107.90</td><td>+7.9%</td></tr><tr><th scope=\"row\">Safeway</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:83.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$108.80</td><td>+8.8%</td></tr><tr><th scope=\"row\">Save A Lot</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:91.76923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$119.30</td><td>+19.3%</td></tr><tr><th scope=\"row\">Whole Foods</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:99.6923076923077%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$129.60</td><td>+29.6%</td></tr><tr><th scope=\"row\">Trader Joe’s</th><td><div style=\"background:#e4eaf0;border-radius:4px;min-width:100px\"><div style=\"width:100%;background:#946228;height:16px;border-radius:4px\"></div></div></td><td>$130.00</td><td>+30.0%</td></tr><tr><th>Sprouts</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr><tr><th>Sam’s Club</th><td colspan=\"3\">Not reported in this comparison; investigate individual items.</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.consumerreports.org/money/prices-price-comparison/most-and-least-expensive-supermarkets-a3157951568/\" target=\"_blank\" rel=\"noopener noreferrer\">Consumer Reports, February 20, 2026</a>; <a href=\"https://www.aol.com/articles/best-cheapest-grocery-stores-colorado-110235000.html\" target=\"_blank\" rel=\"noopener noreferrer\">Coloradoan reporting, July 14, 2026</a>. Baskets differ by available products. These estimates are not identical shopping lists, guaranteed savings or live prices. Membership, travel, waste and promotions are not included. A $350 Walmart-equivalent monthly basket at the study’s Costco index would be about $267.05, or $995.40 less per year before extra costs. Your own results may differ.</p><p>Compare local prices: <a href=\"https://www.denver7.com/smartshopper\" target=\"_blank\" rel=\"noopener noreferrer\">Denver7 price tracker</a> · <a href=\"https://www.costco.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> · <a href=\"https://www.samsclub.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> · <a href=\"https://www.walmart.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Walmart</a> · <a href=\"https://www.kingsoopers.com/\" target=\"_blank\" rel=\"noopener noreferrer\">King Soopers</a> · <a href=\"https://www.safeway.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Safeway</a> · <a href=\"https://www.sprouts.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Sprouts</a> · <a href=\"https://www.target.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Target</a>. Online prices can differ from in-store prices; use the same product, size and location when comparing. No sign-in or purchase required.</p><h3>Which package actually fits your life?</h3><p>Unit price = total price ÷ quantity. Compare the same units. Effective cost = total price ÷ quantity actually used. A lower unit price does not guarantee a better decision.</p><div class=\"scroll\"><table><thead><tr><th>Product</th><th>Regular</th><th>Bulk</th><th>Situation</th></tr></thead><tbody><tr><td>Detergent</td><td>50 oz, $8.49</td><td>100 oz, $14.99</td><td>$12 until payday; out of detergent.</td></tr><tr><td>Strawberries</td><td>1 lb, $3.49</td><td>2 lb, $5.49</td><td>Live alone; expect to eat only 1 lb.</td></tr><tr><td>Toilet paper</td><td>6 equal rolls, $6</td><td>24 equal rolls, $18</td><td>Only room for 6 rolls; no extra storage.</td></tr><tr><td>Frozen chicken</td><td>2 lb, $9</td><td>6 lb, $21</td><td>Family of four; enough freezer space; will eat all 6 lb.</td></tr><tr><td>Rice</td><td>2 lb, $3.60</td><td>10 lb, $12</td><td>Cook rice often; enough cash and dry pantry space.</td></tr><tr><td>Cream cheese</td><td>8 oz, $2.99</td><td>48 oz, $8.99</td><td>Single person; will use only 8 oz.</td></tr></tbody></table></div><p>STOP: Think independently, then discuss with a partner. Can the option with the lower unit price be the wrong purchase? Compare cash flow, storage, spoilage and actual consumption.</p><h3>Should I pay for a warehouse membership?</h3><p>Standard annual membership prices checked December 2, 2026: <a href=\"https://www.costco.com/f/-/join-costco\" target=\"_blank\" rel=\"noopener noreferrer\">Costco</a> Gold Star $65, Executive $130; <a href=\"https://www.samsclub.com/join\" target=\"_blank\" rel=\"noopener noreferrer\">Sam’s Club</a> Club $60, Plus $120. Excludes promotions and applicable taxes. At 10% savings with no waste or extra travel, Costco requires $650 of comparable annual spending ($54.17/month, rounded up); Sam’s Club requires $600 ($50/month). Premium tiers only make sense if additional benefits on purchases you would make anyway exceed the extra fee.</p><p>Shopping strategy: buy only what you need and will use, compare sales and unit prices, consider storage and travel, and choose a combination of stores if the savings justify your time. Use your fictional budget, not your family’s financial information.</p><h3>Make a shopping plan you can actually use</h3><p>Plan meals, check what is already at home, make a list, compare unit prices, buy only quantities you can use, and use coupons only for things you would buy anyway. Shop at more than one store only if savings justify the extra time and transportation.</p>",
         "fields": [
           {
             "id": "unitPriceComparison",
             "label": "Grocery investigation — choose the better purchase, not just the lower unit price.",
             "type": "textarea",
-            "hint": "Use the tools below. Record your annual store comparison and membership estimate, then add concise numbered answers: (1) For each of the six products, calculate both unit prices and choose the purchase that fits the situation. Give a brief reason. (2) Find one comparable item at two familiar stores, including Sprouts or Sam’s Club if possible. Record price, size, unit price, source and date. If sites are blocked, use the fictional examples instead. (3) Recommend Costco, Sam’s Club or neither for your own fictional situation; explain the numbers, waste, storage and cash constraints.",
+            "hint": "Record your grocery and membership estimates. In short numbered phrases: (1) Calculate both unit prices for detergent, strawberries and frozen chicken; choose the better purchase for each situation and give a reason. Discuss the other three examples without writing. (2) State your own shopping strategy: which stores, one item to buy in bulk, one to avoid, and whether a membership is worth its cost. Support your choice with your estimate and living circumstances. Optional: compare a real item at Sprouts or Sam’s Club and another local store.",
             "frames": [
-              "The lower unit price is… but I would buy… because my situation…",
-              "After accounting for membership, waste and travel, my annual savings would be…; therefore I would…"
+              "I would shop at… and buy… in bulk, but avoid… because…",
+              "My estimated annual net savings are…; considering my cash, storage and waste, I would…"
             ],
             "optional": false
           }
@@ -922,7 +922,7 @@ window.CURRICULUM={
             "id": "subscriptionComparison",
             "label": "Compare two ways to buy a subscription or service.",
             "type": "textarea",
-            "hint": "Research a real plan or use the example. Record monthly and annual total, renewal/cancellation terms, source and choice. No account needed.",
+            "hint": "Use the example above ($9.99 monthly versus $90 annually): record both annual totals, one cancellation or renewal consideration, and your choice. A short answer is enough; no research required.",
             "frames": [
               "The monthly option costs… per year versus…",
               "The cheaper total is… but I also consider…"
@@ -933,7 +933,7 @@ window.CURRICULUM={
             "id": "purchaseComparison",
             "label": "Compare cash and financing or two actual purchase offers.",
             "type": "textarea",
-            "hint": "Choose a product; record total cash price, installment total, fees/terms, and source or use the example. Connect to your budget.",
+            "hint": "Use the $600 laptop example. Compare the cash total, four-payment total and twelve-payment total, then state one budget or payment-timing concern. No research required.",
             "frames": [
               "The cash option costs… and the installment option costs…",
               "The extra… affects my budget or future savings by…"
@@ -944,7 +944,7 @@ window.CURRICULUM={
             "id": "adAnalysis",
             "label": "Analyze a real advertisement or product listing.",
             "type": "textarea",
-            "hint": "Complete the ten practice scenarios below. Then briefly analyze a real advertisement or product listing (or describe one of the fictional examples): identify a technique, what information is missing and how you would verify the claim. No social media login needed.",
+            "hint": "Answer and check the ten scenarios. Choose one advertising example already shown; in 1–2 sentences name a technique or incentive and what you would verify.",
             "frames": [
               "The ad encourages spending by…",
               "The claim… could be misleading if…; I would verify…"
@@ -1069,18 +1069,120 @@ window.CURRICULUM={
       {
         "id": "protectMoney",
         "title": "3 · Recognize scams and AI impersonation",
-        "intro": "<p><strong>Five-year goal:</strong> recognize pressure, verify independently, and protect money and information. Scams are not a sign of low intelligence. Anyone can be targeted.</p><div class=\"notice\"><h3>Video 1: How to avoid imposter scams</h3><p><a href=\"https://consumer.ftc.gov/features/how-avoid-imposter-scams\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on the FTC website (opens a new tab)</a>. Return here after watching. If playback is blocked, read the following summary and complete the same activity.</p><p>An imposter pretends to be someone you trust, creates a reason to act quickly and asks for money or information. Pause, contact the real person or organization using a known number or website, and report suspicious requests.</p></div><h3>Fraud in the United States: reported in 2025</h3><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Reported amount</th></tr></thead><tbody><tr><td>All fraud losses</td><td>$15.9 billion</td></tr><tr><td>Fraud reports</td><td>3 million</td></tr><tr><td>Imposter scam losses</td><td>$3.5 billion</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud\" target=\"_blank\" rel=\"noopener noreferrer\">FTC March 2026 testimony</a> and <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025\" target=\"_blank\" rel=\"noopener noreferrer\">FTC June 2026 imposter data</a>. These are reports, not all incidents; imposter losses are part of total losses, not additional losses. The <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults\" target=\"_blank\" rel=\"noopener noreferrer\">FTC October 2026 report</a> says older adults continued to report losses at lower rates than younger adults. Reporting patterns are not the chance that any individual will be scammed.</p><p>STOP: Why might a young person looking for a job, apartment or online bargain be vulnerable?</p><h3>AI makes scams easier to produce and scale</h3><p>Generative AI lowers the skill and time needed to make convincing fraudulent messages, images, audio and video. Criminals can target more people with polished, personalized content. Correct grammar, familiar voices and realistic images are not proof of authenticity. <a href=\"https://www.ic3.gov/psa/2024/psa241203\" target=\"_blank\" rel=\"noopener noreferrer\">FBI public warning on AI-enabled fraud</a>.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Technology</th><th scope=\"col\">Risk</th></tr></thead><tbody><tr><td>AI-generated writing</td><td>Professional-looking fake job offers or bank alerts</td></tr><tr><td>Voice cloning</td><td>A familiar voice asking for emergency money</td></tr><tr><td>Deepfake video</td><td>A fake endorsement of an investment</td></tr><tr><td>Generated images</td><td>Photos of a rental or product that does not exist</td></tr></tbody></table></div><div class=\"notice\"><strong>STOP → THINK → VERIFY → ACT.</strong> Pause before responding. Identify the request. Verify independently through a known contact or official app. Act only when verified. For a family emergency, call the relative back at a known number or contact another trusted person; a private family verification phrase can help. Do not share that phrase in class.</div><h3>Would you fall for it?</h3><p>These are fictional examples; none contains a working scam link. For each, decide what you would do first. You do not have to prove a message is fraudulent before verifying it safely.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Situation</th><th scope=\"col\">Message or evidence</th></tr></thead><tbody><tr><td>A · Bank alert</td><td>A text says a $489.99 purchase was detected. It asks you to verify through its link.</td></tr><tr><td>B · Apartment</td><td>A landlord requires a gift-card deposit today before a viewing.</td></tr><tr><td>C · Job offer</td><td>An employer offers remote work and asks you to pay an upfront equipment fee.</td></tr><tr><td>D · Fake check</td><td>A new employer sends a check, then tells you to forward some money to a supplier.</td></tr><tr><td>E · Marketplace</td><td>A buyer asks for your one-time verification code to prove you are real.</td></tr><tr><td>F · Familiar voice</td><td>Someone sounding like your sibling asks for $500 immediately and demands secrecy.</td></tr><tr><td>G · Delivery</td><td>A text requests a small redelivery fee and card information through a link.</td></tr><tr><td>H · Investment</td><td>A video apparently shows a celebrity promising guaranteed high returns.</td></tr></tbody></table></div><p>Think independently first; discuss with a partner or write your own reasoning if working alone. Red flags include pressure, secrecy, requests for credentials, unusual payments and offers too good to be true. A deposited check may appear available before it is discovered to be fake. Do not forward money from an unfamiliar check.</p>",
+        "intro": "<p><strong>Five-year goal:</strong> recognize pressure, verify independently, and protect money and information. Scams are not a sign of low intelligence. Anyone can be targeted.</p><div class=\"notice\"><h3>Video 1: How to avoid imposter scams</h3><p><a href=\"https://consumer.ftc.gov/features/how-avoid-imposter-scams\" target=\"_blank\" rel=\"noopener noreferrer\">Watch on the FTC website (opens a new tab)</a>. Return here after watching. If playback is blocked, read the following summary and complete the same activity.</p><p>An imposter pretends to be someone you trust, creates a reason to act quickly and asks for money or information. Pause, contact the real person or organization using a known number or website, and report suspicious requests.</p></div><h3>Fraud in the United States: reported in 2025</h3><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">Reported amount</th></tr></thead><tbody><tr><td>All fraud losses</td><td>$15.9 billion</td></tr><tr><td>Fraud reports</td><td>3 million</td></tr><tr><td>Imposter scam losses</td><td>$3.5 billion</td></tr></tbody></table></div><p>Sources: <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-testifies-joint-economic-committee-agencys-efforts-combat-fraud\" target=\"_blank\" rel=\"noopener noreferrer\">FTC March 2026 testimony</a> and <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/06/ftc-data-show-people-reported-losing-3-point-5-billion-imposter-scams-2025\" target=\"_blank\" rel=\"noopener noreferrer\">FTC June 2026 imposter data</a>. These are reports, not all incidents; imposter losses are part of total losses, not additional losses. The <a href=\"https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults\" target=\"_blank\" rel=\"noopener noreferrer\">FTC October 2026 report</a> says older adults continued to report losses at lower rates than younger adults. Reporting patterns are not the chance that any individual will be scammed.</p><p>STOP: Why might a young person looking for a job, apartment or online bargain be vulnerable?</p><h3>AI makes scams easier to produce and scale</h3><p>Generative AI lowers the skill and time needed to make convincing fraudulent messages, images, audio and video. Criminals can target more people with polished, personalized content. Correct grammar, familiar voices and realistic images are not proof of authenticity. <a href=\"https://www.ic3.gov/psa/2024/psa241203\" target=\"_blank\" rel=\"noopener noreferrer\">FBI public warning on AI-enabled fraud</a>.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Technology</th><th scope=\"col\">Risk</th></tr></thead><tbody><tr><td>AI-generated writing</td><td>Professional-looking fake job offers or bank alerts</td></tr><tr><td>Voice cloning</td><td>A familiar voice asking for emergency money</td></tr><tr><td>Deepfake video</td><td>A fake endorsement of an investment</td></tr><tr><td>Generated images</td><td>Photos of a rental or product that does not exist</td></tr></tbody></table></div><div class=\"notice\"><strong>STOP → THINK → VERIFY → ACT.</strong> Pause before responding. Identify the request. Verify independently through a known contact or official app. Act only when verified. For a family emergency, call the relative back at a known number or contact another trusted person; a private family verification phrase can help. Do not share that phrase in class.</div><h3>Digital MOVE — choose your first action</h3><p>No movement around the room is required. Choose one action for each fictional situation, then check the reasoning. <strong>Proceed</strong> means the specific request has already been independently verified and is appropriate. <strong>Verify first</strong> means pause and confirm independently before acting. <strong>Stop and protect</strong> means do not comply with an explicitly unsafe request or confirmed fraud; take protective action. Even when you stop, you may need to verify or report afterward. Discuss two choices with a partner or reflect independently.</p><p>A deposited check may appear available before it is discovered to be fake. Never forward money from an unfamiliar check. No scenario contains a real scam link.</p>",
         "fields": [
           {
             "id": "scamResponse",
-            "label": "Scam decisions — recognize and independently verify",
+            "label": "Digital MOVE — choose an action and explain your reasoning",
             "type": "textarea",
-            "hint": "Record A–H with one safe first action for each (short phrases are fine). For B and F, identify the pressure tactic and explain exactly how you would verify independently. Include why AI makes F harder to judge by sound alone.",
+            "hint": "Select and check an action for each scenario below. Then explain in 1–2 sentences how you would independently verify the familiar-voice emergency and why recognizing a familiar voice is not enough.",
             "frames": [
-              "For scenario… I would first… because…",
-              "Even if the message or voice seems genuine, I can verify… by…"
+              "For the familiar voice, I would verify by…",
+              "Even if the voice sounds authentic, I would… because…"
             ],
-            "optional": false
+            "optional": false,
+            "move": [
+              {
+                "question": "You open your bank app yourself and confirm a purchase you recognize. No additional information or payment is requested.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 0,
+                "why": "This is a recognized transaction in a trusted channel. No extra action is necessary."
+              },
+              {
+                "question": "A bank text claims a $489.99 charge and asks you to use its link to verify.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 1,
+                "why": "Do not use the link. Open the official app or call the number on your card to check."
+              },
+              {
+                "question": "A landlord demands a gift-card deposit before you can view an apartment.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 2,
+                "why": "Do not send gift cards. This payment demand is unsafe. Verify the property through independent sources."
+              },
+              {
+                "question": "A recruiter sends an unexpected job offer. The employer's identity is not yet confirmed; no payment is requested.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 1,
+                "why": "Find the employer's official careers page and verify the offer through a known contact."
+              },
+              {
+                "question": "A new employer sends a check and instructs you to forward part of the money to a supplier.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 2,
+                "why": "Do not forward funds. Contact your bank and independently verify the employer; the check may be fake."
+              },
+              {
+                "question": "A marketplace buyer asks for your one-time account verification code.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 2,
+                "why": "Do not disclose codes. Secure the account if you already shared one."
+              },
+              {
+                "question": "A caller sounds like your sibling and asks for emergency money. You have not confirmed the situation.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 1,
+                "why": "Call your sibling at a known number or contact a trusted relative. AI can imitate voices."
+              },
+              {
+                "question": "You see a delivery-fee request in a text from an unknown sender.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 1,
+                "why": "Check your order or carrier's official site independently; do not click or enter payment information."
+              },
+              {
+                "question": "Your bank confirms an unauthorized charge after you call the number on your card.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 2,
+                "why": "Ask the bank to secure your account and dispute the charge immediately."
+              },
+              {
+                "question": "You contacted your verified employer through its official portal, confirmed the interview and received a normal scheduling request with no fee or sensitive information.",
+                "options": [
+                  "Proceed",
+                  "Verify first",
+                  "Stop and protect"
+                ],
+                "key": 0,
+                "why": "The request is verified and appropriate. Continue through the trusted channel."
+              }
+            ]
           }
         ]
       },
@@ -1093,7 +1195,7 @@ window.CURRICULUM={
             "id": "consumerProtection",
             "label": "Choose a protection and evaluate a purchase",
             "type": "textarea",
-            "hint": "Record one action for each of situations 1–6 in short phrases. Then revisit your used-car research: a dealer refuses an independent inspection but says the history report is clean. Explain why the report alone is not enough and name another protective step. See the FTC used-car guide.",
+            "hint": "Give a short protective action for situations 1–6. For the used-car question, write one sentence explaining why a history report is not a substitute for an inspection.",
             "frames": [
               "For situation… the protection I would use is…",
               "The car history report does not establish…; before buying I would also…"
@@ -1106,13 +1208,13 @@ window.CURRICULUM={
       {
         "id": "identityRecover",
         "title": "5 · Recover from fraud and identity theft",
-        "intro": "<p>Act quickly. The goal is to stop further damage, secure accounts, investigate, report and correct fraudulent information. These steps may overlap.</p>",
+        "intro": "<p>Act quickly. The goal is to stop further damage, secure accounts, investigate, report and correct fraudulent information. These steps may overlap.</p><h3>Why your payment method matters</h3><div class=\"scroll\"><table><thead><tr><th>Payment</th><th>What to do if fraud occurs</th></tr></thead><tbody><tr><td>Credit card</td><td>Contact issuer promptly; dispute unauthorized charges.</td></tr><tr><td>Debit card</td><td>Contact bank immediately; money may already be missing from checking. Timing matters.</td></tr><tr><td>Gift card</td><td>Contact card company, retain receipt and ask whether funds can be recovered.</td></tr><tr><td>Wire transfer</td><td>Contact bank or transfer company immediately; ask to reverse or recall.</td></tr><tr><td>Cryptocurrency</td><td>Contact provider if applicable; transfers are generally difficult to reverse.</td></tr><tr><td>Payment app</td><td>Report to app and linked bank/card issuer; protections depend on the transaction.</td></tr></tbody></table></div><p>Unauthorized transactions and payments you authorized because of deception may have different protections. Recovery is not guaranteed. Act immediately, preserve evidence and follow the provider's dispute process. <a href=\"https://consumer.ftc.gov/articles/what-do-if-you-were-scammed\" target=\"_blank\" rel=\"noopener noreferrer\">FTC recovery guidance by payment method</a>.</p>",
         "fields": [
           {
             "id": "consumerReflection",
             "label": "Create an identity theft recovery plan and identify a protective habit.",
             "type": "textarea",
-            "hint": "For the fictional $4,800 credit card, explain your first actions, how you would protect and review your credit (including which bureaus to contact), where to report the theft, and how you would correct the fraudulent account. Identify one prevention habit and why it matters. Use the official sources above. A concise numbered plan is fine. Include the specific official website addresses you would use so your submitted PDF can serve as a reference. Do not submit real reports or enter personal information.",
+            "hint": "Write four numbered steps for the fictional $4,800 account: stop damage; protect and review credit; report and correct the account; prevent future harm. Include the official recovery site and the three bureaus. No real reports or personal information.",
             "frames": [
               "My first step would be… because…; to protect my credit I would…",
               "To correct the fraudulent account, I would use… and…; one habit that reduces future risk is… because…"
@@ -1892,7 +1994,7 @@ window.CURRICULUM={
     "trade-in value": "Estimated amount a dealer might credit for your old vehicle.",
     "title": "Legal record of vehicle ownership.",
     "VIN": "Vehicle identification number, unique to a vehicle.",
-    "recall": "Manufacturer or safety notice to correct a defect.",
+    "recall": "Request to reverse a transfer.",
     "vehicle-history report": "Recorded past events such as accidents or title changes; may be incomplete.",
     "mechanical inspection": "Physical examination of a specific car by a mechanic.",
     "warranty": "Promise to cover certain problems under stated conditions.",
@@ -2021,6 +2123,11 @@ window.CURRICULUM={
     "payment framing": "Presenting a cost in a way that emphasizes a particular payment.",
     "disclosure": "Clear statement of a relevant relationship or fact.",
     "conversion rate": "Share of an audience that takes a desired action.",
-    "independent reviews": "Evaluations not controlled by the seller."
+    "independent reviews": "Evaluations not controlled by the seller.",
+    "payment provider": "Company or financial institution handling a payment.",
+    "authorized transaction": "Payment you approved.",
+    "dispute process": "Steps to formally challenge a transaction.",
+    "shopping strategy": "Plan for where, what and how much to buy.",
+    "proceed": "Continue after confirming a request is safe."
   }
 };
