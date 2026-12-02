@@ -945,14 +945,15 @@ window.CURRICULUM={
           },
           {
             "id": "consumerReflection",
-            "label": "What consumer habit will save you the most money over time?",
+            "label": "Create an identity theft recovery plan and identify a protective habit.",
             "type": "textarea",
-            "hint": "Connect one specific choice to your own budget and long-term goals.",
+            "hint": "For the fictional $4,800 credit card, explain your first actions, how you would protect and review your credit (including which bureaus to contact), where to report the theft, and how you would correct the fraudulent account. Identify one prevention habit and why it matters. Use the official sources above. A concise numbered plan is fine.",
             "frames": [
-              "I will… before buying…",
-              "Doing this could protect… because…"
+              "My first step would be… because…; to protect my credit I would…",
+              "To correct the fraudulent account, I would use… and…; one habit that reduces future risk is… because…"
             ],
-            "optional": false
+            "optional": false,
+            "before": "<h3>Protect your identity — prevent, detect, recover</h3><p><strong>Identity theft</strong> happens when someone uses your personal information without permission to commit fraud, such as opening a credit card, taking out a loan or claiming benefits in your name. Warning signs include unfamiliar accounts, bills, credit inquiries and purchases. A data breach exposes information but does not necessarily mean someone has used it.</p><p><strong>Prevention:</strong> Use different strong passwords (a password manager can help), turn on multifactor authentication, keep software updated and review account activity. Protect your Social Security number and verification codes. If a message asks for your information, contact the organization using a number or website you find independently, not the message's link. A freeze is a free preventive tool even before theft occurs.</p><div class=\"scroll\"><table><thead><tr><th>Credit freeze</th><th>Initial fraud alert</th></tr></thead><tbody><tr><td>Restricts access to your credit report, making most new-account fraud harder.</td><td>Asks creditors to take reasonable steps to verify your identity before granting new credit.</td></tr><tr><td>Free; contact each of Equifax, Experian and TransUnion separately. Remains until lifted or removed.</td><td>Free; contact any one bureau, which informs the other two. Lasts one year and is renewable. Eligible identity theft victims can request a seven-year extended alert.</td></tr><tr><td colspan=\"2\">Neither lowers your credit score or prevents every kind of identity theft. A freeze does not stop fraudulent use of an existing card. Temporarily lift a freeze when a legitimate lender needs access.</td></tr></tbody></table></div><p><strong>If your identity is stolen:</strong></p><ol><li>Contact affected banks, card issuers or businesses through verified channels immediately. Ask them to secure or close fraudulent accounts, dispute unauthorized transactions and replace compromised cards. Change affected passwords and enable multifactor authentication.</li><li>Place a free credit freeze with all three bureaus and consider a fraud alert. Check your reports for accounts or inquiries you do not recognize at <a href=\"https://www.annualcreditreport.com/\" target=\"_blank\" rel=\"noopener noreferrer\">AnnualCreditReport.com</a>, the federally authorized site.</li><li>Report the theft at <a href=\"https://www.identitytheft.gov/\" target=\"_blank\" rel=\"noopener noreferrer\">IdentityTheft.gov</a>. It provides an FTC identity theft report and a recovery plan based on your situation.</li><li>Follow the recovery plan: contact companies, dispute or request blocking of fraudulent credit information, and keep copies of reports, letters and confirmation numbers. Continue monitoring accounts. Do not assume a fraudulent debt is yours to pay.</li></ol><p>Find official guidance: <a href=\"https://consumer.ftc.gov/articles/credit-freezes-and-fraud-alerts\" target=\"_blank\" rel=\"noopener noreferrer\">FTC credit freezes and fraud alerts</a> · <a href=\"https://www.identitytheft.gov/CreditBureauContacts\" target=\"_blank\" rel=\"noopener noreferrer\">Official contacts for all three bureaus</a> · <a href=\"https://www.identitytheft.gov/Know-Your-Rights\" target=\"_blank\" rel=\"noopener noreferrer\">Identity theft rights</a> · <a href=\"https://www.identitytheft.gov/Steps\" target=\"_blank\" rel=\"noopener noreferrer\">Recovery steps</a>. If you are under 18, a parent or guardian can help with the special procedures for minors.</p><div class=\"notice\"><strong>Remember in five years:</strong> Check your credit reports. Credit freezes are free. Use IdentityTheft.gov if someone steals your identity.</div><h3>Apply: A fraudulent credit card</h3><p>Imagine you are 22 and applying for an apartment. You discover a credit card you never opened with $4,800 in unpaid debt. Visit the official links above to investigate how you would respond. For class, only read the information: do not create accounts, enter personal information, request your own report, freeze your credit, or file a real report.</p>"
           }
         ]
       }
@@ -1783,6 +1784,20 @@ window.CURRICULUM={
     "pre-purchase inspection": "An independent mechanic's examination of a used car before the buyer commits.",
     "salvage title": "A title indicating a vehicle was declared a total loss or meets similar state-defined criteria.",
     "diagnostic codes": "Codes stored by a vehicle computer that may indicate faults.",
-    "midpoint": "Number halfway between two values."
+    "midpoint": "Number halfway between two values.",
+    "identity theft": "Using another person's personal information without permission to commit fraud.",
+    "data breach": "An incident in which private information is exposed or accessed without permission.",
+    "multifactor authentication": "Using two or more types of proof to confirm your identity when signing in.",
+    "credit freeze": "A free restriction on access to your credit report that makes most new-account fraud harder.",
+    "fraud alert": "A free notice on a credit report asking creditors to take extra steps to verify identity.",
+    "credit bureau": "A company that collects credit information and prepares credit reports.",
+    "credit report": "A record of credit accounts and payment history.",
+    "credit inquiry": "A record that someone requested access to your credit information.",
+    "phishing": "A deceptive message designed to obtain information or access.",
+    "compromised": "Exposed or no longer secure.",
+    "unauthorized": "Done without permission.",
+    "dispute": "Formally challenge information or a charge believed to be incorrect.",
+    "fraudulent": "Dishonest or obtained through deception.",
+    "recovery plan": "A sequence of actions to address damage and restore control."
   }
 };
