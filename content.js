@@ -666,7 +666,7 @@ window.CURRICULUM={
       {
         "id": "income",
         "title": "What comes into my account?",
-        "intro": "<p>Start with a plausible entry-level career and the city you chose. Revisit your Units 6/7 career research. Use <a href=\"https://www.bls.gov/ooh/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS Occupational Outlook Handbook</a> or a local entry-level job posting; national median pay is not necessarily starting pay. Use a fictional monthly paycheck or an estimate with documented assumptions from <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener noreferrer\">IRS withholding resources</a> and relevant state resources; never enter personal details. If the teacher provides an example paycheck, use it.</p><p>Example (fictional): $4,000 gross monthly pay − $750 taxes − $250 benefits = $3,000 take-home pay. Gross is before deductions; take-home is available cash. Don't count payroll-deducted benefits or retirement a second time.</p>",
+        "intro": "<p><strong>Friday: 45 minutes.</strong> Spend about 10 minutes on your paycheck, 20 minutes importing and finishing the budget, and 10 minutes checking results and submitting (after a 5-minute opening discussion). Do not try to fix a deficit today: that is Day 3.</p><p>Use your Units 6/7 career research or a realistic entry-level posting in your chosen city. <a href=\"https://www.bls.gov/ooh/\" target=\"_blank\" rel=\"noopener noreferrer\">BLS Occupational Outlook Handbook</a> describes occupations and median pay, which is not necessarily starting pay. Record a source and monthly gross pay: annual salary ÷ 12, or hourly wage × expected weekly hours × 52 ÷ 12. For a $20 hourly job at 40 hours/week, monthly gross pay is about $3,466.67. Never enter personal tax or account information.</p><p>Gross pay is before deductions; take-home pay is what actually reaches your account. Use the classroom paycheck calculator below, or documented estimates from a fictional paycheck. The calculator is an illustration, not a tax return or an exact withholding calculation. The flat income-tax assumptions are editable planning estimates, not statutory rates. For ordinary covered employee wages within the Social Security wage limit, employee Social Security is generally 6.2% and Medicare 1.45%; this simple model assumes wages within the limit and ignores additional Medicare tax and pre-tax adjustments. <a href=\"https://www.irs.gov/taxtopics/tc751\" target=\"_blank\" rel=\"noopener noreferrer\">IRS payroll tax information</a> · <a href=\"https://www.irs.gov/individuals/tax-withholding-estimator\" target=\"_blank\" rel=\"noopener noreferrer\">IRS withholding information</a>. Do not enter real personal details into any calculator.</p><p>Example: $4,000 gross − $320 illustrative federal income tax − $120 illustrative state income tax − $248 Social Security − $58 Medicare − $150 health premium − $120 retirement = $2,984 take-home pay. Do not count payroll-deducted health premiums or retirement contributions again in the monthly budget.</p>",
         "fields": [
           {
             "id": "career",
@@ -693,20 +693,20 @@ window.CURRICULUM={
             "id": "payrollDeductions",
             "label": "Monthly total payroll deductions ($)",
             "type": "number",
-            "hint": "Federal/state income tax, FICA, benefits, retirement if deducted. Use a documented estimate.",
+            "hint": "Use the calculator to record total deductions and take-home pay together. If using a documented fictional paycheck, enter total deductions directly and record the details in income assumptions.",
             "optional": false
           },
           {
             "id": "takeHomeIncome",
             "label": "Monthly take-home pay ($)",
             "type": "computed",
-            "hint": "Record gross minus deductions; explain any other income separately if needed."
+            "hint": "The paycheck calculator records this automatically; otherwise click Calculate and record. Review gross minus deductions."
           },
           {
             "id": "incomeNotes",
             "label": "Income assumptions (optional)",
             "type": "textarea",
-            "hint": "State hourly/annual conversion, source and what deductions include.",
+            "hint": "Calculator assumptions and deduction breakdown are recorded here. You may add details about hours, wages, benefit estimates or a fictional paycheck.",
             "frames": [
               "I estimated gross pay by…",
               "My take-home figure depends on…"
@@ -718,19 +718,19 @@ window.CURRICULUM={
       {
         "id": "budget",
         "title": "Build a complete monthly budget",
-        "intro": "<p>Click <strong>Import Day 1 research</strong> to fill applicable amounts from your research. It won't overwrite filled rows unless you explicitly approve replacing them. Review every row and choose its source/basis. Fill missing expenses with a researched amount, clearly labeled estimate, or explicit $0/N/A when it truly does not apply.</p><p>Research cell phone and internet plans without account creation; use the local electric/water/gas utility pages or a documented classroom estimate. If a bill is included in rent, use $0 in its separate row. Use your personal share, not the whole household's bill. For transit, research a pass or actual expected rides. Only count medical/retirement cash costs not already deducted. Household supplies include hygiene products; personal care is for services such as haircuts. Restaurants and delivery are separate. Budget for gifts, travel, annual renewals and replacement purchases, even if they aren't billed monthly.</p><p>Example: annual registration of $240 is $20/month. A $500 monthly expense can reduce annual savings by $6,000. A surplus is money left after allocations; a deficit means the plan exceeds income. Saving is part of your plan, not just whatever is left over.</p>",
+        "intro": "<p><strong>Import Day 1 research first.</strong> Review the imported amounts, then fill the remaining rows. An amount of $0 is appropriate only if the expense does not apply, is included elsewhere, or is already deducted from pay. Choose the source/basis for every row. Do not double count. Keep your original lifestyle choices today, even if the result is a deficit.</p><p>For speed, use the illustrative monthly planning amounts below when you lack research. These are fictional starting assumptions, not current quotes; adjust for your city and situation. The suggested-estimates button fills only blank amounts in selected categories, never replaces researched amounts. No automatic zeros for obligations or debts.</p><div class=\"scroll\"><table><thead><tr><th>Expense</th><th>Classroom estimate / guidance</th></tr></thead><tbody><tr><td>Phone</td><td>$50; <a href=\"https://www.visible.com/plans\" target=\"_blank\" rel=\"noopener noreferrer\">example plan research</a></td></tr><tr><td>Medical / prescriptions</td><td>$50 beyond insurance premiums; adjust for needs</td></tr><tr><td>Clothing / personal services</td><td>$40 / $30</td></tr><tr><td>Hobbies / subscriptions / entertainment</td><td>$25 / $20 / $60</td></tr><tr><td>Gifts and travel / other irregular expenses</td><td>$50 / $30</td></tr><tr><td>Emergency savings</td><td>Choose an amount intentionally; $100 example</td></tr><tr><td>Insurance</td><td>If not payroll-deducted, research a realistic premium: <a href=\"https://www.healthcare.gov/see-plans/\" target=\"_blank\" rel=\"noopener noreferrer\">HealthCare.gov plan information</a> (no personal data); renters insurance is separate from rent.</td></tr><tr><td>Transit</td><td>Use your city's official transit fares; <a href=\"https://www.rtd-denver.com/fares-passes\" target=\"_blank\" rel=\"noopener noreferrer\">Denver-area RTD example</a>.</td></tr><tr><td>Student loans / debt</td><td>Use your Units 6/7 plan or a fictional payment; <a href=\"https://studentaid.gov/loan-simulator/\" target=\"_blank\" rel=\"noopener noreferrer\">Federal Student Aid loan simulator</a> (no sign-in needed for this lesson's estimates). $0 if no obligation.</td></tr><tr><td>Utilities / internet</td><td>Use Day 1 research or local provider information; use your share only.</td></tr></tbody></table></div><p>Annual registration of $240 is $20/month. Upfront costs such as deposits, moving and a down payment are separate from monthly bills. Review the charts and monthly/annual balance after all amounts are filled. Savings are intentional allocations, not just leftovers.</p>",
         "fields": [
           {
             "id": "budgetRows",
             "label": "Monthly budget — all expenses",
             "type": "table",
-            "hint": "All 41 categories need a monthly amount and basis. You may enter 0 if not applicable; estimate where uncertain and label the estimate. Do not double count. Imported amounts are starting points for review."
+            "hint": "All 41 categories need an amount and basis. Use Import Day 1 research first, then the suggested estimates if useful. Review every estimate. Enter $0 and the correct basis when appropriate. A deficit is allowed today."
           },
           {
             "id": "housingCheck",
             "label": "Check housing, utilities and pet costs.",
             "type": "textarea",
-            "hint": "Explain how your rent share and included expenses are reflected; identify an unknown or one-time cost.",
+            "hint": "One short sentence: explain one included bill or share and one upfront cost.",
             "frames": [
               "My housing total includes…",
               "I avoided double counting… and still need to verify…"
@@ -741,7 +741,7 @@ window.CURRICULUM={
             "id": "foodCheck",
             "label": "Check food and household spending.",
             "type": "textarea",
-            "hint": "Explain how two-week groceries, supplies and eating out become monthly expenses.",
+            "hint": "One short sentence: explain how your groceries and eating out became monthly costs.",
             "frames": [
               "My monthly food plan includes…",
               "I converted… using… and accounted for…"
@@ -752,7 +752,7 @@ window.CURRICULUM={
             "id": "transportCheck",
             "label": "Check transportation costs.",
             "type": "textarea",
-            "hint": "Explain your chosen transportation, which costs appear and why any are zero.",
+            "hint": "One short sentence: identify your transportation choice and a cost beyond the payment.",
             "frames": [
               "My transportation choice is… so I budgeted…",
               "I included… because the full cost is…"
@@ -763,7 +763,7 @@ window.CURRICULUM={
             "id": "savingsPlan",
             "label": "How will you save for emergencies and long-term goals?",
             "type": "textarea",
-            "hint": "Use amounts in your budget and identify any payroll contributions already counted.",
+            "hint": "One short sentence: identify your monthly emergency and retirement contributions, including any payroll deductions.",
             "frames": [
               "I plan to save… each month for…",
               "My allocations protect… while leaving room for…"
@@ -774,7 +774,7 @@ window.CURRICULUM={
             "id": "balanceReflection",
             "label": "Does your plan balance? What surprised you?",
             "type": "textarea",
-            "hint": "Use take-home income, total allocated and surplus/deficit.",
+            "hint": "One or two sentences: report income, total allocations and monthly/annual surplus or deficit; explain what surprised you. Do not fix your budget yet.",
             "frames": [
               "My income is… and my monthly allocations are…",
               "The difference of… means I need to…"
