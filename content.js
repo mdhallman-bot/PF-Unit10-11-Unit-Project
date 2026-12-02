@@ -786,27 +786,45 @@ window.CURRICULUM={
     ],
     [
       {
+        "id": "decisions",
+        "title": "1 · Needs, wants and financial choices",
+        "intro": "<p><strong>Today: 45 minutes in this HTML, then a separate article quiz and friend case study.</strong> First make independent decisions; then defend them during discussion. No “it depends” answer. Choose a side using the information given, and explain what matters in that particular situation.</p><p>A <strong>need</strong> supports basic living, safety, health or the ability to meet important responsibilities. A <strong>want</strong> improves comfort, convenience or enjoyment beyond what is necessary in the circumstances. A want is not automatically bad. A need does not justify unlimited spending: the service you need and the particular product you choose are different.</p><p><strong>Worked example:</strong> A worker needs shoes that meet workplace safety requirements. A $70 compliant pair may meet that need; a $220 designer pair chosen mainly for style adds a want. The difference is $150 available for other priorities.</p><div class=\"notice\"><strong>STOP — decide independently before discussing.</strong> For every scenario below, choose Need or Want and write a brief defense. There are no automatic right/wrong classifications: the quality of your evidence matters. After discussion you may change your position. If working independently, consider the strongest argument for the opposite choice.</div><div class=\"scroll\"><table><thead><tr><th>#</th><th>Scenario</th></tr></thead><tbody><tr><th scope=\"row\">1</th><td>A basic phone for a worker whose employer sends shift changes by text.</td></tr><tr><th scope=\"row\">2</th><td>Replacing a functioning phone with a $1,200 flagship model because friends have upgraded.</td></tr><tr><th scope=\"row\">3</th><td>Basic home internet for a student taking required online courses who has no reliable alternative.</td></tr><tr><th scope=\"row\">4</th><td>The most expensive gigabit internet tier when a basic plan meets the household's actual needs.</td></tr><tr><th scope=\"row\">5</th><td>A car for a worker with a safe, reliable bus route that runs during all scheduled shifts.</td></tr><tr><th scope=\"row\">6</th><td>Reliable transportation for a night-shift worker after the last bus leaves, with no safe walking route or carpool.</td></tr><tr><th scope=\"row\">7</th><td>A private apartment for a person who has a safe, suitable roommate option.</td></tr><tr><th scope=\"row\">8</th><td>A gym membership when free exercise options meet the person's health needs.</td></tr><tr><th scope=\"row\">9</th><td>Restaurant delivery three nights each week for a person with time, equipment and food to cook.</td></tr><tr><th scope=\"row\">10</th><td>Renters insurance for a tenant who could not afford to replace belongings after a covered loss.</td></tr></tbody></table></div><p>Discussion: Which facts changed your judgment? Can two people reasonably choose different answers? When does a useful service become an unnecessarily expensive purchase?</p><p>Keep the last line in your response for your budget trade-off evaluation. You can return to this section after revising your budget.</p>",
+        "fields": [
+          {
+            "id": "tradeoffReason",
+            "label": "Needs or wants — defend your decisions and evaluate your budget trade-offs",
+            "type": "textarea",
+            "hint": "For each scenario, record Need or Want and a brief reason (1–2 phrases). After revising your budget, add which of your two changes is easier to sustain and why. Use the numbered response guide above. Your reasoning matters more than agreeing with someone else's classification.",
+            "frames": [
+              "For #…, I chose Need/Want because…",
+              "Although… might be useful, I would classify it as… because…; my more sustainable budget change is…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
         "id": "adjust",
-        "title": "Make the budget work",
-        "intro": "<p>Budgeting is a plan, not a punishment. Identify fixed expenses (generally stable each month) and variable expenses (change with use). A need/want distinction depends on circumstances: transportation may be essential, but a luxury vehicle is a choice. Even fixed costs can change at renewal.</p><p>Try two meaningful changes. Don't assume you can just cancel a lease or car loan; discuss contract limits. Try a less expensive rental, different transportation, lower delivery spending, a different phone plan or a new savings goal. Be careful about cutting emergency savings just to make the budget look balanced. If your budget is already balanced, aim to improve resilience.</p><p>Example: reducing delivery by $80 and choosing a phone plan $25 cheaper frees $105/month or $1,260/year. Consider what you give up in return.</p>",
+        "title": "2 · Make my budget work",
+        "intro": "<p><strong>Budget reality check:</strong> A $3,000 paycheck with $3,450 allocated produces a $450 deficit. A $3,000 paycheck with $3,000 allocated produces a zero balance, which may be fine if emergency and retirement savings are already included. A $350 surplus is not automatically better if necessary expenses are missing.</p><p><strong>Fixed expenses</strong> generally stay stable each month; <strong>variable expenses</strong> change with use. <strong>Contractual obligations</strong> are bills you agreed to pay, such as a lease or loan. <strong>Discretionary spending</strong> is spending you have more choice over. These categories overlap: rent can be both fixed and essential, and a subscription can be both fixed and discretionary.</p><div class=\"scroll\"><table><thead><tr><th>Illustrative strategy</th><th>Monthly improvement</th><th>Annual improvement</th><th>Trade-off</th></tr></thead><tbody><tr><td>Cancel unused subscription</td><td>$15</td><td>$180</td><td>Lose access</td></tr><tr><td>Switch phone plan</td><td>$35</td><td>$420</td><td>Check coverage and contract</td></tr><tr><td>Reduce delivery</td><td>$100</td><td>$1,200</td><td>More cooking time; include replacement groceries</td></tr><tr><td>Change transportation</td><td>$275</td><td>$3,300</td><td>Check loan payoff, transit access, insurance and fuel</td></tr><tr><td>Share housing at lease renewal</td><td>$500</td><td>$6,000</td><td>Less privacy; moving costs</td></tr></tbody></table></div><p>These are fictional examples, not guaranteed savings. Consider three possibilities before choosing two. A large deficit may require changing housing, transportation or income over time, not just canceling subscriptions. If you already have a surplus, use this chance to improve financial flexibility. An income increase is a possible future strategy, but keep the Day 2 take-home figure fixed in this comparison.</p><div class=\"notice\"><strong>STOP — check your original numbers.</strong> Use Copy preceding budget into blank rows. Original Day 2 amounts remain unchanged. Revise at least two meaningful amounts; check related expenses. Reset only changes Day 3. Do not pretend a contract disappears or reduce necessary insurance simply to make the numbers work.</div>",
         "fields": [
           {
             "id": "originalBalance",
             "label": "Day 2 original surplus or deficit ($)",
             "type": "computed",
-            "hint": "Record your take-home minus the Day 2 budget; negative is a deficit."
+            "hint": "Click Calculate and record to use your Day 2 take-home pay minus all Day 2 allocations. A negative balance is a deficit; zero can be reasonable if savings are already allocated. If Day 2 is incomplete, finish missing amounts first."
           },
           {
             "id": "adjustedBudgetRows",
             "label": "Revised monthly budget",
             "type": "table",
-            "hint": "Copy Day 2 amounts, then edit at least two meaningful categories. Do not alter the original Day 2 table. If a change affects multiple lines, update all affected costs."
+            "hint": "Copy Day 2 into blank rows, then revise at least two meaningful expenses. Original amounts are read-only. Update all affected costs. Preserve essential expenses and existing obligations; do not solve a deficit by ignoring bills. This revision never changes Day 2."
           },
           {
             "id": "changeOne",
             "label": "First change",
             "type": "textarea",
-            "hint": "State old and new amounts and what you changed.",
+            "hint": "Identify your first realistic change, old and new monthly amounts, annual impact and a trade-off. If a lease or loan limits the change, explain when it becomes possible.",
             "frames": [
               "I changed… from $… to $…",
               "This frees/costs… per month because…"
@@ -817,29 +835,25 @@ window.CURRICULUM={
             "id": "changeTwo",
             "label": "Second change",
             "type": "textarea",
-            "hint": "Use another realistic budget category.",
+            "hint": "Identify another realistic change, old and new monthly amounts, annual impact and what you give up. Compare it with a third strategy you considered but did not select.",
             "frames": [
               "My second change was…",
               "The trade-off of changing… is…"
             ],
             "optional": false
-          },
-          {
-            "id": "tradeoffReason",
-            "label": "Which change is easier to sustain and why?",
-            "type": "textarea",
-            "hint": "Consider needs/wants, contract limits, time and quality of life.",
-            "frames": [
-              "I could maintain… because…",
-              "Although… saves more, I would choose… because…"
-            ],
-            "optional": false
-          },
+          }
+        ]
+      },
+      {
+        "id": "future",
+        "title": "3 · Plan for future expenses",
+        "intro": "<p>Two different kinds of savings protect your budget. A <strong>sinking fund</strong> is money set aside for a predictable future expense, such as tires, annual registration or holiday gifts. An <strong>emergency fund</strong> is money available for an unexpected necessary expense or loss of income. Both reduce the chance that a bill becomes high-interest debt.</p><div class=\"scroll\"><table><thead><tr><th>Predictable expense</th><th>Cost / time until due</th><th>Monthly reserve</th></tr></thead><tbody><tr><td>Replacement tires</td><td>$900 / 12 months</td><td>$75</td></tr><tr><td>Registration</td><td>$240 / 12 months</td><td>$20</td></tr><tr><td>Holiday gifts</td><td>$600 / 10 months</td><td>$60</td></tr></tbody></table></div><p>To calculate a savings timeline, subtract money already saved from the target, divide by the monthly contribution and round up to a full month. Example: ($900 − $150) ÷ $75 = 10 months. For a due date, divide the remaining cost by the number of months until it is due and round the contribution up to the nearest cent. A $500 bill due in 4 months requires $125 per month if nothing is saved.</p><p>Choose a goal and a predictable expense. If a reserve already exists in your budget, use it rather than adding the same expense twice. Return to the budget tab to make necessary changes.</p>",
+        "fields": [
           {
             "id": "savingsGoal",
             "label": "Choose a specific savings goal.",
             "type": "textarea",
-            "hint": "State target amount, monthly contribution and expected time. Divide target by contribution to estimate months (no interest assumed).",
+            "hint": "Use the calculator to record a target, amount already saved, monthly contribution and number of months. Include the contribution in the appropriate revised budget row; avoid counting the same savings twice.",
             "frames": [
               "My goal is $… and I can save $… per month.",
               "At this rate, I expect… months; the main obstacle is…"
@@ -850,18 +864,25 @@ window.CURRICULUM={
             "id": "irregularExpensePlan",
             "label": "Plan for a predictable nonmonthly expense.",
             "type": "textarea",
-            "hint": "Choose an actual expense (e.g., tires, gifts or annual fee). Estimate annual cost and monthly reserve; place it in the revised budget without double counting.",
+            "hint": "Use the calculator or your own math: identify a predictable expense, expected amount and months until due, then record the monthly reserve. Include it in your revised budget without double counting an existing reserve.",
             "frames": [
               "I expect… to cost $… per year.",
               "A monthly reserve of $… helps because…"
             ],
             "optional": false
-          },
+          }
+        ]
+      },
+      {
+        "id": "reflect",
+        "title": "4 · Evaluate my revised plan",
+        "intro": "<p>Return to the first section to finish the final line of your needs/wants and trade-off response. Check your revised budget, including any savings changes you made. Decide whether the plan protects your essential needs, covers predictable bills and leaves you prepared for future problems.</p><div class=\"notice\"><strong>Next assignments:</strong> After submitting your Day 3 project PDF, read <a href=\"https://www.fidelity.com/learning-center/personal-finance/common-spending-mistakes\" target=\"_blank\" rel=\"noopener noreferrer\">Fidelity's article on cutting costs where it counts</a> and complete the separate Google Forms quiz posted by your teacher. Then complete the separate <em>My Friend Has Money Problems</em> case study. These are separate formative grades and are not part of this project's completion score.</div>",
+        "fields": [
           {
             "id": "budgetReflection",
             "label": "How does your revised budget compare with the original?",
             "type": "textarea",
-            "hint": "Use both balances and explain whether it is more sustainable.",
+            "hint": "Use your original and revised monthly balances, annual improvement, and one realistic next step. If you still have a deficit, explain what could address it rather than inventing income. If already balanced, consider whether your savings plan is adequate.",
             "frames": [
               "My revised balance is… compared with…",
               "The change improves or reduces my financial flexibility because…"
@@ -1798,6 +1819,18 @@ window.CURRICULUM={
     "unauthorized": "Done without permission.",
     "dispute": "Formally challenge information or a charge believed to be incorrect.",
     "fraudulent": "Dishonest or obtained through deception.",
-    "recovery plan": "A sequence of actions to address damage and restore control."
+    "recovery plan": "A sequence of actions to address damage and restore control.",
+    "need": "Something necessary to meet basic living, safety, health or important responsibilities in the stated situation.",
+    "want": "Something desirable beyond what is necessary in the stated situation.",
+    "contractual obligations": "Payments or other responsibilities someone has agreed to under a contract.",
+    "sinking fund": "Money set aside gradually for a predictable future expense.",
+    "discretionary spending": "Spending that can be chosen or adjusted rather than required.",
+    "priorities": "Things considered most important when making a decision.",
+    "defend": "Support a choice with reasons or evidence.",
+    "classification": "Grouping something according to its characteristics.",
+    "structural": "Related to the larger underlying parts of a situation, rather than small details.",
+    "opposite": "A contrasting or contrary choice.",
+    "sustain": "Maintain something over time.",
+    "predictable": "Expected to happen based on available information."
   }
 };
