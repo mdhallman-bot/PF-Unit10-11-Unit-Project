@@ -847,29 +847,31 @@ window.CURRICULUM={
       {
         "id": "future",
         "title": "3 · Plan for future expenses",
-        "intro": "<p>Two different kinds of savings protect your budget. A <strong>sinking fund</strong> is money set aside for a predictable future expense, such as tires, annual registration or holiday gifts. An <strong>emergency fund</strong> is money available for an unexpected necessary expense or loss of income. Both reduce the chance that a bill becomes high-interest debt.</p><div class=\"scroll\"><table><thead><tr><th>Predictable expense</th><th>Cost / time until due</th><th>Monthly reserve</th></tr></thead><tbody><tr><td>Replacement tires</td><td>$900 / 12 months</td><td>$75</td></tr><tr><td>Registration</td><td>$240 / 12 months</td><td>$20</td></tr><tr><td>Holiday gifts</td><td>$600 / 10 months</td><td>$60</td></tr></tbody></table></div><p>To calculate a savings timeline, subtract money already saved from the target, divide by the monthly contribution and round up to a full month. Example: ($900 − $150) ÷ $75 = 10 months. For a due date, divide the remaining cost by the number of months until it is due and round the contribution up to the nearest cent. A $500 bill due in 4 months requires $125 per month if nothing is saved.</p><p>Choose a goal and a predictable expense. If a reserve already exists in your budget, use it rather than adding the same expense twice. Return to the budget tab to make necessary changes.</p>",
+        "intro": "<p>Today you will answer two different financial questions: <strong>How long will it take to save for a goal?</strong> and <strong>How much should I save each month for a future bill?</strong> Use the two tools below to help with the math, then explain how the results fit your revised budget.</p><p>A <strong>sinking fund</strong> sets money aside for a predictable future expense. An <strong>emergency fund</strong> is for unexpected necessary expenses or income loss. Both can help prevent expensive debt. A savings goal can be for a planned purchase or another financial priority.</p><div class=\"scroll\"><table><thead><tr><th></th><th>Savings goal</th><th>Sinking fund</th></tr></thead><tbody><tr><th>Purpose</th><td>Reach a chosen goal</td><td>Prepare for a known future expense</td></tr><tr><th>You decide</th><td>Monthly contribution</td><td>When the bill is due</td></tr><tr><th>Calculate</th><td>Months needed</td><td>Monthly amount to set aside</td></tr></tbody></table></div><p>Your revised budget balance is shown with each activity. Remember that savings already included in your budget are not extra money left over. Use an existing savings allocation where appropriate, or return to section 2 to adjust your budget. Do not count the same contribution twice.</p>",
         "fields": [
           {
             "id": "savingsGoal",
-            "label": "Choose a specific savings goal.",
+            "label": "1. How long will it take me to save for something I want?",
             "type": "textarea",
-            "hint": "Use the calculator to record a target, amount already saved, monthly contribution and number of months. Include the contribution in the appropriate revised budget row; avoid counting the same savings twice.",
+            "hint": "Choose a fictional goal such as a vacation, furniture, computer, car down payment or moving out. Enter its cost, how much you have already set aside (0 is fine), and a realistic monthly contribution. Click Record savings plan to put the calculation in your response. Then add one or two sentences: Can you afford that contribution in your revised budget? What could you change to reach your goal sooner?",
             "frames": [
-              "My goal is $… and I can save $… per month.",
-              "At this rate, I expect… months; the main obstacle is…"
+              "I can realistically set aside $… per month because my revised budget…",
+              "To reach my goal sooner without neglecting essential bills, I could… because…"
             ],
-            "optional": false
+            "optional": false,
+            "before": "<div class=\"notice\"><strong>Worked example — a vacation:</strong> Cost $1,200; already saved $200; monthly contribution $100. Remaining $1,000 ÷ $100 per month = <strong>10 months</strong>. Round up to a whole month; assume consistent contributions and no interest.</div>"
           },
           {
             "id": "irregularExpensePlan",
-            "label": "Plan for a predictable nonmonthly expense.",
+            "label": "2. How can I prepare for a large future bill?",
             "type": "textarea",
-            "hint": "Use the calculator or your own math: identify a predictable expense, expected amount and months until due, then record the monthly reserve. Include it in your revised budget without double counting an existing reserve.",
+            "hint": "Choose a predictable expense from your fictional life, such as tires, registration, gifts or an annual subscription. Enter the cost, amount already reserved (0 is fine), and months until payment is due. Click Record sinking fund plan to put the calculation in your response. Then explain which budget category will cover the reserve and whether you need to adjust that amount. Do not count an existing reserve twice.",
             "frames": [
-              "I expect… to cost $… per year.",
-              "A monthly reserve of $… helps because…"
+              "I expect… to cost $… in… months, so I need to reserve…",
+              "My budget already includes / will need to include… in the… category because…"
             ],
-            "optional": false
+            "optional": false,
+            "before": "<div class=\"notice\"><strong>Worked example — replacement tires:</strong> Tires will cost $800 in 10 months. Nothing has been saved yet. $800 ÷ 10 = <strong>$80 per month</strong>. If $200 is already reserved, ($800 − $200) ÷ 10 = $60 per month instead. Round the required contribution up to the nearest cent.</div>"
           }
         ]
       },
