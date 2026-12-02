@@ -915,8 +915,8 @@ window.CURRICULUM={
       },
       {
         "id": "purchaseChoices",
-        "title": "2 · Compare offers and advertising",
-        "intro": "<p>Compare the total cost, not just the advertised price or monthly payment. Businesses can use urgency, scarcity, social proof, anchoring (a reference price), automatic renewal, hidden fees and sponsored recommendations to influence decisions.</p><p><strong>Subscription:</strong> a $9.99 monthly plan costs $119.88/year before tax. A $90 annual plan may save $29.88 if you use it all year, but has upfront cost and may have cancellation limits. A free trial can renew automatically.</p><p><strong>Purchase financing:</strong> $180 cash vs. 12 payments of $19 costs $228, a $48 difference. A no-interest offer may have late fees or deferred-interest conditions. Read terms and compare totals.</p><p>Buy now, pay later (BNPL) splits a purchase into payments. A $600 laptop paid in four $150 installments still costs $600 before fees; twelve $65 payments cost $780. Check due dates, fees and affordability, even when interest is zero.</p>",
+        "title": "2 · Who influences my spending?",
+        "intro": "<p><strong>Unit 1 review:</strong> Marketing can help you discover useful products, but its purpose is often to encourage spending. Ask whether the purchase meets a need, fits your budget and offers good value.</p><div class=\"scroll\"><table><thead><tr><th>Technique</th><th>Recognize it</th></tr></thead><tbody><tr><th scope=\"row\">Anchoring</th><td>A crossed-out $100 makes $60 seem cheap.</td></tr><tr><th scope=\"row\">Scarcity and urgency</th><td>Only two left; sale ends tonight.</td></tr><tr><th scope=\"row\">Social proof</th><td>Ratings, likes and popularity.</td></tr><tr><th scope=\"row\">Emotional spending</th><td>Shopping to relieve stress or boredom.</td></tr><tr><th scope=\"row\">Targeted advertising</th><td>Ads selected using interests or activity.</td></tr><tr><th scope=\"row\">Personalized algorithms</th><td>Feeds recommend content based on activity.</td></tr><tr><th scope=\"row\">Loyalty rewards</th><td>Points encourage repeat purchases.</td></tr><tr><th scope=\"row\">Free-shipping thresholds</th><td>Spend more to qualify for free shipping.</td></tr><tr><th scope=\"row\">Payment framing</th><td>A small installment hides total cost.</td></tr><tr><th scope=\"row\">Automatic renewal</th><td>A trial becomes a paid subscription.</td></tr><tr><th scope=\"row\">Hidden fees</th><td>Advertised price omits additional charges.</td></tr></tbody></table></div><h3>Influencers: who, why and how effective?</h3><p>Influencers are creators who build audiences around interests such as gaming, fitness, beauty, sports, fashion or personal finance. They may be celebrities or ordinary people. Businesses pay for access to their audiences. Creators may earn sponsorship payments, affiliate commissions, advertising revenue, paid memberships or income from their own products; some receive free products. A recommendation can be sincere and still involve a financial incentive.</p><p>Influencers can be persuasive because they seem relatable, create repeated exposure, model a desirable lifestyle and benefit from social proof. A <strong>parasocial relationship</strong> is a one-sided feeling of connection to someone who does not personally know you.</p><div class=\"scroll\"><table><thead><tr><th>Group</th><th>Reported purchasing after seeing influencer content</th></tr></thead><tbody><tr><th scope=\"row\">Social media users who follow influencers</th><td><div style=\"background:#e4eaf0;min-width:100px\"><div style=\"width:53%;height:14px;background:#286e60\"></div></div>53%</td></tr><tr><th scope=\"row\">Social media users ages 18–29</th><td><div style=\"background:#e4eaf0;min-width:100px\"><div style=\"width:41%;height:14px;background:#286e60\"></div></div>41%</td></tr><tr><th scope=\"row\">All adult social media users</th><td><div style=\"background:#e4eaf0;min-width:100px\"><div style=\"width:30%;height:14px;background:#286e60\"></div></div>30%</td></tr></tbody></table></div><p>Source: <a href=\"https://www.pewresearch.org/short-reads/2022/11/21/for-shopping-phones-are-common-and-influencers-have-become-a-factor-especially-for-young-adults/\" target=\"_blank\" rel=\"noopener noreferrer\">Pew Research Center, July 2022 survey of 6,034 U.S. adults</a>. Self-reported purchases, not conversion rates or proof of causation.</p><p>Look for clear disclosures such as #ad, Paid partnership or statements about affiliate commissions. Relevant financial relationships, including free products, should be disclosed clearly. See real disclosure examples in <a href=\"https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers\" target=\"_blank\" rel=\"noopener noreferrer\">FTC Disclosures 101 for Social Media Influencers</a>. Do not sign in to social media for class.</p><p>STOP: Why might a creator's recommendation feel more trustworthy than a traditional advertisement? What would you check independently?</p><p>Compare the total cost, not just the advertised price or monthly payment. Businesses can use urgency, scarcity, social proof, anchoring (a reference price), automatic renewal, hidden fees and sponsored recommendations to influence decisions.</p><p><strong>Subscription:</strong> a $9.99 monthly plan costs $119.88/year before tax. A $90 annual plan may save $29.88 if you use it all year, but has upfront cost and may have cancellation limits. A free trial can renew automatically.</p><p><strong>Purchase financing:</strong> $180 cash vs. 12 payments of $19 costs $228, a $48 difference. A no-interest offer may have late fees or deferred-interest conditions. Read terms and compare totals.</p><p>Buy now, pay later (BNPL) splits a purchase into payments. A $600 laptop paid in four $150 installments still costs $600 before fees; twelve $65 payments cost $780. Check due dates, fees and affordability, even when interest is zero.</p>",
         "fields": [
           {
             "id": "subscriptionComparison",
@@ -944,12 +944,124 @@ window.CURRICULUM={
             "id": "adAnalysis",
             "label": "Analyze a real advertisement or product listing.",
             "type": "textarea",
-            "hint": "Describe a persuasion technique, price claim, what information is missing, and how you'd check it. Provide URL or describe ad.",
+            "hint": "Complete the ten practice scenarios below. Then briefly analyze a real advertisement or product listing (or describe one of the fictional examples): identify a technique, what information is missing and how you would verify the claim. No social media login needed.",
             "frames": [
               "The ad encourages spending by…",
               "The claim… could be misleading if…; I would verify…"
             ],
-            "optional": false
+            "optional": false,
+            "practice": [
+              {
+                "question": "Your cart contains $67 of items you need. Shipping costs $7; free shipping requires a $100 purchase. You need nothing else. What is the lowest-cost choice?",
+                "options": [
+                  "Add $33 to the cart.",
+                  "Pay the $7 shipping fee.",
+                  "Buy another item on credit.",
+                  "Upgrade to express shipping."
+                ],
+                "key": 1,
+                "why": "$74 is less than $100. Free shipping can encourage extra spending."
+              },
+              {
+                "question": "A creator earns 15% of an $80 qualifying sale through a discount code. What matters when evaluating the recommendation?",
+                "options": [
+                  "The product must be unsafe.",
+                  "The discount removes the incentive.",
+                  "The creator cannot use the product.",
+                  "The creator earns $12 per sale."
+                ],
+                "key": 3,
+                "why": "An affiliate commission creates a financial incentive, not proof that a product is bad."
+              },
+              {
+                "question": "After watching sneaker videos, you see more sneaker ads. What best explains this?",
+                "options": [
+                  "Personalized recommendations based on activity.",
+                  "Independent evidence you need new shoes.",
+                  "A decrease in the cost of sneakers.",
+                  "An increase in your available income."
+                ],
+                "key": 0,
+                "why": "Platforms can personalize recommendations from engagement. Exposure does not establish need."
+              },
+              {
+                "question": "A jacket says 'Was $180, now $90.' What should you check before treating it as a bargain?",
+                "options": [
+                  "Whether the sale sign is colorful.",
+                  "Whether the jacket has a popular logo.",
+                  "Prices for comparable jackets elsewhere.",
+                  "Whether the store offers gift wrapping."
+                ],
+                "key": 2,
+                "why": "A reference price can anchor your judgment; compare actual alternatives."
+              },
+              {
+                "question": "A sale timer says two minutes remain. You are unsure whether the item fits your budget. What is best?",
+                "options": [
+                  "Pause and compare before buying.",
+                  "Purchase now and check the budget later.",
+                  "Buy two to avoid missing the sale.",
+                  "Use installments to beat the timer."
+                ],
+                "key": 0,
+                "why": "Urgency does not change affordability."
+              },
+              {
+                "question": "You feel stressed and want to buy $90 headphones you had not planned to purchase. What is a useful response?",
+                "options": [
+                  "Use a rewards card immediately.",
+                  "Buy them before checking your balance.",
+                  "Choose the most popular brand.",
+                  "Wait and reconsider the purchase later."
+                ],
+                "key": 3,
+                "why": "A waiting period helps separate emotional impulses from planned needs."
+              },
+              {
+                "question": "A loyalty program offers $5 in points if you spend $30 more on unnecessary items. What should you do?",
+                "options": [
+                  "Spend $30 to earn the reward.",
+                  "Skip the extra purchase.",
+                  "Borrow $30 to earn the points.",
+                  "Purchase a second membership."
+                ],
+                "key": 1,
+                "why": "Spending $30 for $5 in rewards is not a saving if the items are unnecessary."
+              },
+              {
+                "question": "A product has thousands of likes and a creator's enthusiastic review. What is the strongest next step?",
+                "options": [
+                  "Assume popularity proves quality.",
+                  "Choose it because the creator is familiar.",
+                  "Compare independent reviews and specifications.",
+                  "Treat the number of likes as a warranty."
+                ],
+                "key": 2,
+                "why": "Social proof is not independent evidence of quality or suitability."
+              },
+              {
+                "question": "A free trial renews at $14 monthly unless canceled. You only want the trial. What is best?",
+                "options": [
+                  "Check terms and set a cancellation reminder.",
+                  "Assume deleting the app cancels it.",
+                  "Ignore the renewal until the next bill.",
+                  "Assume no charge is possible."
+                ],
+                "key": 0,
+                "why": "Understand cancellation rules and deadlines before enrolling."
+              },
+              {
+                "question": "A laptop costs $600 cash or 12 payments of $65 with no other fees. Which statement is accurate?",
+                "options": [
+                  "Both options cost $600.",
+                  "Financing costs $780 in total.",
+                  "The installment option saves $180.",
+                  "Cash costs $65 more than financing."
+                ],
+                "key": 1,
+                "why": "12 × $65 = $780, or $180 more than cash. Consider timing and total cost."
+              }
+            ]
           }
         ]
       },
@@ -1894,6 +2006,20 @@ window.CURRICULUM={
     "documentation": "Records or evidence kept for later use.",
     "aggregate": "Combined total.",
     "reported losses": "Money people said they lost in reports to an agency.",
-    "red flags": "Warning signs that suggest potential danger."
+    "red flags": "Warning signs that suggest potential danger.",
+    "influencer": "Creator with an audience who may affect people's choices.",
+    "affiliate commission": "Payment earned from a qualifying sale or referral.",
+    "sponsorship": "Financial or other support in exchange for promotion.",
+    "parasocial relationship": "One-sided sense of connection with a public figure.",
+    "financial incentive": "A monetary reason to take an action.",
+    "personalized algorithms": "Computer rules that tailor content to a user.",
+    "targeted advertising": "Advertising selected for a particular audience.",
+    "emotional spending": "Buying in response to feelings rather than a planned need.",
+    "loyalty rewards": "Benefits earned for repeat purchases.",
+    "free-shipping threshold": "Minimum purchase amount required for free delivery.",
+    "payment framing": "Presenting a cost in a way that emphasizes a particular payment.",
+    "disclosure": "Clear statement of a relevant relationship or fact.",
+    "conversion rate": "Share of an audience that takes a desired action.",
+    "independent reviews": "Evaluations not controlled by the seller."
   }
 };
