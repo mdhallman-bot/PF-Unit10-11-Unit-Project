@@ -1227,83 +1227,118 @@ window.CURRICULUM={
     ],
     [
       {
+        "id": "financialHealth",
+        "title": "1 · Is my budget resilient?",
+        "intro": "<p>A balanced budget does not necessarily mean you can survive a setback. Your monthly surplus is money not yet allocated; an emergency savings contribution is money planned for saving each month; an emergency fund is money already accumulated. Never assume future contributions are cash available today.</p><p>STOP: Examine your own Day 3 numbers below. Can you cover an unexpected bill? How could a budget with no deficit still be vulnerable?</p>",
+        "fields": []
+      },
+      {
         "id": "stress",
-        "title": "Life happens",
-        "intro": "<p>Use your Day 3 revised budget and choose one event from the list. Your job is to distinguish a one-time cost from a recurring change. Emergency savings cover an unexpected necessary expense; a reserve for annual costs is different. If you have little saved, identify a realistic temporary plan and the trade-offs of debt, extra income or spending cuts. Do not assume you can spend savings you have not yet accumulated.</p><p>Example: a $600 car repair is one-time. If you have $250 available, the remaining gap is $350. If work hours decrease by $300/month, income is lower every month until hours return. Adjust the budget to reflect the correct time period.</p>",
+        "title": "2 · Life happens — three stress tests",
+        "intro": "<p>Run each event independently against the same Day 3 budget. Enter a fictional emergency fund balance already available today, including $0 if nothing is saved. Do not enter family finances. The calculator treats one monthly unallocated balance as available during the month; it does not assume that cash is on hand immediately. If you already have a deficit, the calculator includes that gap. Do not double count savings contributions.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Event</th><th scope=\"col\">Type</th><th scope=\"col\">What to investigate</th></tr></thead><tbody><tr><td>$900 necessary car repair (or essential replacement expense if you do not drive)</td><td>One-time</td><td>How much cash is needed this month? Use only accumulated savings.</td></tr><tr><td>$150 monthly rent increase at renewal</td><td>Recurring</td><td>What is the new monthly balance? How can you sustain the change?</td></tr><tr><td>$400 monthly take-home pay reduction for three months</td><td>Temporary recurring</td><td>What is the monthly gap and the three-month gap?</td></tr></tbody></table></div><p>Example: with $150 monthly surplus and $500 accumulated savings, the repair leaves a $250 gap; the rent increase leaves $0/month; reduced income leaves a $250/month gap or $750 over three months before savings. These are separate possibilities, not simultaneous events.</p>",
         "fields": [
           {
-            "id": "emergencyScenario",
-            "label": "Choose an event",
-            "type": "select",
-            "options": [
-              "$600 one-time car repair",
-              "$250 one-time dental bill",
-              "$125/month rent increase",
-              "$400/month take-home pay reduction",
-              "$120 one-time forgotten annual renewal",
-              "$700 one-time emergency vet bill"
-            ],
-            "hint": "Pick an event relevant to your plan (or use the dental scenario).",
-            "optional": false
+            "id": "d5StressTool",
+            "label": "Stress-test calculator record",
+            "type": "d5stress",
+            "optional": true
           },
           {
             "id": "emergencyImpact",
-            "label": "What changes financially?",
+            "label": "Explain the three stress-test results.",
             "type": "textarea",
-            "hint": "Separate one-time amount and recurring change; calculate this month's available money or gap. State assumptions about savings already available.",
+            "hint": "Record the calculator results above. Then write three brief lines: for each event, identify the funding gap or surplus and one realistic way to respond. For the repair, identify the amount of savings you would use. For the income loss, consider all three months. Treat the events independently; do not spend the same savings across a combined scenario.",
             "frames": [
-              "The event costs… and is one-time / recurring…",
-              "Compared with my normal budget, I now have… because…"
+              "For the… event, my budget shows… so I would…",
+              "Because the cost is one-time / recurring, I would use… rather than…"
             ],
             "optional": false
-          },
+          }
+        ]
+      },
+      {
+        "id": "shortfall",
+        "title": "3 · When savings are not enough",
+        "intro": "<p>Sometimes no option is perfect. Protect essentials first, compare real costs, and ask about verified help before accepting expensive debt. A payment plan may have fees; a credit card may charge interest; payday loans can be very costly. Do not delay a safety-critical repair simply to avoid spending.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Response</th><th scope=\"col\">Benefit</th><th scope=\"col\">Trade-off</th></tr></thead><tbody><tr><td>Use accumulated savings</td><td>Avoid borrowing</td><td>Less cushion afterward</td></tr><tr><td>Cut nonessential spending</td><td>Reduce cash outflow</td><td>May not free cash immediately</td></tr><tr><td>Extra work</td><td>More income</td><td>Hours and timing uncertain</td></tr><tr><td>Ask about a payment plan</td><td>Spread the cost</td><td>Compare fees, terms and due dates</td></tr><tr><td>Borrow with a credit card</td><td>Potential immediate access</td><td>Interest and repayment risk</td></tr><tr><td>Payday loan</td><td>Fast access if eligible</td><td>Potentially very high costs</td></tr><tr><td>Verified assistance</td><td>May lower expense</td><td>Eligibility and availability vary</td></tr></tbody></table></div><p>Insurance may cover specified losses, subject to deductibles, exclusions and policy terms. Check coverage rather than assume it. For consumer help use <a href=\"https://www.consumerfinance.gov/consumer-tools/\" target=\"_blank\" rel=\"noopener noreferrer\">CFPB consumer tools</a>. In Colorado, <a href=\"https://www.211colorado.org/\" target=\"_blank\" rel=\"noopener noreferrer\">211 Colorado</a> can help locate community resources; assistance is not guaranteed.</p>",
+        "fields": [
           {
             "id": "emergencyResponse",
-            "label": "How would you respond without creating unnecessary long-term harm?",
+            "label": "What if savings are not enough?",
             "type": "textarea",
-            "hint": "Consider savings, payment options, cutting expenses and verified help. Explain cost and trade-offs.",
+            "hint": "Imagine the $900 necessary repair with only $200 already saved and no unallocated money this month. Identify the remaining gap. Choose a realistic first action and a backup; explain the costs, timing or risks. Do not assume extra hours, assistance or credit are guaranteed.",
             "frames": [
-              "My first step would be…",
-              "Using… instead of… reduces the risk of…"
+              "The remaining gap is…; I would first…",
+              "If… is unavailable, I would consider… because the trade-off is…"
             ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "fundRoadmap",
+        "title": "4 · Build a financial cushion",
+        "intro": "<p>Start with a realistic amount, then build toward several months of necessary expenses. A $500 or $1,000 starter cushion is a planning milestone, not a universal requirement. Estimate essentials such as rent, basic utilities, food, transportation, required debt payments and necessary insurance. Do not include retirement deposits or optional purchases. A sinking fund is separate and covers predictable bills.</p><p>Months to goal = (target − already saved) ÷ monthly contribution, rounded up. If the contribution is $0, no additional savings accumulate. Use an affordable contribution and assume no interest or withdrawals.</p>",
+        "fields": [
+          {
+            "id": "d5FundTool",
+            "label": "Emergency fund roadmap record",
+            "type": "d5fund",
+            "optional": true
+          },
+          {
+            "id": "emergencyFundPlan",
+            "label": "Build or rebuild my emergency fund.",
+            "type": "textarea",
+            "hint": "Use the roadmap above. Choose a realistic milestone, explain how you can fund the monthly contribution and name one action if you currently have no room to save. Do not count money that has not yet been saved.",
+            "frames": [
+              "My first target is… and I can set aside… each month.",
+              "The timeline is…; if my contribution is not affordable, I would… because…"
+            ],
+            "optional": false
+          }
+        ]
+      },
+      {
+        "id": "finalPlan",
+        "title": "5 · My final financial plan",
+        "intro": "<p>Use your own stress-test results to choose one recurring event and revise your monthly budget. The events were independent; do not add both recurring changes. Keep your original Day 3 work unchanged. A temporary income loss does not mean your pay is permanently lower. If the original plan was sound, defend it with numbers. If the plan cannot balance, explain what would need to change instead of pretending a gap is solved.</p><div class=\"scroll\"><table><thead><tr><th scope=\"col\">Decision</th><th scope=\"col\">Question to reconsider</th></tr></thead><tbody><tr><td>Housing</td><td>Could a roommate or different housing offer flexibility at renewal?</td></tr><tr><td>Transportation</td><td>Have you included repairs, fuel and insurance?</td></tr><tr><td>Food</td><td>What shopping habits reduce costs without waste?</td></tr><tr><td>Employment</td><td>Does income support your intended lifestyle?</td></tr><tr><td>Debt</td><td>Do payments limit flexibility?</td></tr><tr><td>Savings</td><td>Can you build an emergency fund and protect long-term goals?</td></tr></tbody></table></div>",
+        "fields": [
+          {
+            "id": "emergencyScenario",
+            "label": "Choose one recurring event for your final revised budget.",
+            "type": "select",
+            "options": [
+              "$150/month rent increase",
+              "$400/month take-home pay reduction"
+            ],
+            "hint": "After testing all three independent events, choose either the rent increase or the temporary income reduction for your final budget. This choice does not erase your other stress tests.",
             "optional": false
           },
           {
             "id": "revisedBudgetRows",
-            "label": "Budget after the event",
+            "label": "My final monthly budget after the chosen recurring event",
             "type": "table",
-            "hint": "Copy Day 3 amounts. Adjust affected recurring rows; if handling a one-time cost, put the net cash paid this month in Other and label it in your response. For reduced income, the display applies a $400 income reduction. Do not count a one-time cost as a permanent monthly expense."
-          },
-          {
-            "id": "emergencyFundPlan",
-            "label": "How will you build or rebuild your emergency fund?",
-            "type": "textarea",
-            "hint": "Choose a practical contribution, target and timeline. Calculate months if possible.",
-            "frames": [
-              "My emergency fund goal is… and I will contribute…",
-              "If I use… for this event, I can rebuild it by…"
-            ],
-            "optional": false
+            "hint": "Copy Day 3 amounts into blank rows. For rent: add $150 to your original monthly rent exactly once. For reduced pay: the display automatically subtracts $400 from your monthly take-home pay for three months; do not add it as an expense. Edit other rows to make the budget sustainable. Keep the $900 one-time repair out of this recurring budget. If you cannot balance it, explain the gap and realistic next steps rather than inventing money."
           },
           {
             "id": "longTermPlan",
-            "label": "How will you protect your long-term goals while addressing the event?",
+            "label": "Defend your final plan.",
             "type": "textarea",
-            "hint": "Reference savings, insurance, debt or career decisions and a practical next step.",
+            "hint": "Name two budget changes (or explain why no change is needed), use dollar amounts, and explain how you will preserve essential bills, transportation, and future savings. If your plan is temporary, say what happens when normal pay returns.",
             "frames": [
-              "I can protect my goal by…",
-              "The trade-off between… and… is… so I will…"
+              "I changed… from $… to $… because…",
+              "My new balance is…; to protect… I will…"
             ],
             "optional": false
           },
           {
             "id": "finalReflection",
-            "label": "What three financial habits would you want your future self to remember?",
+            "label": "Three habits I want my future self to remember.",
             "type": "textarea",
-            "hint": "Reference at least two specific numbers or findings from your project; explain the choices, not just the terms.",
+            "hint": "Write three brief practical habits. Refer to at least two numbers or findings from your own project. Consider housing, transport, groceries, debt, savings and consumer protection.",
             "frames": [
-              "The most useful habits I learned are…",
-              "My research showed… and…; this matters because…"
+              "A habit I will use is…; my project showed…",
+              "Because… costs… in my plan, I will… instead of…"
             ],
             "optional": false
           }
@@ -1311,25 +1346,25 @@ window.CURRICULUM={
       },
       {
         "id": "quiz",
-        "title": "Final formative check",
-        "intro": "<p>Answer all five, then check for feedback. The quiz measures accuracy separately from completion; the finals test is separate.</p>",
+        "title": "6 · Cumulative review — 15 decisions",
+        "intro": "<p>Complete all 15 questions for practice. Questions 1–5 are the existing recorded formative quiz (check all five together); questions 6–15 give immediate feedback and are saved as supplemental review. The five-question quiz accuracy is reported separately from the completion grade. The additional ten do not change the gradebook denominator. Review errors and try again before the unit test.</p><p>After reviewing feedback, go to Review and Submit. Once your project PDF is submitted in Google Classroom, finish missing unit work or study for the unit test. No additional early-finisher assignment.</p>",
         "fields": [
           {
             "id": "q1",
-            "label": "What should a realistic monthly budget begin with?",
+            "label": "What should a realistic monthly budget use as its starting point?",
             "type": "quiz",
             "options": [
-              "The largest advertised salary",
-              "Only fixed expenses",
-              "Take-home pay and all expected expenses",
-              "The maximum amount a lender offers"
+              "The salary shown before payroll deductions",
+              "Fixed bills but not flexible expenses",
+              "Take-home pay and expected expenses",
+              "The maximum amount available from a lender"
             ],
             "key": "C",
-            "feedback": "Budget with cash available and include recurring and irregular expenses."
+            "feedback": "Use actual take-home income and include fixed, flexible and irregular costs."
           },
           {
             "id": "q2",
-            "label": "Annual registration is $240. How much should you set aside each month?",
+            "label": "Annual vehicle registration costs $240. How much should you reserve per month?",
             "type": "quiz",
             "options": [
               "$20",
@@ -1338,46 +1373,186 @@ window.CURRICULUM={
               "$240"
             ],
             "key": "A",
-            "feedback": "Divide the annual cost by 12."
+            "feedback": "$240 ÷ 12 = $20. A sinking fund prepares for a predictable bill."
           },
           {
             "id": "q3",
-            "label": "An online seller pressures you to buy today. What is your best first response?",
+            "label": "A seller pressures you to pay today. What should you do before buying?",
             "type": "quiz",
             "options": [
-              "Pay quickly to reserve the advertised discount",
-              "Ask the seller to confirm their own claim",
-              "Rely on the ad's positive reviews alone",
-              "Check independent sources and written purchase terms"
+              "Pay quickly to secure the limited-time discount",
+              "Ask the seller whether the advertisement is accurate",
+              "Trust the positive reviews posted on the seller's page",
+              "Verify the seller and written terms independently"
             ],
             "key": "D",
-            "feedback": "Verify independently and avoid pressure."
+            "feedback": "Pause and verify through independent, trusted sources."
           },
           {
             "id": "q4",
-            "label": "You have an emergency fund and face an unexpected necessary repair. What is a reasonable plan?",
+            "label": "You have emergency savings and need an unexpected necessary repair. What is a reasonable plan?",
             "type": "quiz",
             "options": [
-              "Avoid the repair indefinitely to preserve savings",
-              "Use needed savings, adjust spending and rebuild the fund",
-              "Finance it immediately without comparing options",
-              "Cancel retirement contributions permanently"
+              "Delay the necessary repair indefinitely to keep savings untouched",
+              "Use needed savings and plan to rebuild them",
+              "Borrow immediately without comparing available payment options",
+              "Stop retirement contributions permanently to pay for the repair"
             ],
             "key": "B",
-            "feedback": "Emergency savings exist for this purpose; replenish them when possible."
+            "feedback": "Emergency savings are meant for unexpected necessary costs. Rebuild when you can."
           },
           {
             "id": "q5",
-            "label": "Two car loans have different terms and payments. How should you decide?",
+            "label": "Two car loans have different terms and payments. What should guide your choice?",
             "type": "quiz",
             "options": [
-              "Choose the longest term automatically",
-              "Choose the lowest monthly payment regardless of total",
-              "Compare total cost and effects on your budget and future savings",
-              "Pick whichever the dealer mentions first"
+              "The longest available repayment term, regardless of interest",
+              "The lowest monthly payment even if total costs are higher",
+              "Total cost and the impact on your budget",
+              "The dealer's preferred loan without comparing other offers"
             ],
             "key": "C",
-            "feedback": "Consider the full financial trade-off, including opportunity cost."
+            "feedback": "A smaller payment can hide a higher total cost; compare affordability and trade-offs."
+          },
+          {
+            "id": "d5Practice1",
+            "label": "Your take-home pay is $3,000 and expected monthly allocations are $2,950. What does the $50 show?",
+            "type": "practice",
+            "options": [
+              "You have enough accumulated savings for emergencies.",
+              "You have $50 of monthly flexibility.",
+              "You can borrow $50 each month without paying interest.",
+              "Your expenses will remain unchanged all year."
+            ],
+            "key": "B",
+            "feedback": "A small monthly surplus is not the same as accumulated savings.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice2",
+            "label": "Groceries cost $120 every two weeks. What is the average monthly amount for a year?",
+            "type": "practice",
+            "options": [
+              "$240",
+              "$120",
+              "$480",
+              "$260"
+            ],
+            "key": "D",
+            "feedback": "$120 × 26 ÷ 12 = $260.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice3",
+            "label": "At lease renewal your rent rises $150 each month. Your old budget has a $60 surplus. What is the new monthly balance before changes?",
+            "type": "practice",
+            "options": [
+              "$90 deficit",
+              "$150 surplus",
+              "$60 deficit",
+              "$210 surplus"
+            ],
+            "key": "A",
+            "feedback": "$60 − $150 = −$90; solve the ongoing gap, not just one month's bill.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice4",
+            "label": "You lose $400 in monthly take-home pay for three months. Your normal surplus is $100. What total gap remains before changes or savings?",
+            "type": "practice",
+            "options": [
+              "$400",
+              "$1,200",
+              "$900",
+              "$300"
+            ],
+            "key": "C",
+            "feedback": "The monthly gap is $300, so the three-month gap is $900.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice5",
+            "label": "A warehouse club's larger package costs less per ounce, but you expect half to spoil. What should you compare?",
+            "type": "practice",
+            "options": [
+              "The advertised percentage discount on the larger package.",
+              "Cost per ounce actually used.",
+              "The number of packages displayed at the warehouse.",
+              "The original price before the store's sale started."
+            ],
+            "key": "B",
+            "feedback": "Waste can eliminate a lower unit-price advantage.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice6",
+            "label": "A membership costs $65 per year and would save you $5 per month on things you already buy, before other costs. What is the annual result?",
+            "type": "practice",
+            "options": [
+              "$5 net cost",
+              "$60 net savings",
+              "$65 net savings",
+              "$125 net cost"
+            ],
+            "key": "A",
+            "feedback": "$5 × 12 = $60; $60 − $65 = −$5.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice7",
+            "label": "A creator earns a commission when you buy through a code. What is the best response?",
+            "type": "practice",
+            "options": [
+              "Assume the product is poor quality because the creator earns money.",
+              "Treat the recommendation as independent because the creator seems sincere.",
+              "Buy immediately because the code makes the product a guaranteed bargain.",
+              "Consider the incentive and compare independent information."
+            ],
+            "key": "D",
+            "feedback": "Compensation matters when judging endorsements, but does not prove a product is bad.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice8",
+            "label": "A caller sounds like your sibling and urgently asks for money. What is the safest next action?",
+            "type": "practice",
+            "options": [
+              "Send a small payment to see whether the emergency is real.",
+              "Ask the caller to provide a new number you can contact.",
+              "Call your sibling using a known number.",
+              "Trust the voice if it sounds familiar and the caller knows details."
+            ],
+            "key": "C",
+            "feedback": "AI can imitate voices; verify through a known independent channel.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice9",
+            "label": "You notice an unauthorized debit-card charge. What should you do first?",
+            "type": "practice",
+            "options": [
+              "Contact your bank immediately through a trusted number.",
+              "Wait until the next monthly statement to see if it clears.",
+              "Place a credit freeze and assume the charge will be reversed.",
+              "Report the merchant on social media before contacting the bank."
+            ],
+            "key": "A",
+            "feedback": "Act quickly to protect existing account funds. A credit freeze does not stop existing-card fraud.",
+            "optional": true
+          },
+          {
+            "id": "d5Practice10",
+            "label": "A credit report shows an account you never opened. Which response addresses new-account identity theft?",
+            "type": "practice",
+            "options": [
+              "Cancel your debit card and wait for the credit report to update.",
+              "Contact the issuer, freeze credit with all three bureaus and use IdentityTheft.gov.",
+              "Pay the entire balance to remove the account from your credit history.",
+              "Ask only one bureau to freeze all three reports, then stop monitoring."
+            ],
+            "key": "B",
+            "feedback": "Dispute the fraudulent account, freeze separately at all three bureaus, and use the official recovery plan.",
+            "optional": true
           }
         ]
       }
@@ -2128,6 +2303,17 @@ window.CURRICULUM={
     "authorized transaction": "Payment you approved.",
     "dispute process": "Steps to formally challenge a transaction.",
     "shopping strategy": "Plan for where, what and how much to buy.",
-    "proceed": "Continue after confirming a request is safe."
+    "proceed": "Continue after confirming a request is safe.",
+    "financial resilience": "Ability to handle a financial setback and recover.",
+    "financial cushion": "Money available to handle unexpected costs.",
+    "unallocated": "Not yet assigned to a spending or savings category.",
+    "accumulated savings": "Money already saved, not future planned deposits.",
+    "funding gap": "Amount still needed after available money is considered.",
+    "one-time expense": "A cost paid once rather than regularly.",
+    "temporary": "Lasting for a limited period.",
+    "essential expenses": "Costs needed for basic living and obligations.",
+    "milestone": "An intermediate target on the way to a larger goal.",
+    "exclusion": "A situation or loss not covered by an insurance policy.",
+    "repayment": "Paying back borrowed money."
   }
 };
